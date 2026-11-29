@@ -3,7 +3,7 @@
 
 *English version below.*
 
-Última atualização: 24 de outubro de 2026.
+Última atualização: 29 de novembro de 2026.
 
 Esta política vale para o aplicativo **Órbita** (`com.eduardo.orbita`) para Android.
 
@@ -23,7 +23,7 @@ Esses dados não saem do aparelho, não são enviados a nenhum servidor e não e
 
 ## Anúncios
 
-O jogo mostra um anúncio em tela cheia somente ao sair de um estágio vencido, com no mínimo dois estágios e 10 minutos entre um anúncio e outro. Nunca aparece anúncio ao abrir o jogo, no meio de um voo, depois de uma derrota nem nos exercícios de treino. Os anúncios vêm do **Google AdMob**, um serviço do Google.
+O jogo mostra um anúncio em tela cheia somente ao sair de um estágio vencido, com no mínimo dois estágios e 5 minutos entre um anúncio e outro. Nunca aparece anúncio ao abrir o jogo, no meio de um voo, depois de uma derrota nem nos exercícios de treino. Os anúncios vêm do **Google AdMob**, um serviço do Google.
 
 - Para escolher e exibir o anúncio, o AdMob precisa de conexão com a internet e recebe automaticamente algumas informações:
   - **Identificador de publicidade do Android**, usado para publicidade e para medir os anúncios. Você pode redefini-lo ou desativar a personalização nas configurações do Android (Google → Anúncios).
@@ -68,7 +68,7 @@ Dúvidas sobre esta política: eduardo.jose184@gmail.com
 
 # Privacy policy — Orbita
 
-Last updated: October 24, 2026.
+Last updated: November 29, 2026.
 
 This policy applies to the **Orbita** app (`com.eduardo.orbita`) for Android.
 
@@ -88,7 +88,7 @@ This data never leaves your device, is not sent to any server and is not include
 
 ## Ads
 
-The game shows a full-screen ad only when you leave a stage you have won, with at least two stages and 10 minutes between ads. An ad never appears when you open the game, in the middle of a flight, after a failed attempt or during the training exercises. Ads come from **Google AdMob**, a Google service.
+The game shows a full-screen ad only when you leave a stage you have won, with at least two stages and 5 minutes between ads. An ad never appears when you open the game, in the middle of a flight, after a failed attempt or during the training exercises. Ads come from **Google AdMob**, a Google service.
 
 - To choose and show an ad, AdMob needs an internet connection and automatically receives some information:
   - **Android advertising ID**, used for advertising and for measuring ads. You can reset it or turn off ad personalization in Android settings (Google → Ads).
