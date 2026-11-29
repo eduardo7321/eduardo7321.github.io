@@ -154,6 +154,11 @@ class Site(unittest.TestCase):
             rodape = html[html.index("<footer"):html.index("</footer>")]
             self.assertNotIn("youtube.com", rodape, lang)
 
+    def test_rodape_tem_o_instagram(self):
+        for lang, html in (("pt", self.pt), ("en", self.en)):
+            rodape = html[html.index("<footer"):html.index("</footer>")]
+            self.assertIn('href="https://www.instagram.com/iluminarapps/"', rodape, lang)
+
     def test_iluminar_school(self):
         for lang, html in (("pt", self.pt), ("en", self.en)):
             secao = html[html.index('id="school"'):]
