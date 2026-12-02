@@ -2,9 +2,9 @@
 
 *English version below.*
 
-Última atualização: 25 de novembro de 2026.
+Última atualização: 1º de dezembro de 2026.
 
-Esta política vale para o aplicativo **Laboratório Periódico** (`com.eduardo.laboratorioperiodico`) para Android. O jogo tem versão em português e em inglês.
+Esta política vale para o aplicativo **Laboratório Periódico** (`com.eduardo.laboratorioperiodico`) para Android e para a versão para navegador, em https://periodico.iluminarapps.com. O jogo tem versão em português e em inglês.
 
 ## Resumo
 
@@ -44,6 +44,16 @@ O tratamento dos dados pelo Google é descrito em https://policies.google.com/pr
 
 Fora os anúncios, o jogo funciona inteiro sem conexão.
 
+## Versão para navegador
+
+O jogo também pode ser jogado no navegador do computador, em https://periodico.iluminarapps.com.
+
+- **Dados guardados:** o mesmo progresso, as mesmas preferências e o mesmo horário do último anúncio descritos acima, guardados só no armazenamento do próprio navegador, neste computador. Nada disso é enviado a um servidor. Os dados são apagados quando você limpa os dados do site nas configurações do navegador.
+- **Anúncios:** a versão para navegador mostra anúncios do **Google AdSense** (anúncios para jogos), nos mesmos momentos e com o mesmo intervalo mínimo de 5 minutos do Android. Para escolher, exibir e medir os anúncios, o Google usa cookies e tecnologias parecidas no navegador e recebe automaticamente informações como o endereço de rede (IP), de onde estima o país ou a região, o tipo de navegador, o idioma, a página onde o anúncio aparece e as interações com o anúncio. Os anúncios podem ser personalizados; você pode desativar a personalização em https://myadcenter.google.com
+- **Espaço Econômico Europeu, Reino Unido e Suíça:** antes dos anúncios aparece a mensagem de consentimento do Google, em que você escolhe se aceita anúncios personalizados.
+- **Hospedagem:** a página do jogo fica no GitHub Pages, do GitHub, que registra o endereço de rede (IP) de quem visita, por segurança: https://docs.github.com/pt/pages/getting-started-with-github-pages/about-github-pages
+- A versão para navegador não usa cookies próprios nem ferramentas próprias de análise.
+
 ## O que o jogo não faz
 
 - Não pede cadastro, login nem compras dentro do app.
@@ -67,9 +77,9 @@ Dúvidas sobre esta política: eduardo.jose184@gmail.com
 
 # Privacy policy — Laboratório Periódico
 
-Last updated: November 25, 2026.
+Last updated: December 1, 2026.
 
-This policy applies to the **Laboratório Periódico** app (`com.eduardo.laboratorioperiodico`) for Android. The game is available in Portuguese and English.
+This policy applies to the **Laboratório Periódico** app (`com.eduardo.laboratorioperiodico`) for Android and to the web browser version at https://periodico.iluminarapps.com. The game is available in Portuguese and English.
 
 ## Summary
 
@@ -108,6 +118,16 @@ Google's data processing is described at https://policies.google.com/privacy and
 - **Keep the processor awake during short tasks** (`WAKE_LOCK`) and **background tasks** (`FOREGROUND_SERVICE`): declared by the ads library; they give no access to any of your data.
 
 Apart from ads, the whole game works offline.
+
+## Web browser version
+
+The game can also be played in a computer's web browser, at https://periodico.iluminarapps.com.
+
+- **Stored data:** the same progress, preferences and time of the last ad described above, kept only in the browser's own storage on that computer. None of it is sent to a server. The data is deleted when you clear the site's data in the browser settings.
+- **Ads:** the browser version shows ads from **Google AdSense** (ads for games), at the same moments and with the same minimum interval of 5 minutes as on Android. To choose, show and measure ads, Google uses cookies and similar technologies in the browser and automatically receives information such as the network (IP) address, from which it estimates the country or region, the browser type, the language, the page where the ad appears and the interactions with the ad. Ads may be personalized; you can turn off personalization at https://myadcenter.google.com
+- **European Economic Area, United Kingdom and Switzerland:** before any ad, Google's consent message appears, where you choose whether to accept personalized ads.
+- **Hosting:** the game page is hosted on GitHub Pages, by GitHub, which logs the network (IP) address of visitors for security: https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages
+- The browser version uses no cookies of its own and no analytics tools of its own.
 
 ## What the game does not do
 
