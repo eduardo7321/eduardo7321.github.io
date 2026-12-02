@@ -139,6 +139,7 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
   .fotons { background: var(--fotons-bg); color: var(--fotons-text); }
   .fotons .en, .fotons .meta { color: var(--fotons-soft); }
   .fotons .shots img { width: 300px; }
+  .acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 8px; }
   .soon { display: inline-block; padding: 13px 20px; border-radius: 999px; border: 2px dashed rgba(255,255,255,.35); font-weight: 700; }
 
   .periodico { background: var(--periodico-bg); color: var(--periodico-text); }
@@ -379,11 +380,13 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
               <li>Propriedades reais viram estratégia: o alumínio se protege com uma camada de alumina, e o cromo e o níquel resistem à corrosão</li>
               <li>7 ilhas e 35 fases: Metais, Sais, Ácidos e Bases, Ligas, Gases Nobres, Radioativos e Carbono, com um chefe no fim de cada ilha</li>
             </ul>
-            <a class="btn btn-gold" href="https://periodico.iluminarapps.com/">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
-              Jogar no navegador, grátis
-            </a>
-            <span class="soon">Em breve na Google Play</span>
+            <div class="acoes">
+              <a class="btn btn-gold" href="https://periodico.iluminarapps.com/">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
+                Jogar no navegador, grátis
+              </a>
+              <span class="soon">Em breve na Google Play</span>
+            </div>
             <p class="meta">Android e navegador (computador) · português e inglês · a partir de 13 anos</p>
           </div>
           <div>
