@@ -180,7 +180,11 @@ def _video(raiz, poster, mp4, rotulo):
 
 def _extras(lang, raiz):
     js = (SRC / "idioma.js").read_text(encoding="utf-8")
+    # Canonica: o ?lang= dos botoes PT | EN gera copias da mesma pagina, e
+    # sem esta linha o Search Console reclama ("copia sem canonica").
+    canonica = URL + IDIOMAS[lang][0]
     cabeca = "\n".join([
+        f'<link rel="canonical" href="{canonica}">',
         f'<link rel="alternate" hreflang="pt-BR" href="{URL}">',
         f'<link rel="alternate" hreflang="en" href="{URL}en/">',
         f'<link rel="alternate" hreflang="x-default" href="{URL}en/">',
