@@ -16,8 +16,8 @@ URL = "https://iluminarapps.com/"
 # codigo: (pasta de saida, rotulo do botao)
 IDIOMAS = {"pt": ("", "PT"), "en": ("en/", "EN")}
 VIDEO_LABEL = {"pt": "Vídeo do Órbita, 1 minuto e 18 segundos", "en": "Orbita video, 52 seconds"}
-FOTONS_LABEL = {"pt": "Vídeo do Laboratório de Fótons, 1 minuto e 32 segundos",
-                "en": "Photon Lab video, 1 minute and 30 seconds"}
+FOTONS_LABEL = {"pt": "Vídeo do Laboratório de Fótons, 1 minuto e 31 segundos",
+                "en": "Photon Lab video, 1 minute and 29 seconds"}
 # Duracoes conferidas com ffprobe nos videos de video/.
 PERIODICO_LABEL = {"pt": "Vídeo do Laboratório Periódico, 1 minuto e 35 segundos",
                    "en": "Laboratório Periódico video, 1 minute and 36 seconds"}
