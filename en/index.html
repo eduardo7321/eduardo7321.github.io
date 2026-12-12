@@ -6,7 +6,7 @@
 <!-- A marca aparece em poucos lugares de proposito: title, og:site_name, o
      cabecalho e o rodape. Para trocar o nome, procure "Iluminar Apps". -->
 <title>Iluminar Apps — games for learning</title>
-<meta name="description" content="Android games that really teach: Orbita (orbital mechanics), Photon Lab (quantum physics) and Periodic Lab (chemistry).">
+<meta name="description" content="Free games and apps made in Brazil: Orbita (orbital mechanics), Photon Lab (quantum physics), Periodic Lab (chemistry), Harpa Cristã hymnal and free AI courses.">
 <meta property="og:site_name" content="Iluminar Apps">
 <meta property="og:title" content="Iluminar Apps — games for learning">
 <meta property="og:description" content="Android games that really teach. For students, teachers and the curious.">
@@ -49,6 +49,103 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
   if (_destino) location.replace(_destino + location.hash);
 }
 </script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://iluminarapps.com/#org",
+   "name": "Iluminar Apps",
+   "url": "https://iluminarapps.com/",
+   "logo": "https://iluminarapps.com/img/marca-simbolo.png",
+   "founder": {
+    "@type": "Person",
+    "name": "Eduardo Silva"
+   },
+   "sameAs": [
+    "https://www.instagram.com/iluminarapps/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://iluminarapps.com/#site",
+   "name": "Iluminar Apps",
+   "url": "https://iluminarapps.com/",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Orbita",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "description": "Orbital mechanics game with Earth's real gravity.",
+   "image": "https://iluminarapps.com/img/orbita-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.orbita",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Photon Lab: Quantum Puzzles",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "description": "Quantum physics puzzles with photons, mirrors and beam splitters.",
+   "image": "https://iluminarapps.com/img/fotons-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.laboratoriodefotons",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Laboratório Periódico",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "description": "Chemistry RPG where the heroes are elements of the periodic table.",
+   "image": "https://iluminarapps.com/img/periodico-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.laboratorioperiodico",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Harpa Cristã",
+   "operatingSystem": "Android",
+   "applicationCategory": "ReferenceApplication",
+   "description": "The 640 hymns of the Harpa Cristã, offline and ad-free.",
+   "image": "https://iluminarapps.com/img/harpa-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.harpacrista",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  }
+ ]
+}</script>
 <link rel="icon" href="../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

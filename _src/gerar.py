@@ -26,6 +26,56 @@ SCHOOL_LABEL = {"pt": "Vídeo da Iluminar School, 1 minuto e 3 segundos",
 HARPA_LABEL = {"pt": "Vídeo da Harpa Cristã, 1 minuto e 25 segundos",
                "en": "Harpa Cristã video, 1 minute and 29 seconds"}
 
+# Dados estruturados (schema.org) para a busca do Google: quem faz e quais apps.
+# Sem nota nem numero de downloads: so o que e fato e nao envelhece.
+APPS = [
+    ("com.eduardo.orbita", {"pt": "Órbita", "en": "Orbita"}, "GameApplication", "orbita-icone.png",
+     {"pt": "Jogo de mecânica orbital com a gravidade real da Terra.",
+      "en": "Orbital mechanics game with Earth's real gravity."}),
+    ("com.eduardo.laboratoriodefotons", {"pt": "Laboratório de Fótons", "en": "Photon Lab: Quantum Puzzles"},
+     "GameApplication", "fotons-icone.png",
+     {"pt": "Quebra-cabeças de física quântica com fótons, espelhos e divisores de feixe.",
+      "en": "Quantum physics puzzles with photons, mirrors and beam splitters."}),
+    ("com.eduardo.laboratorioperiodico", {"pt": "Laboratório Periódico", "en": "Laboratório Periódico"},
+     "GameApplication", "periodico-icone.png",
+     {"pt": "RPG de química em que os heróis são elementos da tabela periódica.",
+      "en": "Chemistry RPG where the heroes are elements of the periodic table."}),
+    ("com.eduardo.harpacrista", {"pt": "Harpa Cristã", "en": "Harpa Cristã"}, "ReferenceApplication",
+     "harpa-icone.png",
+     {"pt": "Os 640 hinos da Harpa Cristã, sem internet e sem anúncios.",
+      "en": "The 640 hymns of the Harpa Cristã, offline and ad-free."}),
+]
+
+
+def _dados_estruturados(lang):
+    org = {"@type": "Organization", "@id": URL + "#org", "name": "Iluminar Apps", "url": URL,
+           "logo": URL + "img/marca-simbolo.png", "founder": {"@type": "Person", "name": "Eduardo Silva"},
+           "sameAs": ["https://www.instagram.com/iluminarapps/"]}
+    site = {"@type": "WebSite", "@id": URL + "#site", "name": "Iluminar Apps", "url": URL,
+            "inLanguage": "pt-BR" if lang == "pt" else "en", "publisher": {"@id": URL + "#org"}}
+    apps = [{"@type": "MobileApplication", "name": nome[lang], "operatingSystem": "Android",
+             "applicationCategory": cat, "description": desc[lang], "image": URL + "img/" + icone,
+             "url": f"https://play.google.com/store/apps/details?id={pacote}",
+             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"},
+             "author": {"@id": URL + "#org"}}
+            for pacote, nome, cat, icone, desc in APPS]
+    dados = {"@context": "https://schema.org", "@graph": [org, site] + apps}
+    return ('<script type="application/ld+json">' + json.dumps(dados, ensure_ascii=False, indent=1)
+            + "</script>")
+
+
+def _sitemap_e_robots():
+    hoje = __import__("datetime").date.today().isoformat()
+    alt = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{URL}"/>'
+           f'<xhtml:link rel="alternate" hreflang="en" href="{URL}en/"/>')
+    urls = [f"<url><loc>{URL}{pasta}</loc><lastmod>{hoje}</lastmod>{alt}</url>" for pasta, _ in IDIOMAS.values()]
+    (RAIZ / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "\n".join(urls) + "\n</urlset>\n", encoding="utf-8")
+    (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
+
+
 # Pix copia e cola para doacoes (chave aleatoria, sem valor fixo), gerado no app do banco.
 # O QR Code em img/pix-qr.svg sai dele:  <python com segno> _src/pix_qr.py
 PIX = ("00020126580014BR.GOV.BCB.PIX0136950848b4-74f0-4576-874c-00e5540de66c5204000053039865802BR"
@@ -189,6 +239,7 @@ def _extras(lang, raiz):
         f'<link rel="alternate" hreflang="en" href="{URL}en/">',
         f'<link rel="alternate" hreflang="x-default" href="{URL}en/">',
         f"<script>\n{js}</script>",
+        _dados_estruturados(lang),
     ])
     botoes = []
     for cod, (pasta, rotulo) in IDIOMAS.items():
@@ -214,6 +265,7 @@ def _extras(lang, raiz):
 
 def main():
     politica.gerar()
+    _sitemap_e_robots()
     molde = (SRC / "molde.html").read_text(encoding="utf-8")
     for lang, (pasta, _) in IDIOMAS.items():
         textos = json.loads((SRC / "textos" / f"{lang}.json").read_text(encoding="utf-8"))

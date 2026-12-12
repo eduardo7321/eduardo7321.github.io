@@ -93,8 +93,8 @@ class Site(unittest.TestCase):
             self.assertIn(f"video/laboratorio-de-fotons-{lang}-16x9.mp4", fotons)
             self.assertIn(f"video/poster-fotons-{lang}-16x9.jpg", fotons)
             self.assertLess(fotons.index("<video"), fotons.index('class="shots"'))
-        self.assertIn('aria-label="Vídeo do Laboratório de Fótons, 1 minuto e 32 segundos"', self.pt)
-        self.assertIn('aria-label="Photon Lab video, 1 minute and 30 seconds"', self.en)
+        self.assertIn('aria-label="Vídeo do Laboratório de Fótons, 1 minuto e 31 segundos"', self.pt)
+        self.assertIn('aria-label="Photon Lab video, 1 minute and 29 seconds"', self.en)
 
     def test_video_harpa(self):
         for lang, html in (("pt", self.pt), ("en", self.en)):
@@ -250,6 +250,49 @@ class Site(unittest.TestCase):
         r = self._node('var s={getItem:function(){throw new Error("bloqueado")}};'
                        'console.log(String(lerSalvo(s)))')
         self.assertEqual(r, "null")
+
+
+class Busca(unittest.TestCase):
+    """O que ajuda o Google a achar e entender o site (12/12/2026)."""
+    @classmethod
+    def setUpClass(cls):
+        import gerar
+        gerar.main()
+        cls.pt = (RAIZ / "index.html").read_text(encoding="utf-8")
+        cls.en = (RAIZ / "en/index.html").read_text(encoding="utf-8")
+
+    def _ld(self, html):
+        m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        self.assertIsNotNone(m)
+        return json.loads(m.group(1))
+
+    def test_dados_estruturados_com_os_quatro_apps(self):
+        for html in (self.pt, self.en):
+            ld = self._ld(html)
+            apps = [n for n in ld["@graph"] if n["@type"] == "MobileApplication"]
+            pacotes = {a["url"].split("id=")[1] for a in apps}
+            self.assertEqual(pacotes, {"com.eduardo.orbita", "com.eduardo.laboratoriodefotons",
+                                       "com.eduardo.laboratorioperiodico", "com.eduardo.harpacrista"})
+            for a in apps:
+                self.assertEqual(a["offers"]["price"], "0")
+                self.assertNotIn("aggregateRating", a)   # nota inventada e proibida
+            org = [n for n in ld["@graph"] if n["@type"] == "Organization"][0]
+            self.assertIn("https://www.instagram.com/iluminarapps/", org["sameAs"])
+
+    def test_descricao_cita_harpa_e_school(self):
+        for html, curso in ((self.pt, "cursos"), (self.en, "courses")):
+            desc = re.search(r'<meta name="description" content="([^"]*)"', html).group(1)
+            self.assertIn("Harpa Cristã", desc)
+            self.assertIn(curso, desc)
+            self.assertLessEqual(len(desc), 170)
+
+    def test_sitemap_e_robots(self):
+        mapa = (RAIZ / "sitemap.xml").read_text(encoding="utf-8")
+        for u in ("https://iluminarapps.com/", "https://iluminarapps.com/en/"):
+            self.assertIn(f"<loc>{u}</loc>", mapa)
+        robots = (RAIZ / "robots.txt").read_text(encoding="utf-8")
+        self.assertIn("Sitemap: https://iluminarapps.com/sitemap.xml", robots)
+        self.assertNotIn("Disallow: /\n", robots)
 
 
 if __name__ == "__main__":

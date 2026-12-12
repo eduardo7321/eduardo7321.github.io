@@ -6,7 +6,7 @@
 <!-- A marca aparece em poucos lugares de proposito: title, og:site_name, o
      cabecalho e o rodape. Para trocar o nome, procure "Iluminar Apps". -->
 <title>Iluminar Apps — jogos para aprender</title>
-<meta name="description" content="Jogos para Android que ensinam de verdade: Órbita (mecânica orbital), Laboratório de Fótons (física quântica) e Laboratório Periódico (química).">
+<meta name="description" content="Jogos e apps grátis feitos no Brasil: Órbita (mecânica orbital), Laboratório de Fótons (física quântica), Laboratório Periódico (química), Harpa Cristã e cursos de IA.">
 <meta property="og:site_name" content="Iluminar Apps">
 <meta property="og:title" content="Iluminar Apps — jogos para aprender">
 <meta property="og:description" content="Jogos para Android que ensinam de verdade. Para estudantes, professores e curiosos.">
@@ -49,6 +49,103 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
   if (_destino) location.replace(_destino + location.hash);
 }
 </script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://iluminarapps.com/#org",
+   "name": "Iluminar Apps",
+   "url": "https://iluminarapps.com/",
+   "logo": "https://iluminarapps.com/img/marca-simbolo.png",
+   "founder": {
+    "@type": "Person",
+    "name": "Eduardo Silva"
+   },
+   "sameAs": [
+    "https://www.instagram.com/iluminarapps/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://iluminarapps.com/#site",
+   "name": "Iluminar Apps",
+   "url": "https://iluminarapps.com/",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Órbita",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "description": "Jogo de mecânica orbital com a gravidade real da Terra.",
+   "image": "https://iluminarapps.com/img/orbita-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.orbita",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Laboratório de Fótons",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "description": "Quebra-cabeças de física quântica com fótons, espelhos e divisores de feixe.",
+   "image": "https://iluminarapps.com/img/fotons-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.laboratoriodefotons",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Laboratório Periódico",
+   "operatingSystem": "Android",
+   "applicationCategory": "GameApplication",
+   "description": "RPG de química em que os heróis são elementos da tabela periódica.",
+   "image": "https://iluminarapps.com/img/periodico-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.laboratorioperiodico",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Harpa Cristã",
+   "operatingSystem": "Android",
+   "applicationCategory": "ReferenceApplication",
+   "description": "Os 640 hinos da Harpa Cristã, sem internet e sem anúncios.",
+   "image": "https://iluminarapps.com/img/harpa-icone.png",
+   "url": "https://play.google.com/store/apps/details?id=com.eduardo.harpacrista",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "author": {
+    "@id": "https://iluminarapps.com/#org"
+   }
+  }
+ ]
+}</script>
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
