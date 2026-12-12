@@ -114,6 +114,8 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
   .btn-ink:hover { background: #22325a; }
   .btn-gold { background: var(--gold); color: #1d1500; }
   .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; color: inherit; }
+  .btn-line:hover { background: rgba(255,255,255,.08); }
   .btn svg { width: 20px; height: 20px; }
 
   /* jogos: cada um ocupa a largura inteira, no visual dele */
@@ -387,11 +389,13 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
               <li>7 islands and 35 levels: Metals, Salts, Acids and Bases, Alloys, Noble Gases, Radioactive and Carbon, with a boss at the end of each island</li>
             </ul>
             <div class="acoes">
-              <a class="btn btn-gold" href="https://periodico.iluminarapps.com/">
+              <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.laboratorioperiodico">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
+                Get it free on Google Play
+              </a>
+              <a class="btn btn-line" href="https://periodico.iluminarapps.com/">
                 Play free in your browser
               </a>
-              <span class="soon">Coming soon to Google Play</span>
             </div>
             <p class="meta">Android and web browser (computer) · English and Portuguese · ages 13+</p>
           </div>
