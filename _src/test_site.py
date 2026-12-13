@@ -429,6 +429,14 @@ class Artigos(unittest.TestCase):
         self.assertIn("<table", h)
         self.assertNotIn("|---", h)
 
+    def test_formula_vira_bloco(self):
+        import artigos_gerar
+        h = artigos_gerar.md_para_html("Texto.\n\n$$ <var>a</var> = <var>μ</var> / <var>r</var><sup>2</sup>\n\nMais.")
+        self.assertIn('<div class="formula"><var>a</var> = <var>μ</var> / <var>r</var><sup>2</sup></div>', h)
+        self.assertNotIn("$$", h)
+        art = self._html(self.lista[0]["slug"])
+        self.assertGreaterEqual(art.count('class="formula"'), 5)
+
     def test_lista_de_artigos(self):
         h = (RAIZ / "artigos" / "index.html").read_text(encoding="utf-8")
         for a in self.lista:

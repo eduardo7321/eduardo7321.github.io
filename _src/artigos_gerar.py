@@ -3,7 +3,7 @@ e a lista em artigos/index.html.   Chamado pelo gerar.py.
 
 Formato do arquivo: linhas "chave: valor" (titulo, descricao, data, app, serie), uma linha "---"
 e o texto em markdown: ## subtitulo, paragrafos, listas "- ", **negrito**, *italico*, `codigo`,
-[texto](endereco) e tabelas com "|". O nome do arquivo da a data e o endereco do artigo.
+[texto](endereco), tabelas com "|" e formulas: linha "$$ " seguida de HTML (var, sub, sup). O nome do arquivo da a data e o endereco do artigo.
 
 Regra da casa para o texto: so numero medido ou com fonte; simplificacao de jogo dita como tal.
 """
@@ -85,6 +85,14 @@ def md_para_html(md):
             bloco.clear()
 
     for linha in md.splitlines():
+        if linha.startswith("$$ "):
+            # formula: HTML escrito a mao no proprio artigo (var, sub, sup), passa sem escapar
+            fecha_bloco()
+            if tabela:
+                saida.append(_tabela(tabela))
+                tabela.clear()
+            saida.append(f'<div class="formula">{linha[3:].strip()}</div>')
+            continue
         if linha.lstrip().startswith("|"):
             fecha_bloco()
             tabela.append(linha)
@@ -112,6 +120,9 @@ CSS_ARTIGO = """
   .texto strong { color: var(--ink); }
   .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
   .tabela { overflow-x: auto; margin: 22px 0; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
   table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
   th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
   th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }

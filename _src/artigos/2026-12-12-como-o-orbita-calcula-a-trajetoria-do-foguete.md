@@ -17,13 +17,25 @@ Na escola, a órbita aparece como uma fórmula pronta. No jogo não dá para usa
 - andar um pouquinho no tempo e atualizar posição e velocidade;
 - repetir.
 
-No Órbita, cada passo vale **1 segundo** de voo. A gravidade usa os valores reais da Terra: raio de 6.371 km e o parâmetro gravitacional de 398.600 km³/s², que é a massa da Terra multiplicada pela constante da gravitação. Uma órbita a 400 km de altura, perto da altura da Estação Espacial Internacional, leva 92,4 minutos e exige 7,67 km/s.
+No Órbita, cada passo vale **1 segundo** de voo. A gravidade usa os valores reais da Terra: raio de 6.371 km e o parâmetro gravitacional μ (a letra grega "mi") de 398.600 km³/s², que é a massa da Terra multiplicada pela constante da gravitação. A aceleração da gravidade a uma distância *r* do centro da Terra é:
+
+$$ <var>a</var> = <var>μ</var> / <var>r</var><sup>2</sup>
+
+A 400 km de altura, *r* é 6.371 + 400 = 6.771 km, e a gravidade ainda vale 8,69 m/s², quase os 9,8 m/s² do chão. Quem está em órbita não flutua por falta de gravidade: flutua porque está caindo junto com a nave.
+
+Para ficar numa órbita circular, a velocidade e o tempo de uma volta saem de duas fórmulas:
+
+$$ <var>v</var> = √(<var>μ</var> / <var>r</var>) &nbsp;&nbsp;&nbsp;&nbsp; <var>T</var> = 2π √(<var>r</var><sup>3</sup> / <var>μ</var>)
+
+A 400 km, perto da altura da Estação Espacial Internacional, isso dá 7,67 km/s e 92,4 minutos por volta.
 
 A pergunta é: **como** dar cada passo. Existem vários métodos, e a diferença entre eles é enorme.
 
 ## A conta mais simples: o método de Euler
 
-O jeito mais direto é usar a velocidade de agora para andar e a gravidade de agora para mudar a velocidade. É o método de Euler, o primeiro que aparece nos livros.
+O jeito mais direto é usar a velocidade de agora para andar e a gravidade de agora para mudar a velocidade. É o método de Euler, o primeiro que aparece nos livros. Com *x* para a posição, *v* para a velocidade, *a* para a gravidade e Δ*t* para o passo de 1 segundo:
+
+$$ <var>x</var><sub>novo</sub> = <var>x</var> + <var>v</var> · Δ<var>t</var> &nbsp;&nbsp;&nbsp;&nbsp; <var>v</var><sub>novo</sub> = <var>v</var> + <var>a</var> · Δ<var>t</var>
 
 O problema é que, durante aquele segundo, o foguete faz uma curva, e o Euler anda em linha reta. A cada passo ele termina um pouco mais longe da Terra do que deveria. O erro é pequeno, mas sempre para o mesmo lado, e se acumula.
 
@@ -38,9 +50,21 @@ Com Euler, o foguete sobe quase 100 km na primeira volta, sem ninguém tocar no 
 
 ## O método que o jogo usa: Velocity Verlet
 
-O Órbita usa um método chamado **Velocity Verlet**. A ideia é usar a gravidade do começo **e** a do fim de cada passo, e mudar a velocidade pela média das duas. Assim a curva que o foguete faz durante aquele segundo entra na conta.
+O Órbita usa um método chamado **Velocity Verlet**. A ideia é usar a gravidade do começo **e** a do fim de cada passo, e mudar a velocidade pela média das duas. Assim a curva que o foguete faz durante aquele segundo entra na conta:
+
+$$ <var>x</var><sub>novo</sub> = <var>x</var> + <var>v</var> · Δ<var>t</var> + ½ <var>a</var> · Δ<var>t</var><sup>2</sup>
+
+$$ <var>v</var><sub>novo</sub> = <var>v</var> + ½ (<var>a</var> + <var>a</var><sub>novo</sub>) · Δ<var>t</var>
+
+Repare que a diferença para o Euler é pequena no papel: um termo a mais na posição e uma média na velocidade. Na prática, é a diferença entre uma órbita que fecha e uma que foge.
 
 O Verlet tem uma propriedade especial: ele é **simplético**. Na prática, isso quer dizer que o erro de energia não se acumula. Ele oscila um pouquinho para cima e para baixo e volta, em vez de crescer sem parar. A órbita fecha.
+
+Dá para medir isso com a energia da órbita por quilo de foguete, que soma o movimento e a altura:
+
+$$ <var>E</var> = <var>v</var><sup>2</sup> / 2 − <var>μ</var> / <var>r</var>
+
+Sem motor, *E* não pode mudar: é a conservação da energia. Nas 10 voltas da tabela, o Euler mudou a energia em 11%. O Verlet mudou em 0,00000000004%, ou seja, praticamente nada.
 
 Nas mesmas 100 voltas da tabela, a altura do foguete variou entre 400,000 e 400,004 km, ou seja, **4 metros**. Fizemos o mesmo teste com uma órbita bem esticada, de 300 km no ponto mais baixo e 40.000 km no mais alto. Depois de 100 voltas, as duas alturas continuavam iguais às do começo.
 
