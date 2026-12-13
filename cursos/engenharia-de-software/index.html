@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curso grátis de engenharia de software em português | Iluminar School</title>
+<meta name="description" content="Curso grátis de engenharia de software: SQL, Linux, Git, Docker, APIs, arquitetura, segurança, testes e algoritmos, com exercícios em Python corrigidos na hora.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="Curso grátis de engenharia de software">
+<meta property="og:description" content="Curso grátis de engenharia de software: SQL, Linux, Git, Docker, APIs, arquitetura, segurança, testes e algoritmos, com exercícios em Python corrigidos na hora.">
+<meta property="og:image" content="https://iluminarapps.com/img/school-software.jpg">
+<meta property="og:url" content="https://iluminarapps.com/cursos/engenharia-de-software/">
+<link rel="canonical" href="https://iluminarapps.com/cursos/engenharia-de-software/">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Course",
+   "name": "Engenharia de software",
+   "description": "Curso grátis de engenharia de software: SQL, Linux, Git, Docker, APIs, arquitetura, segurança, testes e algoritmos, com exercícios em Python corrigidos na hora.",
+   "url": "https://iluminarapps.com/cursos/engenharia-de-software/",
+   "inLanguage": "pt-BR",
+   "isAccessibleForFree": true,
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL",
+    "category": "Free"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Iluminar School",
+     "item": "https://iluminarapps.com/#school"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Engenharia de software",
+     "item": "https://iluminarapps.com/cursos/engenharia-de-software/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .curso-hero { background: #2d2f8f; color: #f1f2ff; padding: 56px 0 60px; }
+  .curso-hero .hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 48px; align-items: center; }
+  .curso-hero h1 { font-size: clamp(2rem, 4.6vw, 3.2rem); font-weight: 800; letter-spacing: -0.015em; }
+  .curso-hero .tag { font-size: 1.2rem; margin: 16px 0 0; color: #f1f2ff; }
+  .curso-hero .intro p { color: #c9cbf5; margin: 14px 0 0; }
+  .curso-hero img { width: 100%; max-width: 300px; margin: 0 auto; border-radius: 18px; border: 1px solid rgba(255,255,255,.2); aspect-ratio: 9 / 16; object-fit: cover; object-position: top; }
+  .numeros-curso { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 22px 0 0; padding: 0; list-style: none; font-weight: 700; color: #ffcf5a; }
+  .como { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 0; list-style: none; }
+  .como li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+  .como h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 4px; }
+  .como p { margin: 0; color: var(--ink-soft); }
+  .area { border-top: 1px solid var(--line); padding: 18px 0; }
+  .area h3 { font-size: 1.2rem; font-weight: 800; }
+  .area .conta { margin: 4px 0 8px; font-size: 0.95rem; color: #3f43b8; font-weight: 700; }
+  .area ul { margin: 0; padding-left: 20px; color: var(--ink-soft); }
+  .area li { margin: 3px 0; }
+  @media (max-width: 860px) { .curso-hero .hero-grid { grid-template-columns: minmax(0, 1fr); } .curso-hero img { max-width: 220px; } }
+  @media (max-width: 560px) { .como { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../../#school">Iluminar School</a> › Engenharia de software</nav>
+</header>
+<main>
+  <section class="curso-hero" aria-labelledby="t-curso">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="t-curso">Curso grátis de engenharia de software</h1>
+        <p class="tag">Os fundamentos que um dev sênior usa todo dia. Em português, no navegador ou no celular.</p>
+        <ul class="numeros-curso"><li>66 tópicos</li><li>264 exercícios</li><li>396 questões</li><li>73 laboratórios</li></ul>
+        <div class="intro"><p>O curso de Engenharia de software reúne o que costuma ficar entre a faculdade e o primeiro emprego: banco de dados de verdade, linha de comando, Git e Docker, APIs, arquitetura de sistemas, segurança de aplicações, testes e algoritmos.</p><p>Nada de só ler: o SQL roda num console de verdade dentro do navegador, os exercícios em Python são corrigidos na hora e as questões explicam por que cada alternativa está certa ou errada.</p></div>
+        <div class="acoes"><a class="btn btn-gold" href="https://software.iluminarapps.com/">Abrir o curso, grátis</a></div>
+      </div>
+      <img src="../../img/school-software.jpg" alt="Tela do curso Engenharia de software" width="540" height="960">
+    </div>
+  </section>
+  <div class="wrap corpo">
+    <h2>Como cada tópico funciona</h2>
+    <ul class="como"><li><h3>Teoria ilustrada</h3><p>Texto curto e direto, com figuras, para entender o conceito antes da conta.</p></li><li><h3>Laboratório</h3><p>Uma simulação para mexer nos parâmetros e ver o efeito na hora.</p></li><li><h3>Exercícios em Python</h3><p>Você escreve o código no próprio navegador e ele é corrigido na hora.</p></li><li><h3>Questões comentadas</h3><p>Cada alternativa tem a explicação de por que está certa ou errada.</p></li><li><h3>Referências</h3><p>Cada tópico indica livros, artigos e documentação para ir além.</p></li></ul>
+    <h2>O que o curso ensina</h2>
+    <p>São 9 capítulos. A lista abaixo mostra todos os tópicos, na ordem do curso.</p>
+    <div class="area"><h3>Essenciais: Git e Docker</h3><p class="conta">4 tópicos · 16 exercícios · 24 questões</p><ul><li>Git no dia a dia</li><li>Desfazer coisas no Git sem pânico</li><li>Docker: imagens, containers e Dockerfile</li><li>Docker Compose e o ambiente de desenvolvimento</li></ul></div><div class="area"><h3>Linux e linha de comando</h3><p class="conta">5 tópicos · 20 exercícios · 30 questões</p><ul><li>Arquivos, diretórios e permissões</li><li>Pipes, grep, find e companhia</li><li>Processos, serviços e logs</li><li>Rede no servidor: portas, curl, firewall e HTTPS</li><li>SSH e o roteiro de deploy</li></ul></div><div class="area"><h3>Banco de dados</h3><p class="conta">10 tópicos · 40 exercícios · 60 questões</p><ul><li>SQL essencial: SELECT, WHERE, ORDER BY e NULL</li><li>JOINs: juntando tabelas</li><li>Agregação: GROUP BY, HAVING e as funções de resumo</li><li>Subconsultas, CTEs e window functions</li><li>Índices e o plano de execução (EXPLAIN)</li><li>Views e views materializadas</li><li>Triggers, procedures e functions</li><li>Transações, isolamento, locks e deadlocks</li><li>Modelagem e normalização na medida certa</li><li>NoSQL: quando usar e quando não</li></ul></div><div class="area"><h3>Arquitetura e sistemas distribuídos</h3><p class="conta">7 tópicos · 28 exercícios · 42 questões</p><ul><li>Monolito, módulos e microsserviços</li><li>APIs HTTP bem feitas: REST, status, versionamento e paginação</li><li>Cache: onde, quanto tempo e como invalidar</li><li>Escalar e ficar de pé: balanceador, réplicas, timeouts e retries</li><li>Filas, mensageria e idempotência</li><li>Consistência em sistemas distribuídos: CAP, saga e outbox</li><li>Observabilidade: logs, métricas, tracing e SLOs</li></ul></div><div class="area"><h3>APIs e protocolos de comunicação</h3><p class="conta">9 tópicos · 36 exercícios · 54 questões</p><ul><li>Como escolher o estilo de comunicação</li><li>REST × GraphQL</li><li>RPC, gRPC e SOAP</li><li>Webhooks: notificação assíncrona</li><li>Tempo real: WebSocket, SSE e WebRTC</li><li>Streaming com Kafka</li><li>IoT com MQTT</li><li>MCP: o protocolo para conectar LLMs a ferramentas</li><li>APIs abertas, de parceiros e privadas</li></ul></div><div class="area"><h3>Segurança de aplicações</h3><p class="conta">8 tópicos · 32 exercícios · 48 questões</p><ul><li>Pensar como atacante: ameaças, OWASP e limites legais</li><li>Injeção: SQL e comandos</li><li>Autenticação: senhas, JWT, sessões e MFA</li><li>Autorização: BOLA, BFLA, mass assignment e campos expostos</li><li>SSRF, XSS, path traversal e CSRF</li><li>Segredos, logs, CORS, cabeçalhos e configuração segura</li><li>Dependências e cadeia de suprimentos</li><li>Onde praticar, ferramentas defensivas e checklist de revisão</li></ul></div><div class="area"><h3>Padrões de projeto</h3><p class="conta">8 tópicos · 32 exercícios · 48 questões</p><ul><li>Padrões de projeto: visão geral e o que muda em Python</li><li>Padrões criacionais: Factory, Builder, Singleton e outros</li><li>Padrões estruturais: Adapter, Facade, Proxy, Bridge e Flyweight</li><li>Decorator e Composite</li><li>Strategy, Template Method e Command</li><li>Observer, eventos e pub/sub em processo</li><li>State, Chain of Responsibility, Iterator e Visitor</li><li>Padrões de backend: Repository, Unit of Work, DI, Service e DTO</li></ul></div><div class="area"><h3>Testes</h3><p class="conta">8 tópicos · 32 exercícios · 48 questões</p><ul><li>Por que testar e que testes escrever</li><li>pytest essencial</li><li>Dublês e mocks: stub, fake, spy e unittest.mock</li><li>Testes de integração com banco de dados</li><li>Testes de API, HTTP simulado e contrato</li><li>TDD e código fácil de testar</li><li>Qualidade dos testes: cobertura, mutação, instáveis e propriedades</li><li>Estratégia de testes e testes no CI</li></ul></div><div class="area"><h3>Algoritmos e estruturas de dados</h3><p class="conta">7 tópicos · 28 exercícios · 42 questões</p><ul><li>Big-O para decidir</li><li>Listas, dicionários e conjuntos</li><li>Pilhas, filas e heap (fila de prioridade)</li><li>Árvores e grafos: BFS, DFS e caminho mínimo</li><li>Ordenação e busca binária</li><li>Recursão, memoização e programação dinâmica</li><li>Padrões que resolvem a maioria dos problemas: dois ponteiros, janela deslizante e contagem</li></ul></div>
+    <h2>Para quem é</h2>
+    <p>Para quem está estudando programação, para quem já trabalha e quer fechar lacunas, e para quem está se preparando para entrevistas técnicas.</p>
+    <h2>Ficha</h2>
+    <dl><dt>Preço</dt><dd>Grátis</dd><dt>Idioma</dt><dd>Português</dd><dt>Onde estudar</dt><dd>No navegador do computador ou do celular; o app Android funciona até sem internet</dd><dt>Cadastro</dt><dd>Não precisa</dd><dt>Conteúdo</dt><dd>66 tópicos em 9 capítulos, 73 laboratórios, 264 exercícios, 396 questões e 258 referências</dd></dl>
+    <p><a class="btn btn-gold" href="https://software.iluminarapps.com/">Abrir o curso, grátis</a></p>
+    <h2>O outro curso da Iluminar School</h2>
+    <p><a href="../ia/">Curso grátis de IA e machine learning</a>: 108 tópicos · 629 exercícios · 1.438 questões.</p>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Iluminar School, a parte de estudos da Iluminar Apps. Números conferidos em 13/12/2026.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="https://school.iluminarapps.com/">school.iluminarapps.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

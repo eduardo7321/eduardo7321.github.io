@@ -9,6 +9,7 @@ import pathlib
 import re
 
 import artigos_gerar
+import cursos
 import paginas_apps
 import politica
 import sobre
@@ -76,7 +77,7 @@ def _sitemap_e_robots():
         alt_app = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/>'
                    f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
         urls += [f"<url><loc>{u}</loc><lastmod>{hoje}</lastmod>{alt_app}</url>" for u in (pt, en)]
-    urls += [f"<url><loc>{u}</loc></url>" for u in artigos_gerar.urls()]
+    urls += [f"<url><loc>{u}</loc></url>" for u in artigos_gerar.urls() + cursos.urls()]
     (RAIZ / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -148,7 +149,7 @@ def _apoio(lang, raiz):
 
 
 # Iluminar School: os cursos ficam em subdominios proprios (outro repositorio, no Netlify).
-# Numeros conferidos em school.iluminarapps.com em 21/11/2026.
+# Numeros: _src/cursos.json (foto do conteudo dos cursos, ver cursos.py).
 SCHOOL = {
     "pt": {
         "tag": "Cursos grátis de IA e engenharia de software",
@@ -158,14 +159,15 @@ SCHOOL = {
         "nota": "Grátis, em português, no navegador do computador ou do celular. O app Android funciona até sem internet.",
         "btn": "Conhecer a Iluminar School",
         "abrir": "Abrir o curso",
+        "detalhes": "Ver tudo o que o curso ensina",
         "ramos": [
             ("ia", "IA na prática", "Da estatística aos LLMs, do notebook à produção.",
-             "75 tópicos · 454 exercícios · 929 questões",
+             cursos.numeros("ia"),
              ["Estatística, testes A/B e inferência causal", "Machine learning, da regressão ao boosting",
               "Redes neurais, CNN, RNN e Transformers", "LLMs, RAG, agentes e MLOps"],
              "Laboratório do K-Means no curso de IA"),
             ("software", "Engenharia de software", "Os fundamentos que um dev sênior usa todo dia.",
-             "66 tópicos · 264 exercícios · 396 questões",
+             cursos.numeros("software"),
              ["SQL, índices e transações num console de verdade", "Linux, Git e Docker",
               "Arquitetura, APIs, filas e cache", "Segurança, padrões de projeto e testes"],
              "Laboratório dos tipos de JOIN no curso de engenharia de software"),
@@ -179,14 +181,15 @@ SCHOOL = {
         "nota": "Free, in Portuguese, in the browser on your computer or phone. The Android app even works offline.",
         "btn": "Visit Iluminar School",
         "abrir": "Open the course",
+        "detalhes": "See everything the course covers (in Portuguese)",
         "ramos": [
             ("ia", "AI in practice", "From statistics to LLMs, from the notebook to production.",
-             "75 topics · 454 exercises · 929 questions",
+             cursos.numeros("ia").replace("tópicos", "topics").replace("exercícios", "exercises").replace("questões", "questions").replace(".", ","),
              ["Statistics, A/B tests and causal inference", "Machine learning, from regression to boosting",
               "Neural networks, CNNs, RNNs and Transformers", "LLMs, RAG, agents and MLOps"],
              "The K-Means lab in the AI course"),
             ("software", "Software engineering", "The fundamentals a senior developer uses every day.",
-             "66 topics · 264 exercises · 396 questions",
+             cursos.numeros("software").replace("tópicos", "topics").replace("exercícios", "exercises").replace("questões", "questions"),
              ["SQL, indexes and transactions in a real console", "Linux, Git and Docker",
               "Architecture, APIs, queues and caching", "Security, design patterns and testing"],
              "The JOIN types lab in the software engineering course"),
@@ -208,6 +211,7 @@ def _school(lang, raiz):
             <p class="numeros">{numeros}</p>
             <ul>{lis}</ul>
             <a class="btn btn-ink" href="https://{sub}.iluminarapps.com/" target="_blank" rel="noopener">{t["abrir"]}</a>
+            <p class="saiba"><a href="{raiz}cursos/{cursos.CURSOS[sub if sub == "ia" else "software"]["slug"]}/">{t["detalhes"]}</a></p>
           </div>
         </article>""")
     video = _video(raiz, f"poster-school-{lang}-16x9.jpg", f"iluminar-school-{lang}-16x9.mp4", SCHOOL_LABEL[lang])
@@ -278,9 +282,11 @@ def main():
     politica.gerar()
     _sitemap_e_robots()
     artigos_gerar.gerar()
+    cursos.gerar()
     sobre.gerar()
     paginas_apps.gerar({"orbita": VIDEO_LABEL, "laboratorio-de-fotons": FOTONS_LABEL,
-                        "laboratorio-periodico": PERIODICO_LABEL, "harpa-crista": HARPA_LABEL})
+                        "laboratorio-periodico": PERIODICO_LABEL, "harpa-crista": HARPA_LABEL},
+                       artigos_gerar.carregar())
     molde = (SRC / "molde.html").read_text(encoding="utf-8")
     for lang, (pasta, _) in IDIOMAS.items():
         textos = json.loads((SRC / "textos" / f"{lang}.json").read_text(encoding="utf-8"))

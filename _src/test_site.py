@@ -5,6 +5,7 @@ import re
 import subprocess
 import sys
 import unittest
+from html import escape as html_escape
 
 SRC = pathlib.Path(__file__).parent
 RAIZ = SRC.parent
@@ -98,7 +99,7 @@ class Site(unittest.TestCase):
 
     def test_video_harpa(self):
         for lang, html in (("pt", self.pt), ("en", self.en)):
-            harpa = html[html.index('class="harpa"'):]
+            harpa = html[html.index('class="game harpa"'):]
             harpa = harpa[:harpa.index("</section>")]
             self.assertIn(f"video/harpa-crista-{lang}-16x9.mp4", harpa)
             self.assertIn(f"video/poster-harpa-{lang}-16x9.jpg", harpa)
@@ -529,6 +530,84 @@ class SobreNos(unittest.TestCase):
                 if alvo.is_dir():
                     alvo = alvo / "index.html"
                 self.assertTrue(alvo.exists(), (lang, ref))
+
+
+def _milhar(n):
+    return f"{n:,}".replace(",", ".")
+
+
+class CursosHarpaEArtigos(unittest.TestCase):
+    """Paginas dos cursos, Harpa com secao propria e artigos nas paginas dos apps (13/12/2026)."""
+    CURSOS = {"ia": ("ia", "https://ia.iluminarapps.com/"),
+              "software": ("engenharia-de-software", "https://software.iluminarapps.com/")}
+
+    @classmethod
+    def setUpClass(cls):
+        import gerar
+        gerar.main()
+        cls.dados = json.loads((SRC / "cursos.json").read_text(encoding="utf-8"))
+        cls.pt = (RAIZ / "index.html").read_text(encoding="utf-8")
+        cls.en = (RAIZ / "en/index.html").read_text(encoding="utf-8")
+
+    def _curso(self, slug):
+        return (RAIZ / "cursos" / slug / "index.html").read_text(encoding="utf-8")
+
+    def test_pagina_de_cada_curso(self):
+        for chave, (slug, site) in self.CURSOS.items():
+            h, d = self._curso(slug), self.dados[chave]
+            self.assertEqual(len(re.findall(r"<h1", h)), 1)
+            self.assertIn(f'<link rel="canonical" href="https://iluminarapps.com/cursos/{slug}/">', h)
+            self.assertIn(f'href="{site}"', h)
+            for n, nome in ((d["topicos"], "tópicos"), (d["exercicios"], "exercícios"), (d["questoes"], "questões")):
+                self.assertIn(f"{_milhar(n)} {nome}", h, (slug, nome))
+            for area in d["areas"]:
+                self.assertIn(html_escape(area["nome"]), h, (slug, area["nome"]))
+            ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S).group(1))
+            curso = [n for n in ld["@graph"] if n["@type"] == "Course"][0]
+            self.assertTrue(curso["isAccessibleForFree"])
+            self.assertEqual(curso["provider"]["name"], "Iluminar Apps")
+
+    def test_caminhos_dos_cursos(self):
+        for slug, _ in self.CURSOS.values():
+            pasta = RAIZ / "cursos" / slug
+            for ref in re.findall(r'(?:src|href)="([^"#:?]+)"', self._curso(slug)):
+                alvo = (pasta / ref).resolve()
+                if alvo.is_dir():
+                    alvo = alvo / "index.html"
+                self.assertTrue(alvo.exists(), (slug, ref))
+
+    def test_inicio_com_numeros_atuais_e_links_dos_cursos(self):
+        for chave, (slug, _) in self.CURSOS.items():
+            d = self.dados[chave]
+            numeros = f"{d['topicos']} tópicos · {_milhar(d['exercicios'])} exercícios · {_milhar(d['questoes'])} questões"
+            self.assertIn(numeros, self.pt)
+            self.assertIn(f'href="cursos/{slug}/"', self.pt)
+            self.assertIn(f'href="../cursos/{slug}/"', self.en)
+        mapa = (RAIZ / "sitemap.xml").read_text(encoding="utf-8")
+        for slug, _ in self.CURSOS.values():
+            self.assertIn(f"<loc>https://iluminarapps.com/cursos/{slug}/</loc>", mapa)
+
+    def test_harpa_com_secao_propria(self):
+        for h in (self.pt, self.en):
+            self.assertIn('<section class="game harpa"', h)
+            sec = h[h.index('<section class="game harpa"'):]
+            sec = sec[:sec.index("</section>")]
+            self.assertIn("details?id=com.eduardo.harpacrista", sec)
+            for img in ("harpa-home.jpg", "harpa-detail.jpg", "harpa-favorites.jpg"):
+                self.assertIn(img, sec)
+            self.assertIn("harpa-crista-", sec)                # video
+            self.assertIn('href="harpa-crista/"', sec)        # pagina do app
+
+    def test_artigos_na_pagina_do_app(self):
+        import artigos_gerar
+        for a in artigos_gerar.carregar():
+            pt = (RAIZ / a["app"] / "index.html").read_text(encoding="utf-8")
+            en = (RAIZ / "en" / a["app"] / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f'href="../artigos/{a["slug"]}/"', pt)
+            self.assertIn(f'href="../../artigos/{a["slug"]}/"', en)
+        periodico = (RAIZ / "laboratorio-periodico" / "index.html").read_text(encoding="utf-8")
+        tem = any(a["app"] == "laboratorio-periodico" for a in artigos_gerar.carregar())
+        self.assertEqual("Artigos sobre" in periodico, tem)
 
 
 if __name__ == "__main__":

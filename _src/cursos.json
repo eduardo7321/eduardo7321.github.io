@@ -1,0 +1,335 @@
+{
+ "conferido_em": "2026-12-13",
+ "ia": {
+  "topicos": 108,
+  "exercicios": 629,
+  "questoes": 1438,
+  "laboratorios": 112,
+  "referencias": 772,
+  "areas": [
+   {
+    "nome": "Estatística",
+    "topicos": [
+     "Estatística descritiva",
+     "Distribuição normal e z-score",
+     "Correlação (Pearson)",
+     "Probabilidade e Teorema de Bayes",
+     "Amostragem e intervalos de confiança",
+     "Testes de hipótese e testes A/B",
+     "Testes para tabelas (qui-quadrado, Fisher, McNemar)",
+     "Estatística bayesiana na prática",
+     "Inferência causal sem experimento",
+     "Análise de sobrevivência (tempo até o evento)"
+    ],
+    "exercicios": 55,
+    "questoes": 114
+   },
+   {
+    "nome": "Machine Learning",
+    "topicos": [
+     "Fundamentos de ML",
+     "Limpeza e preparação de dados",
+     "Transformação, codificação e normalização",
+     "Feature engineering e seleção de features",
+     "Regressão Linear",
+     "Regressão Logística",
+     "k-NN (k vizinhos mais próximos)",
+     "Árvore de Decisão",
+     "Random Forest",
+     "SVM (Máquina de Vetores de Suporte)",
+     "Redes Neurais (introdução)",
+     "Bagging, Boosting e Stacking",
+     "K-Means",
+     "DBSCAN",
+     "Clustering Hierárquico",
+     "PCA, t-SNE e UMAP",
+     "Detecção de anomalias",
+     "Regras de associação",
+     "Sistemas de recomendação",
+     "Métricas de classificação: matriz de confusão, ROC e AUC",
+     "Métricas de regressão e resíduos",
+     "Avaliação de agrupamentos",
+     "Holdout, validação cruzada e bootstrapping",
+     "Ajuste de hiperparâmetros",
+     "AutoML e ferramentas de apoio",
+     "Dados desbalanceados",
+     "Overfitting e curvas de aprendizado",
+     "Séries temporais: previsão e validação no tempo",
+     "Explicabilidade e limitações das métricas",
+     "Prompts para criar e avaliar features"
+    ],
+    "exercicios": 201,
+    "questoes": 407
+   },
+   {
+    "nome": "Redes neurais e deep learning",
+    "topicos": [
+     "Do perceptron ao MLP profundo",
+     "Backpropagation e gradiente descendente",
+     "Treinando redes: lotes, otimizadores e estabilidade",
+     "Regularização em redes neurais",
+     "PyTorch essencial",
+     "Redes convolucionais (CNN)",
+     "Sequências: RNN, LSTM e GRU",
+     "Atenção e Transformers"
+    ],
+    "exercicios": 36,
+    "questoes": 80
+   },
+   {
+    "nome": "Frameworks para Deep Learning",
+    "topicos": [
+     "PyTorch a fundo",
+     "PyTorch Lightning e o laço de treino organizado",
+     "TensorFlow e Keras",
+     "JAX e a ideia funcional",
+     "Hugging Face: Transformers, Datasets e Trainer",
+     "Do treino à produção: ONNX, quantização e GPU"
+    ],
+    "exercicios": 30,
+    "questoes": 83
+   },
+   {
+    "nome": "Visão computacional",
+    "topicos": [
+     "Imagens e aumento de dados",
+     "Transferência de aprendizado em visão",
+     "Detecção de objetos"
+    ],
+    "exercicios": 17,
+    "questoes": 44
+   },
+   {
+    "nome": "Redes Neurais Recorrentes e Transformadores",
+    "topicos": [
+     "Seq2seq: encoder, decoder e a primeira atenção",
+     "RNN na prática: bidirecional, empilhada e séries",
+     "Encoder: BERT e o pré-treino mascarado",
+     "Decoder: GPT, geração e decodificação",
+     "Contexto longo e inferência eficiente",
+     "O Transformer moderno: RoPE, RMSNorm, SwiGLU e MoE"
+    ],
+    "exercicios": 31,
+    "questoes": 88
+   },
+   {
+    "nome": "Análise de Sentimentos e Sistemas de Recomendação",
+    "topicos": [
+     "Sentimento clássico: léxicos, bag of words e TF-IDF",
+     "Sentimento com embeddings, Transformers e LLMs",
+     "Sentimento por aspecto, rotulagem e produção",
+     "Feedback implícito: ALS, BPR e métricas de ranking",
+     "Recomendação neural: duas torres e sequências",
+     "Recomendação em produção: estágios, diversidade e exploração"
+    ],
+    "exercicios": 34,
+    "questoes": 95
+   },
+   {
+    "nome": "Redes Neurais Generativas",
+    "topicos": [
+     "Autoencoders: comprimir, limpar e detectar",
+     "VAE: autoencoder variacional e o espaço latente contínuo",
+     "GANs: gerador contra discriminador",
+     "Modelos de difusão: do ruído aos dados",
+     "Difusão guiada e texto para imagem",
+     "Avaliar modelos generativos: FID, precisão, cobertura e memorização"
+    ],
+    "exercicios": 33,
+    "questoes": 89
+   },
+   {
+    "nome": "Engenharia de IA Generativa",
+    "topicos": [
+     "Como um LLM funciona",
+     "Embeddings e similaridade",
+     "Padrões de prompt",
+     "Saída estruturada e validação",
+     "RAG: o pipeline",
+     "Bancos vetoriais e busca aproximada",
+     "RAG avançado: híbrida, re-ranking e consultas",
+     "Avaliação de RAG",
+     "Uso de ferramentas (tool calling)",
+     "Agentes: padrões e quando não usar",
+     "MCP (Model Context Protocol)",
+     "LangChain (e LlamaIndex)",
+     "LangGraph",
+     "Avaliação de LLMs",
+     "Como escolher e comparar modelos",
+     "Fine-tuning",
+     "Observabilidade (Langfuse)",
+     "Segurança, custo e deploy"
+    ],
+    "exercicios": 108,
+    "questoes": 236
+   },
+   {
+    "nome": "Aprendizado por Reforço",
+    "topicos": [
+     "MDP e Bellman: o problema do aprendizado por reforço",
+     "Q-learning e SARSA: aprender sem conhecer o ambiente",
+     "DQN: Q-learning com redes neurais",
+     "Gradiente de política: REINFORCE, ator-crítico e PPO",
+     "RLHF e DPO: alinhar modelos com preferências",
+     "RL na prática: recompensa, avaliação e RL offline"
+    ],
+    "exercicios": 30,
+    "questoes": 85
+   },
+   {
+    "nome": "MLOps e produção",
+    "topicos": [
+     "Do notebook ao serviço",
+     "Reprodutibilidade e versionamento",
+     "Pipelines e CI/CD/CT",
+     "Testes de ML e validação de dados",
+     "Skew entre treino e serviço e loja de features",
+     "Estratégias de deploy: sombra, canário e A/B",
+     "Monitoramento, drift e retreino",
+     "Dívida técnica e arquitetura de sistemas de ML",
+     "Cultura e métricas DORA"
+    ],
+    "exercicios": 54,
+    "questoes": 117
+   }
+  ]
+ },
+ "software": {
+  "topicos": 66,
+  "exercicios": 264,
+  "questoes": 396,
+  "laboratorios": 73,
+  "referencias": 258,
+  "areas": [
+   {
+    "nome": "Essenciais: Git e Docker",
+    "topicos": [
+     "Git no dia a dia",
+     "Desfazer coisas no Git sem pânico",
+     "Docker: imagens, containers e Dockerfile",
+     "Docker Compose e o ambiente de desenvolvimento"
+    ],
+    "exercicios": 16,
+    "questoes": 24
+   },
+   {
+    "nome": "Linux e linha de comando",
+    "topicos": [
+     "Arquivos, diretórios e permissões",
+     "Pipes, grep, find e companhia",
+     "Processos, serviços e logs",
+     "Rede no servidor: portas, curl, firewall e HTTPS",
+     "SSH e o roteiro de deploy"
+    ],
+    "exercicios": 20,
+    "questoes": 30
+   },
+   {
+    "nome": "Banco de dados",
+    "topicos": [
+     "SQL essencial: SELECT, WHERE, ORDER BY e NULL",
+     "JOINs: juntando tabelas",
+     "Agregação: GROUP BY, HAVING e as funções de resumo",
+     "Subconsultas, CTEs e window functions",
+     "Índices e o plano de execução (EXPLAIN)",
+     "Views e views materializadas",
+     "Triggers, procedures e functions",
+     "Transações, isolamento, locks e deadlocks",
+     "Modelagem e normalização na medida certa",
+     "NoSQL: quando usar e quando não"
+    ],
+    "exercicios": 40,
+    "questoes": 60
+   },
+   {
+    "nome": "Arquitetura e sistemas distribuídos",
+    "topicos": [
+     "Monolito, módulos e microsserviços",
+     "APIs HTTP bem feitas: REST, status, versionamento e paginação",
+     "Cache: onde, quanto tempo e como invalidar",
+     "Escalar e ficar de pé: balanceador, réplicas, timeouts e retries",
+     "Filas, mensageria e idempotência",
+     "Consistência em sistemas distribuídos: CAP, saga e outbox",
+     "Observabilidade: logs, métricas, tracing e SLOs"
+    ],
+    "exercicios": 28,
+    "questoes": 42
+   },
+   {
+    "nome": "APIs e protocolos de comunicação",
+    "topicos": [
+     "Como escolher o estilo de comunicação",
+     "REST × GraphQL",
+     "RPC, gRPC e SOAP",
+     "Webhooks: notificação assíncrona",
+     "Tempo real: WebSocket, SSE e WebRTC",
+     "Streaming com Kafka",
+     "IoT com MQTT",
+     "MCP: o protocolo para conectar LLMs a ferramentas",
+     "APIs abertas, de parceiros e privadas"
+    ],
+    "exercicios": 36,
+    "questoes": 54
+   },
+   {
+    "nome": "Segurança de aplicações",
+    "topicos": [
+     "Pensar como atacante: ameaças, OWASP e limites legais",
+     "Injeção: SQL e comandos",
+     "Autenticação: senhas, JWT, sessões e MFA",
+     "Autorização: BOLA, BFLA, mass assignment e campos expostos",
+     "SSRF, XSS, path traversal e CSRF",
+     "Segredos, logs, CORS, cabeçalhos e configuração segura",
+     "Dependências e cadeia de suprimentos",
+     "Onde praticar, ferramentas defensivas e checklist de revisão"
+    ],
+    "exercicios": 32,
+    "questoes": 48
+   },
+   {
+    "nome": "Padrões de projeto",
+    "topicos": [
+     "Padrões de projeto: visão geral e o que muda em Python",
+     "Padrões criacionais: Factory, Builder, Singleton e outros",
+     "Padrões estruturais: Adapter, Facade, Proxy, Bridge e Flyweight",
+     "Decorator e Composite",
+     "Strategy, Template Method e Command",
+     "Observer, eventos e pub/sub em processo",
+     "State, Chain of Responsibility, Iterator e Visitor",
+     "Padrões de backend: Repository, Unit of Work, DI, Service e DTO"
+    ],
+    "exercicios": 32,
+    "questoes": 48
+   },
+   {
+    "nome": "Testes",
+    "topicos": [
+     "Por que testar e que testes escrever",
+     "pytest essencial",
+     "Dublês e mocks: stub, fake, spy e unittest.mock",
+     "Testes de integração com banco de dados",
+     "Testes de API, HTTP simulado e contrato",
+     "TDD e código fácil de testar",
+     "Qualidade dos testes: cobertura, mutação, instáveis e propriedades",
+     "Estratégia de testes e testes no CI"
+    ],
+    "exercicios": 32,
+    "questoes": 48
+   },
+   {
+    "nome": "Algoritmos e estruturas de dados",
+    "topicos": [
+     "Big-O para decidir",
+     "Listas, dicionários e conjuntos",
+     "Pilhas, filas e heap (fila de prioridade)",
+     "Árvores e grafos: BFS, DFS e caminho mínimo",
+     "Ordenação e busca binária",
+     "Recursão, memoização e programação dinâmica",
+     "Padrões que resolvem a maioria dos problemas: dois ponteiros, janela deslizante e contagem"
+    ],
+    "exercicios": 28,
+    "questoes": 42
+   }
+  ]
+ }
+}

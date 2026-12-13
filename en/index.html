@@ -280,15 +280,10 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
   .teach h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: 8px; }
   .teach p { margin: 0; color: var(--ink-soft); }
 
-  /* outros apps */
-  .others { padding: 0 0 84px; }
-  .others h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 18px; }
-  .harpa { display: grid; grid-template-columns: 88px 1fr auto; gap: 20px; align-items: center; padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
-  .harpa img { width: 88px; height: 88px; border-radius: 20px; }
-  .harpa h3 { font-size: 1.3rem; font-weight: 600; }
-  .harpa p { margin: 4px 0 0; color: var(--ink-soft); font-size: 1rem; }
-  .harpa .links { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; font-size: 0.95rem; }
-  .harpa video.feature { grid-column: 1 / -1; border-radius: 12px; }
+  /* harpa: secao propria, no tom do icone */
+  .harpa { background: #3a1214; color: #fbeee6; }
+  .harpa .en, .harpa .meta { color: #dcb9a9; }
+  .harpa .shots img { width: 170px; }
 
   /* apoie */
   .apoio { padding: 0 0 84px; }
@@ -363,9 +358,7 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
     .orbita .shots img { width: 140px; }
     .fotons .shots img { width: 250px; }
     .periodico .shots figure { width: 250px; }
-    .harpa { grid-template-columns: 64px 1fr; }
-    .harpa img { width: 64px; height: 64px; }
-    .harpa .links { grid-column: 1 / -1; flex-direction: row; justify-content: flex-start; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .harpa .shots img { width: 140px; }
   }
 </style>
 </head>
@@ -520,6 +513,42 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
         </div>
       </div>
     </section>
+    <section class="game harpa" aria-labelledby="t-harpa">
+      <div class="wrap">
+        <div class="game-head">
+          <img src="../img/harpa-icone.png" alt="" width="192" height="192">
+          <div>
+            <h2 id="t-harpa">Harpa Cristã</h2>
+            <p class="en">All 640 hymns on your phone, for church, rehearsal and home.</p>
+          </div>
+        </div>
+        <div class="game-body">
+          <div>
+            <p>The 640 hymns of the Harpa Cristã (a Brazilian Christian hymnal), with lyrics search, lists and dark mode. No ads and fully offline. Portuguese only.</p>
+            <ul class="learn">
+              <li>Search by number, title or a line of the lyrics, without worrying about accents</li>
+              <li>Highlighted chorus, numbered verses and text at the size you want</li>
+              <li>Favourites, ready-made lists and your own lists, with a name and a colour</li>
+              <li>Dark mode and a screen that stays on while a hymn is open</li>
+            </ul>
+            <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.harpacrista">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
+              Get it free on Google Play
+            </a>
+            <p class="saiba"><a class="mais" href="harpa-crista/">More about Harpa Cristã</a></p>
+            <p class="meta">Android · Portuguese · no sign-up · <a href="../harpa-crista-privacidade/">privacy policy</a></p>
+          </div>
+          <div>
+            <video class="feature" controls preload="none" playsinline width="1920" height="1080" poster="../video/poster-harpa-en-16x9.jpg" aria-label="Harpa Cristã video, 1 minute and 29 seconds"><source src="../video/harpa-crista-en-16x9.mp4" type="video/mp4"></video>
+            <div class="shots" tabindex="0" aria-label="Harpa Cristã screens">
+              <img src="../img/harpa-home.jpg" alt="Home screen with search" width="360" height="806" loading="lazy">
+              <img src="../img/harpa-detail.jpg" alt="Reading a hymn" width="360" height="806" loading="lazy">
+              <img src="../img/harpa-favorites.jpg" alt="Favourite hymns" width="360" height="806" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
 
   <section class="school" id="school" aria-labelledby="t-school">
@@ -540,9 +569,10 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
           <div>
             <h3>AI in practice</h3>
             <p>From statistics to LLMs, from the notebook to production.</p>
-            <p class="numeros">75 topics · 454 exercises · 929 questions</p>
+            <p class="numeros">108 topics · 629 exercises · 1,438 questions</p>
             <ul><li>Statistics, A/B tests and causal inference</li><li>Machine learning, from regression to boosting</li><li>Neural networks, CNNs, RNNs and Transformers</li><li>LLMs, RAG, agents and MLOps</li></ul>
             <a class="btn btn-ink" href="https://ia.iluminarapps.com/" target="_blank" rel="noopener">Open the course</a>
+            <p class="saiba"><a href="../cursos/ia/">See everything the course covers (in Portuguese)</a></p>
           </div>
         </article><article class="ramo">
           <img src="../img/school-software.jpg" alt="The JOIN types lab in the software engineering course" width="540" height="960" loading="lazy">
@@ -552,6 +582,7 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
             <p class="numeros">66 topics · 264 exercises · 396 questions</p>
             <ul><li>SQL, indexes and transactions in a real console</li><li>Linux, Git and Docker</li><li>Architecture, APIs, queues and caching</li><li>Security, design patterns and testing</li></ul>
             <a class="btn btn-ink" href="https://software.iluminarapps.com/" target="_blank" rel="noopener">Open the course</a>
+            <p class="saiba"><a href="../cursos/engenharia-de-software/">See everything the course covers (in Portuguese)</a></p>
           </div>
         </article>
       </div>
@@ -580,22 +611,7 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
     </div>
   </section>
 
-  <section class="wrap others" aria-labelledby="t-others">
-    <h2 id="t-others">Other apps</h2>
-    <div class="harpa">
-      <img src="../img/harpa-icone.png" alt="" width="192" height="192">
-      <div>
-        <h3>Harpa Cristã</h3>
-        <p>The 640 hymns of the Harpa Cristã (a Brazilian Christian hymnal), with lyrics search, lists and dark mode. No ads and fully offline. Portuguese only.</p>
-      </div>
-      <div class="links">
-        <a class="btn btn-ink" href="https://play.google.com/store/apps/details?id=com.eduardo.harpacrista">Get it on Google Play</a>
-        <a class="mais" href="harpa-crista/">More about Harpa Cristã</a>
-        <a href="../harpa-crista-privacidade/">Privacy policy</a>
-      </div>
-      <video class="feature" controls preload="none" playsinline width="1920" height="1080" poster="../video/poster-harpa-en-16x9.jpg" aria-label="Harpa Cristã video, 1 minute and 29 seconds"><source src="../video/harpa-crista-en-16x9.mp4" type="video/mp4"></video>
-    </div>
-  </section>
+
   <section class="wrap apoio" id="support" aria-labelledby="t-apoio">
     <div class="apoio-box">
       <div>

@@ -485,7 +485,7 @@ def _dados_estruturados(lang, slug, app, t):
             + "</script>")
 
 
-def pagina(lang, slug, rotulo_video):
+def pagina(lang, slug, rotulo_video, artigos=()):
     app, t, ui = APPS[slug], APPS[slug][lang], UI[lang]
     raiz = "../../" if lang == "en" else "../"      # do diretorio da pagina ate a raiz do site
     inicio = "../"                                    # a pagina inicial do mesmo idioma
@@ -508,6 +508,15 @@ def pagina(lang, slug, rotulo_video):
         for s, a in APPS.items() if s != slug)
     ficha = "".join(f"<dt>{_e(k)}</dt><dd>{_e(v)}</dd>" for k, v in t["ficha"])
     privacidade = f"{raiz}{slug}-privacidade/"
+    deste = [a for a in reversed(list(artigos)) if a["app"] == slug]
+    artigos_html = ""
+    if deste:
+        artigo_o = "a" if slug == "harpa-crista" else "o"
+        titulo = (f"Artigos sobre {artigo_o} {t['nome']}" if lang == "pt"
+                  else f"Articles about {t['nome']} (in Portuguese)")
+        itens = "".join(f'<li><a href="{raiz}artigos/{a["slug"]}/">{_e(a["titulo"])}</a></li>' for a in deste)
+        artigos_html = f'<h2>{titulo}</h2><ul class="lista">{itens}</ul>'
+
     cabeca = "\n".join([
         f'<link rel="canonical" href="{url_da_pagina(lang, slug)}">',
         f'<link rel="alternate" hreflang="pt-BR" href="{url_da_pagina("pt", slug)}">',
@@ -572,6 +581,7 @@ def pagina(lang, slug, rotulo_video):
     <h2>{ui["ficha"]}</h2>
     <dl>{ficha}</dl>
     <p><a href="{privacidade}">{ui["politica"]}</a></p>
+    {artigos_html}
     <h2>{ui["outros"]}</h2>
     <ul class="outros">{outros}</ul>
   </div>
@@ -592,13 +602,13 @@ def urls():
     return [(url_da_pagina("pt", s), url_da_pagina("en", s)) for s in APPS]
 
 
-def gerar(rotulos_video):
+def gerar(rotulos_video, artigos=()):
     """rotulos_video: {slug: {lang: texto}} com a duracao conferida de cada video."""
     for slug in APPS:
         for lang in ("pt", "en"):
             destino = RAIZ / ("en" if lang == "en" else "") / slug / "index.html"
             destino.parent.mkdir(parents=True, exist_ok=True)
-            destino.write_text(pagina(lang, slug, rotulos_video[slug][lang]), encoding="utf-8")
+            destino.write_text(pagina(lang, slug, rotulos_video[slug][lang], artigos), encoding="utf-8")
 
 
 def link_da_inicial(lang, slug):
