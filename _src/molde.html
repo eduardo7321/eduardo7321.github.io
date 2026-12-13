@@ -146,15 +146,10 @@
   .teach h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: 8px; }
   .teach p { margin: 0; color: var(--ink-soft); }
 
-  /* outros apps */
-  .others { padding: 0 0 84px; }
-  .others h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 18px; }
-  .harpa { display: grid; grid-template-columns: 88px 1fr auto; gap: 20px; align-items: center; padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
-  .harpa img { width: 88px; height: 88px; border-radius: 20px; }
-  .harpa h3 { font-size: 1.3rem; font-weight: 600; }
-  .harpa p { margin: 4px 0 0; color: var(--ink-soft); font-size: 1rem; }
-  .harpa .links { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; font-size: 0.95rem; }
-  .harpa video.feature { grid-column: 1 / -1; border-radius: 12px; }
+  /* harpa: secao propria, no tom do icone */
+  .harpa { background: #3a1214; color: #fbeee6; }
+  .harpa .en, .harpa .meta { color: #dcb9a9; }
+  .harpa .shots img { width: 170px; }
 
   /* apoie */
   .apoio { padding: 0 0 84px; }
@@ -229,9 +224,7 @@
     .orbita .shots img { width: 140px; }
     .fotons .shots img { width: 250px; }
     .periodico .shots figure { width: 250px; }
-    .harpa { grid-template-columns: 64px 1fr; }
-    .harpa img { width: 64px; height: 64px; }
-    .harpa .links { grid-column: 1 / -1; flex-direction: row; justify-content: flex-start; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .harpa .shots img { width: 140px; }
   }
 </style>
 </head>
@@ -386,6 +379,42 @@
         </div>
       </div>
     </section>
+    <section class="game harpa" aria-labelledby="t-harpa">
+      <div class="wrap">
+        <div class="game-head">
+          <img src="{{raiz}}img/harpa-icone.png" alt="" width="192" height="192">
+          <div>
+            <h2 id="t-harpa">Harpa Cristã</h2>
+            <p class="en">{{harpa_tag}}</p>
+          </div>
+        </div>
+        <div class="game-body">
+          <div>
+            <p>{{harpa_p}}</p>
+            <ul class="learn">
+              <li>{{harpa_l1}}</li>
+              <li>{{harpa_l2}}</li>
+              <li>{{harpa_l3}}</li>
+              <li>{{harpa_l4}}</li>
+            </ul>
+            <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.harpacrista">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
+              {{btn_play_gratis}}
+            </a>
+            <p class="saiba">{{mais_crista}}</p>
+            <p class="meta">{{harpa_meta}} href="{{raiz}}harpa-crista-privacidade/"{{politica}}</p>
+          </div>
+          <div>
+            {{harpa_video}}
+            <div class="shots" tabindex="0" {{harpa_shots}}>
+              <img src="{{raiz}}img/harpa-home.jpg" {{harpa_alt1}} width="360" height="806" loading="lazy">
+              <img src="{{raiz}}img/harpa-detail.jpg" {{harpa_alt2}} width="360" height="806" loading="lazy">
+              <img src="{{raiz}}img/harpa-favorites.jpg" {{harpa_alt3}} width="360" height="806" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
 
   {{school}}
@@ -412,22 +441,7 @@
     </div>
   </section>
 
-  <section class="wrap others" aria-labelledby="t-others">
-    {{others_h2}}
-    <div class="harpa">
-      <img src="{{raiz}}img/harpa-icone.png" alt="" width="192" height="192">
-      <div>
-        <h3>Harpa Cristã</h3>
-        <p>{{harpa_p}}</p>
-      </div>
-      <div class="links">
-        <a class="btn btn-ink" href="https://play.google.com/store/apps/details?id=com.eduardo.harpacrista"{{btn_play}}
-        {{mais_crista}}
-        <a href="{{raiz}}harpa-crista-privacidade/"{{politica_maiusc}}
-      </div>
-      {{harpa_video}}
-    </div>
-  </section>
+
   {{apoio}}
   <section class="wrap talk" id="fale" aria-labelledby="t-talk">
     <div class="talk-box">
