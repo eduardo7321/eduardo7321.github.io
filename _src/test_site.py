@@ -295,5 +295,97 @@ class Busca(unittest.TestCase):
         self.assertNotIn("Disallow: /\n", robots)
 
 
+class PaginasDosApps(unittest.TestCase):
+    """Uma pagina por app, em pt e en, para a busca do Google (12/12/2026)."""
+    SLUGS = {"orbita": "com.eduardo.orbita", "laboratorio-de-fotons": "com.eduardo.laboratoriodefotons",
+             "laboratorio-periodico": "com.eduardo.laboratorioperiodico", "harpa-crista": "com.eduardo.harpacrista"}
+
+    @classmethod
+    def setUpClass(cls):
+        import gerar
+        gerar.main()
+        cls.pt = (RAIZ / "index.html").read_text(encoding="utf-8")
+        cls.en = (RAIZ / "en/index.html").read_text(encoding="utf-8")
+
+    def _pagina(self, lang, slug):
+        pasta = RAIZ / ("en/" if lang == "en" else "") / slug
+        return (pasta / "index.html").read_text(encoding="utf-8")
+
+    def test_existe_uma_pagina_por_app_e_idioma(self):
+        for slug, pacote in self.SLUGS.items():
+            for lang in ("pt", "en"):
+                h = self._pagina(lang, slug)
+                self.assertIn(f"play.google.com/store/apps/details?id={pacote}", h, (lang, slug))
+                self.assertEqual(len(re.findall(r"<h1", h)), 1, (lang, slug))
+                self.assertNotIn("{{", h)
+                self.assertIn(f'<link rel="canonical" href="https://iluminarapps.com/{"en/" if lang == "en" else ""}{slug}/">', h)
+                self.assertIn(f'hreflang="pt-BR" href="https://iluminarapps.com/{slug}/"', h)
+                self.assertIn(f'hreflang="en" href="https://iluminarapps.com/en/{slug}/"', h)
+                self.assertIn(f'-privacidade/"', h)
+
+    def test_titulo_e_descricao_proprios(self):
+        titulos, descs = set(), set()
+        for slug in self.SLUGS:
+            for lang in ("pt", "en"):
+                h = self._pagina(lang, slug)
+                titulos.add(re.search(r"<title>(.*?)</title>", h).group(1))
+                d = re.search(r'<meta name="description" content="([^"]*)"', h).group(1)
+                self.assertLessEqual(len(d), 160, (lang, slug, len(d)))
+                self.assertGreaterEqual(len(d), 70, (lang, slug))
+                descs.add(d)
+        self.assertEqual(len(titulos), 8)
+        self.assertEqual(len(descs), 8)
+
+    def test_texto_suficiente_para_a_busca(self):
+        for slug in self.SLUGS:
+            for lang in ("pt", "en"):
+                h = self._pagina(lang, slug)
+                corpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", h, flags=re.S)
+                palavras = len(re.sub(r"<[^>]+>", " ", corpo).split())
+                self.assertGreaterEqual(palavras, 300, (lang, slug, palavras))
+
+    def test_dados_estruturados_do_app(self):
+        for slug, pacote in self.SLUGS.items():
+            for lang in ("pt", "en"):
+                h = self._pagina(lang, slug)
+                m = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S)
+                ld = json.loads(m.group(1))
+                tipos = {n["@type"] for n in ld["@graph"]}
+                self.assertIn("MobileApplication", tipos)
+                self.assertIn("BreadcrumbList", tipos)
+                app = [n for n in ld["@graph"] if n["@type"] == "MobileApplication"][0]
+                self.assertTrue(app["url"].endswith(pacote))
+                self.assertNotIn("aggregateRating", app)
+
+    def test_so_a_harpa_diz_sem_anuncios(self):
+        for slug in self.SLUGS:
+            for lang in ("pt", "en"):
+                t = re.sub(r"<[^>]+>", " ", self._pagina(lang, slug)).lower()
+                diz = "sem anúncio" in t or "no ads" in t or "ad-free" in t
+                self.assertEqual(diz, slug == "harpa-crista", (lang, slug))
+
+    def test_caminhos_relativos_existem(self):
+        for slug in self.SLUGS:
+            for lang in ("pt", "en"):
+                pasta = RAIZ / ("en/" if lang == "en" else "") / slug
+                h = self._pagina(lang, slug)
+                for ref in re.findall(r'(?:src|href|poster)="([^"#:?]+)"', h):
+                    alvo = (pasta / ref).resolve()
+                    if alvo.is_dir():
+                        alvo = alvo / "index.html"
+                    self.assertTrue(alvo.exists(), (lang, slug, ref))
+
+    def test_inicio_liga_para_as_paginas(self):
+        for slug in self.SLUGS:
+            self.assertIn(f'href="{slug}/"', self.pt)
+            self.assertIn(f'href="{slug}/"', self.en)
+
+    def test_paginas_no_sitemap(self):
+        mapa = (RAIZ / "sitemap.xml").read_text(encoding="utf-8")
+        for slug in self.SLUGS:
+            self.assertIn(f"<loc>https://iluminarapps.com/{slug}/</loc>", mapa)
+            self.assertIn(f"<loc>https://iluminarapps.com/en/{slug}/</loc>", mapa)
+
+
 if __name__ == "__main__":
     unittest.main()

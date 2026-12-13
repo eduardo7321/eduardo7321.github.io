@@ -95,6 +95,8 @@
   .meta { font-size: 0.95rem; margin: 18px 0 0; }
   .meta a { text-underline-offset: 3px; }
   .feature { border-radius: 18px; overflow: hidden; }
+  .saiba { margin: 16px 0 0; font-weight: 700; }
+  .saiba a { text-underline-offset: 4px; }
   .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 26px 0 6px; }
   .shots img { scroll-snap-align: start; flex: 0 0 auto; border-radius: 14px; }
 
@@ -284,6 +286,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
               {{btn_play_gratis}}
             </a>
+            <p class="saiba">{{mais_orbita}}</p>
             <p class="meta">{{orb_meta}} href="{{raiz}}orbita-privacidade/"{{politica}}</p>
           </div>
           <div>
@@ -320,6 +323,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
               {{btn_play_gratis}}
             </a>
+            <p class="saiba">{{mais_fotons}}</p>
             <p class="meta">{{fot_meta}} href="{{raiz}}laboratorio-de-fotons-privacidade/"{{politica}}</p>
           </div>
           <div>
@@ -360,6 +364,7 @@
                 {{btn_jogar_web}}
               </a>
             </div>
+            <p class="saiba">{{mais_periodico}}</p>
             <p class="meta">{{per_meta}}</p>
           </div>
           <div>
@@ -415,6 +420,7 @@
       </div>
       <div class="links">
         <a class="btn btn-ink" href="https://play.google.com/store/apps/details?id=com.eduardo.harpacrista"{{btn_play}}
+        {{mais_crista}}
         <a href="{{raiz}}harpa-crista-privacidade/"{{politica_maiusc}}
       </div>
       {{harpa_video}}

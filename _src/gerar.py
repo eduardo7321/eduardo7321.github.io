@@ -8,6 +8,7 @@ import json
 import pathlib
 import re
 
+import paginas_apps
 import politica
 
 SRC = pathlib.Path(__file__).parent
@@ -69,6 +70,10 @@ def _sitemap_e_robots():
     alt = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{URL}"/>'
            f'<xhtml:link rel="alternate" hreflang="en" href="{URL}en/"/>')
     urls = [f"<url><loc>{URL}{pasta}</loc><lastmod>{hoje}</lastmod>{alt}</url>" for pasta, _ in IDIOMAS.values()]
+    for pt, en in paginas_apps.urls():
+        alt_app = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/>'
+                   f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
+        urls += [f"<url><loc>{u}</loc><lastmod>{hoje}</lastmod>{alt_app}</url>" for u in (pt, en)]
     (RAIZ / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -260,12 +265,15 @@ def _extras(lang, raiz):
             "school": _school(lang, raiz), "nav_school": '<a href="#school">School</a>',
             # Link do menu para a secao de doacao: so onde ela existe.
             "url": URL, "rodape_politicas": politica.rodape(lang, raiz),
+            **{"mais_" + s.split("-")[-1]: paginas_apps.link_da_inicial(lang, s) for s in paginas_apps.APPS},
             "nav_apoie": '<a href="#apoie">Apoie</a>' if lang == "pt" else '<a href="#support">Support</a>'}
 
 
 def main():
     politica.gerar()
     _sitemap_e_robots()
+    paginas_apps.gerar({"orbita": VIDEO_LABEL, "laboratorio-de-fotons": FOTONS_LABEL,
+                        "laboratorio-periodico": PERIODICO_LABEL, "harpa-crista": HARPA_LABEL})
     molde = (SRC / "molde.html").read_text(encoding="utf-8")
     for lang, (pasta, _) in IDIOMAS.items():
         textos = json.loads((SRC / "textos" / f"{lang}.json").read_text(encoding="utf-8"))
