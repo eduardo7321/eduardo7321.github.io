@@ -11,6 +11,7 @@ import re
 import artigos_gerar
 import paginas_apps
 import politica
+import sobre
 
 SRC = pathlib.Path(__file__).parent
 RAIZ = SRC.parent
@@ -71,7 +72,7 @@ def _sitemap_e_robots():
     alt = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{URL}"/>'
            f'<xhtml:link rel="alternate" hreflang="en" href="{URL}en/"/>')
     urls = [f"<url><loc>{URL}{pasta}</loc><lastmod>{hoje}</lastmod>{alt}</url>" for pasta, _ in IDIOMAS.values()]
-    for pt, en in paginas_apps.urls():
+    for pt, en in paginas_apps.urls() + sobre.urls():
         alt_app = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/>'
                    f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
         urls += [f"<url><loc>{u}</loc><lastmod>{hoje}</lastmod>{alt_app}</url>" for u in (pt, en)]
@@ -268,6 +269,7 @@ def _extras(lang, raiz):
             # Link do menu para a secao de doacao: so onde ela existe.
             "url": URL, "rodape_politicas": politica.rodape(lang, raiz),
             **{"mais_" + s.split("-")[-1]: paginas_apps.link_da_inicial(lang, s) for s in paginas_apps.APPS},
+            "nav_sobre": '<a href="sobre/">Sobre</a>' if lang == "pt" else '<a href="about/">About</a>',
             "nav_artigos": '<a href="artigos/">Artigos</a>' if lang == "pt" else "",
             "nav_apoie": '<a href="#apoie">Apoie</a>' if lang == "pt" else '<a href="#support">Support</a>'}
 
@@ -276,6 +278,7 @@ def main():
     politica.gerar()
     _sitemap_e_robots()
     artigos_gerar.gerar()
+    sobre.gerar()
     paginas_apps.gerar({"orbita": VIDEO_LABEL, "laboratorio-de-fotons": FOTONS_LABEL,
                         "laboratorio-periodico": PERIODICO_LABEL, "harpa-crista": HARPA_LABEL})
     molde = (SRC / "molde.html").read_text(encoding="utf-8")
