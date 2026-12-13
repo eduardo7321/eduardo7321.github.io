@@ -21,13 +21,13 @@ No Órbita, cada passo vale **1 segundo** de voo. A gravidade usa os valores rea
 
 $$ <var>a</var> = <var>μ</var> / <var>r</var><sup>2</sup>
 
-A 400 km de altura, *r* é 6.371 + 400 = 6.771 km, e a gravidade ainda vale 8,69 m/s², quase os 9,8 m/s² do chão. Quem está em órbita não flutua por falta de gravidade: flutua porque está caindo junto com a nave.
+Aqui, *a* é a aceleração que a gravidade dá ao foguete, em m/s², e *r* é a distância até o centro da Terra, não até o chão. A 400 km de altura, *r* é 6.371 + 400 = 6.771 km, e a gravidade ainda vale 8,69 m/s², quase os 9,8 m/s² do chão. Quem está em órbita não flutua por falta de gravidade: flutua porque está caindo junto com a nave.
 
 Para ficar numa órbita circular, a velocidade e o tempo de uma volta saem de duas fórmulas:
 
 $$ <var>v</var> = √(<var>μ</var> / <var>r</var>) &nbsp;&nbsp;&nbsp;&nbsp; <var>T</var> = 2π √(<var>r</var><sup>3</sup> / <var>μ</var>)
 
-A 400 km, perto da altura da Estação Espacial Internacional, isso dá 7,67 km/s e 92,4 minutos por volta.
+*v* é a velocidade que o foguete precisa ter para a queda acompanhar a curva da Terra, e *T* é o tempo de uma volta completa. O 2π aparece porque uma volta é um círculo inteiro: π é o mesmo 3,14 da circunferência. A 400 km, perto da altura da Estação Espacial Internacional, isso dá 7,67 km/s e 92,4 minutos por volta.
 
 A pergunta é: **como** dar cada passo. Existem vários métodos, e a diferença entre eles é enorme.
 
@@ -56,7 +56,7 @@ $$ <var>x</var><sub>novo</sub> = <var>x</var> + <var>v</var> · Δ<var>t</var> +
 
 $$ <var>v</var><sub>novo</sub> = <var>v</var> + ½ (<var>a</var> + <var>a</var><sub>novo</sub>) · Δ<var>t</var>
 
-Repare que a diferença para o Euler é pequena no papel: um termo a mais na posição e uma média na velocidade. Na prática, é a diferença entre uma órbita que fecha e uma que foge.
+O índice "novo" indica o valor ao fim do passo, e *a* novo é a gravidade já na posição nova. O ½ é o que faz a média entre a gravidade do começo e a do fim. Repare que a diferença para o Euler é pequena no papel: um termo a mais na posição e uma média na velocidade. Na prática, é a diferença entre uma órbita que fecha e uma que foge.
 
 O Verlet tem uma propriedade especial: ele é **simplético**. Na prática, isso quer dizer que o erro de energia não se acumula. Ele oscila um pouquinho para cima e para baixo e volta, em vez de crescer sem parar. A órbita fecha.
 
@@ -64,7 +64,7 @@ Dá para medir isso com a energia da órbita por quilo de foguete, que soma o mo
 
 $$ <var>E</var> = <var>v</var><sup>2</sup> / 2 − <var>μ</var> / <var>r</var>
 
-Sem motor, *E* não pode mudar: é a conservação da energia. Nas 10 voltas da tabela, o Euler mudou a energia em 11%. O Verlet mudou em 0,00000000004%, ou seja, praticamente nada.
+O primeiro termo, *v*²/2, é a energia do movimento; o segundo, −*μ*/*r*, é a energia da altura, negativa porque o foguete está preso à Terra. Sem motor, *E* não pode mudar: é a conservação da energia. Nas 10 voltas da tabela, o Euler mudou a energia em 11%. O Verlet mudou em 0,00000000004%, ou seja, praticamente nada.
 
 Nas mesmas 100 voltas da tabela, a altura do foguete variou entre 400,000 e 400,004 km, ou seja, **4 metros**. Fizemos o mesmo teste com uma órbita bem esticada, de 300 km no ponto mais baixo e 40.000 km no mais alto. Depois de 100 voltas, as duas alturas continuavam iguais às do começo.
 

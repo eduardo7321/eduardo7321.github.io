@@ -419,6 +419,7 @@ class Artigos(unittest.TestCase):
             self.assertNotIn("{{", h)
             self.assertNotIn("**", h)
             self.assertNotIn("](", h)                               # link markdown convertido
+            self.assertNotIn("&lt;", h)                             # HTML escapado no meio do texto
             ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S).group(1))
             art = [n for n in ld["@graph"] if n["@type"] == "Article"][0]
             self.assertEqual(art["datePublished"], a["data"])
