@@ -149,6 +149,9 @@
   .texto strong { color: var(--ink); }
   .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
   .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
   .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
   .formula var { font-style: italic; }
   .formula sub, .formula sup { font-size: 0.7em; }
@@ -196,6 +199,7 @@
     <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2026-12-12">12 de dezembro de 2026</time>.</p>
     <div class="texto">
 <p>No Órbita, o foguete não anda sobre trilhos. Ele obedece à gravidade real da Terra: se você acelerar demais, ele escapa; se acelerar de menos, ele cai; se acertar, ele fica dando voltas para sempre. Para isso funcionar, o jogo precisa calcular, várias vezes por segundo, onde o foguete está e para onde ele vai.</p>
+<figure><img src="../../img/orbita-tela-4-voo.jpg" alt="Tela do Órbita com o foguete em voo e a linha da trajetória prevista" loading="lazy"><figcaption>No jogo, a linha mostra para onde o foguete vai, recalculada enquanto você pilota.</figcaption></figure>
 <p>Parece simples, mas existe um jeito de fazer essa conta que está certo no papel e dá errado na prática: o foguete ganha energia do nada e vai se afastando da Terra sozinho. Este artigo conta como o jogo evita isso, com números que medimos.</p>
 <h2>O computador não resolve a órbita de uma vez</h2>
 <p>Na escola, a órbita aparece como uma fórmula pronta. No jogo não dá para usar só a fórmula, porque o jogador liga e desliga o motor quando quer. O caminho é dar passos pequenos:</p>
@@ -213,6 +217,8 @@
 <p>O problema é que, durante aquele segundo, o foguete faz uma curva, e o Euler anda em linha reta. A cada passo ele termina um pouco mais longe da Terra do que deveria. O erro é pequeno, mas sempre para o mesmo lado, e se acumula.</p>
 <p>Medimos o efeito colocando um foguete numa órbita circular a 400 km e deixando ele voar sem motor, com passo de 1 segundo:</p>
 <div class="tabela"><table><thead><tr><th scope="col">Método</th><th scope="col">Depois de 1 volta</th><th scope="col">Depois de 10 voltas</th><th scope="col">Depois de 100 voltas</th></tr></thead><tbody><tr><td>Euler</td><td>496 km</td><td>1.243 km</td><td>5.441 km</td></tr><tr><td>Verlet (o do jogo)</td><td>400 km</td><td>400 km</td><td>400 km</td></tr></tbody></table></div>
+
+<figure><img src="../../img/artigos/orbita-euler-verlet.svg" alt="Gráfico: a Terra no centro, a órbita do Verlet fechando em 400 km e a do Euler em espiral até 1.243 km" loading="lazy"><figcaption>As mesmas 10 voltas da tabela, desenhadas em escala. A linha amarela (Verlet) passa sempre pelo mesmo lugar; a vermelha (Euler) abre uma espiral, e o ponto marca onde o foguete termina.</figcaption></figure>
 <p>Com Euler, o foguete sobe quase 100 km na primeira volta, sem ninguém tocar no motor. Em 100 voltas ele está a mais de 5 mil km de altura. Num jogo sobre órbitas, seria um desastre: o jogador faria tudo certo e veria a órbita fugir.</p>
 <h2>O método que o jogo usa: Velocity Verlet</h2>
 <p>O Órbita usa um método chamado <strong>Velocity Verlet</strong>. A ideia é usar a gravidade do começo <strong>e</strong> a do fim de cada passo, e mudar a velocidade pela média das duas. Assim a curva que o foguete faz durante aquele segundo entra na conta:</p>
@@ -239,9 +245,14 @@
 <p>Nem tudo saiu certo de primeira. Numa das primeiras versões, o foguete funcionava no computador e não decolava no celular.</p>
 <p>A causa era uma palavra: <code>UP</code>. No Godot, o motor do jogo, <code>Vector2.UP</code> quer dizer "para cima <strong>na tela</strong>". Só que na tela o eixo vertical cresce para baixo, e na física ele cresce para cima. Resultado: o código que deveria empurrar o foguete para longe da Terra empurrava em direção ao centro dela. No computador o erro não aparecia porque o primeiro movimento do mouse redefinia a mira.</p>
 <p>Hoje existe uma regra escrita no projeto: na parte da física, ninguém usa <code>Vector2.UP</code>. A direção "para cima" é sempre calculada a partir da posição do foguete em relação ao centro do planeta.</p>
+<h2>De onde vêm essas contas</h2>
+<p>Nenhuma dessas fórmulas foi inventada para o jogo. Elas têm séculos de história:</p>
+<ul><li><strong>Johannes Kepler</strong>, astrônomo alemão, estudou as observações de Marte feitas por Tycho Brahe e concluiu que as órbitas dos planetas são elipses (<em>Astronomia Nova</em>, 1609). Em 1619 (<em>Harmonices Mundi</em>), mostrou que o quadrado do tempo de uma volta é proporcional ao cubo do tamanho da órbita. É de onde vem o <em>r</em>³ dentro da fórmula de <em>T</em>.</li><li><strong>Isaac Newton</strong> explicou por que Kepler estava certo. A lei da gravitação universal, publicada nos <em>Principia</em> em 1687, é a fórmula <em>a</em> = <em>μ</em>/<em>r</em>², e as leis de Kepler saem dela. A imagem da órbita como queda que nunca chega ao chão também é dele: o "canhão de Newton", que dispara do alto de uma montanha cada vez mais rápido, até a bala dar a volta na Terra.</li><li><strong>Leonhard Euler</strong>, matemático suíço, publicou o método do passo a passo em 1768, no livro <em>Institutiones calculi integralis</em>. Foi um dos primeiros jeitos de resolver esse tipo de equação com contas repetidas, muito antes de existir computador.</li><li><strong>Carl Størmer</strong>, matemático norueguês, usou em 1907 o método que hoje chamamos de Verlet para calcular o caminho de partículas elétricas vindas do Sol no campo magnético da Terra, para entender a aurora boreal. <strong>Loup Verlet</strong>, físico francês, chegou ao mesmo método em 1967 para simular o movimento de moléculas, e o nome dele ficou. A forma que o Órbita usa, chamada Velocity Verlet, foi publicada por William Swope e colegas em 1982.</li><li><strong>Carl Runge</strong> (1895) e <strong>Wilhelm Kutta</strong> (1901), matemáticos alemães, criaram a família de métodos que leva os dois nomes. O RK4 é o mais famoso deles.</li></ul>
 <h2>O que dá para aprender com isso</h2>
 <p>A lição vale para além dos jogos: uma conta pode estar certa no papel e errada no computador, porque o computador anda em passos. Escolher <strong>como</strong> dar cada passo é tão importante quanto conhecer a lei da física.</p>
 <p>No Órbita, você não vê nada disso na tela, e é essa a ideia. Você vê o foguete subir, a linha da trajetória se fechar e a órbita se manter volta após volta, como aconteceria no espaço.</p>
+<h2>Fontes</h2>
+<ul><li>Kepler, J. <em>Astronomia Nova</em> (1609) e <em>Harmonices Mundi</em> (1619).</li><li>Newton, I. <em>Philosophiæ Naturalis Principia Mathematica</em> (1687).</li><li>Euler, L. <em>Institutiones calculi integralis</em>, volume 1 (1768).</li><li>Verlet, L. "Computer experiments on classical fluids". <em>Physical Review</em> 159 (1967).</li><li>Swope, W. C.; Andersen, H. C.; Berens, P. H.; Wilson, K. R. <em>Journal of Chemical Physics</em> 76 (1982).</li><li>Hairer, E.; Lubich, C.; Wanner, G. "Geometric numerical integration illustrated by the Störmer–Verlet method". <em>Acta Numerica</em> 12 (2003). Conta a história do método, de Størmer a Verlet.</li><li>Runge, C. <em>Mathematische Annalen</em> 46 (1895); Kutta, W. <em>Zeitschrift für Mathematik und Physik</em> 46 (1901).</li><li>Valores da Terra: raio médio de 6.371 km e μ = 398.600,4418 km³/s², os mesmos usados no código do jogo.</li><li>As medições de Euler, Verlet e RK4 foram feitas por nós, com a gravidade e o passo de 1 segundo do jogo.</li></ul>
     </div>
     <aside class="chamada" aria-label="Jogue o Órbita">
       <img src="../../img/orbita-icone.png" alt="" width="192" height="192">

@@ -438,6 +438,14 @@ class Artigos(unittest.TestCase):
         art = self._html(self.lista[0]["slug"])
         self.assertGreaterEqual(art.count('class="formula"'), 5)
 
+    def test_imagem_vira_figura(self):
+        import artigos_gerar
+        h = artigos_gerar.md_para_html('![Órbita em espiral](img/artigos/x.svg "Legenda com *ênfase*")', raiz="../../")
+        self.assertIn('<figure><img src="../../img/artigos/x.svg" alt="Órbita em espiral" loading="lazy">', h)
+        self.assertIn("<figcaption>Legenda com <em>ênfase</em></figcaption></figure>", h)
+        art = self._html(self.lista[0]["slug"])
+        self.assertGreaterEqual(art.count("<figure>"), 2)
+
     def test_lista_de_artigos(self):
         h = (RAIZ / "artigos" / "index.html").read_text(encoding="utf-8")
         for a in self.lista:

@@ -3,7 +3,7 @@ e a lista em artigos/index.html.   Chamado pelo gerar.py.
 
 Formato do arquivo: linhas "chave: valor" (titulo, descricao, data, app, serie), uma linha "---"
 e o texto em markdown: ## subtitulo, paragrafos, listas "- ", **negrito**, *italico*, `codigo`,
-[texto](endereco), tabelas com "|" e formulas: linha "$$ " seguida de HTML (var, sub, sup). O nome do arquivo da a data e o endereco do artigo.
+[texto](endereco), tabelas com "|", imagens ![alt](img/... "legenda") e formulas: linha "$$ " seguida de HTML (var, sub, sup). O nome do arquivo da a data e o endereco do artigo.
 
 Regra da casa para o texto: so numero medido ou com fonte; simplificacao de jogo dita como tal.
 """
@@ -70,7 +70,7 @@ def _tabela(linhas):
     return f'<div class="tabela"><table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>'
 
 
-def md_para_html(md):
+def md_para_html(md, raiz=""):
     """Blocos de tabela viram <table>; o resto passa pelo conversor das politicas (com links)."""
     saida, bloco, tabela = [], [], []
 
@@ -85,6 +85,17 @@ def md_para_html(md):
             bloco.clear()
 
     for linha in md.splitlines():
+        img = re.fullmatch(r'!\[([^\]]*)\]\(([^)\s]+)(?: "([^"]*)")?\)', linha.strip())
+        if img:
+            # imagem: ![texto alternativo](caminho a partir da raiz do site "legenda")
+            fecha_bloco()
+            if tabela:
+                saida.append(_tabela(tabela))
+                tabela.clear()
+            alt, src, legenda = img.groups()
+            cap = f"<figcaption>{_inline(legenda)}</figcaption>" if legenda else ""
+            saida.append(f'<figure><img src="{raiz}{_e(src)}" alt="{_e(alt)}" loading="lazy">{cap}</figure>')
+            continue
         if linha.startswith("$$ "):
             # formula: HTML escrito a mao no proprio artigo (var, sub, sup), passa sem escapar
             fecha_bloco()
@@ -120,6 +131,9 @@ CSS_ARTIGO = """
   .texto strong { color: var(--ink); }
   .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
   .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
   .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
   .formula var { font-style: italic; }
   .formula sub, .formula sup { font-size: 0.7em; }
@@ -234,7 +248,7 @@ def pagina_artigo(a, todos):
     <h1>{_e(a["titulo"])}</h1>
     <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="{a["data"]}">{data_por_extenso(a["data"])}</time>.</p>
     <div class="texto">
-{md_para_html(a["md"])}
+{md_para_html(a["md"], raiz)}
     </div>
     <aside class="chamada" aria-label="Jogue o {_e(t["nome"])}">
       <img src="{raiz}img/{app["icone"]}" alt="" width="192" height="192">

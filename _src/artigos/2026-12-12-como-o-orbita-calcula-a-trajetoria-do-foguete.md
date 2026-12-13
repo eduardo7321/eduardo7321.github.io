@@ -6,6 +6,8 @@ serie: Bastidores dos jogos
 ---
 No Órbita, o foguete não anda sobre trilhos. Ele obedece à gravidade real da Terra: se você acelerar demais, ele escapa; se acelerar de menos, ele cai; se acertar, ele fica dando voltas para sempre. Para isso funcionar, o jogo precisa calcular, várias vezes por segundo, onde o foguete está e para onde ele vai.
 
+![Tela do Órbita com o foguete em voo e a linha da trajetória prevista](img/orbita-tela-4-voo.jpg "No jogo, a linha mostra para onde o foguete vai, recalculada enquanto você pilota.")
+
 Parece simples, mas existe um jeito de fazer essa conta que está certo no papel e dá errado na prática: o foguete ganha energia do nada e vai se afastando da Terra sozinho. Este artigo conta como o jogo evita isso, com números que medimos.
 
 ## O computador não resolve a órbita de uma vez
@@ -45,6 +47,8 @@ Medimos o efeito colocando um foguete numa órbita circular a 400 km e deixando 
 |---|---|---|---|
 | Euler | 496 km | 1.243 km | 5.441 km |
 | Verlet (o do jogo) | 400 km | 400 km | 400 km |
+
+![Gráfico: a Terra no centro, a órbita do Verlet fechando em 400 km e a do Euler em espiral até 1.243 km](img/artigos/orbita-euler-verlet.svg "As mesmas 10 voltas da tabela, desenhadas em escala. A linha amarela (Verlet) passa sempre pelo mesmo lugar; a vermelha (Euler) abre uma espiral, e o ponto marca onde o foguete termina.")
 
 Com Euler, o foguete sobe quase 100 km na primeira volta, sem ninguém tocar no motor. Em 100 voltas ele está a mais de 5 mil km de altura. Num jogo sobre órbitas, seria um desastre: o jogador faria tudo certo e veria a órbita fugir.
 
@@ -96,8 +100,30 @@ A causa era uma palavra: `UP`. No Godot, o motor do jogo, `Vector2.UP` quer dize
 
 Hoje existe uma regra escrita no projeto: na parte da física, ninguém usa `Vector2.UP`. A direção "para cima" é sempre calculada a partir da posição do foguete em relação ao centro do planeta.
 
+## De onde vêm essas contas
+
+Nenhuma dessas fórmulas foi inventada para o jogo. Elas têm séculos de história:
+
+- **Johannes Kepler**, astrônomo alemão, estudou as observações de Marte feitas por Tycho Brahe e concluiu que as órbitas dos planetas são elipses (*Astronomia Nova*, 1609). Em 1619 (*Harmonices Mundi*), mostrou que o quadrado do tempo de uma volta é proporcional ao cubo do tamanho da órbita. É de onde vem o *r*³ dentro da fórmula de *T*.
+- **Isaac Newton** explicou por que Kepler estava certo. A lei da gravitação universal, publicada nos *Principia* em 1687, é a fórmula *a* = *μ*/*r*², e as leis de Kepler saem dela. A imagem da órbita como queda que nunca chega ao chão também é dele: o "canhão de Newton", que dispara do alto de uma montanha cada vez mais rápido, até a bala dar a volta na Terra.
+- **Leonhard Euler**, matemático suíço, publicou o método do passo a passo em 1768, no livro *Institutiones calculi integralis*. Foi um dos primeiros jeitos de resolver esse tipo de equação com contas repetidas, muito antes de existir computador.
+- **Carl Størmer**, matemático norueguês, usou em 1907 o método que hoje chamamos de Verlet para calcular o caminho de partículas elétricas vindas do Sol no campo magnético da Terra, para entender a aurora boreal. **Loup Verlet**, físico francês, chegou ao mesmo método em 1967 para simular o movimento de moléculas, e o nome dele ficou. A forma que o Órbita usa, chamada Velocity Verlet, foi publicada por William Swope e colegas em 1982.
+- **Carl Runge** (1895) e **Wilhelm Kutta** (1901), matemáticos alemães, criaram a família de métodos que leva os dois nomes. O RK4 é o mais famoso deles.
+
 ## O que dá para aprender com isso
 
 A lição vale para além dos jogos: uma conta pode estar certa no papel e errada no computador, porque o computador anda em passos. Escolher **como** dar cada passo é tão importante quanto conhecer a lei da física.
 
 No Órbita, você não vê nada disso na tela, e é essa a ideia. Você vê o foguete subir, a linha da trajetória se fechar e a órbita se manter volta após volta, como aconteceria no espaço.
+
+## Fontes
+
+- Kepler, J. *Astronomia Nova* (1609) e *Harmonices Mundi* (1619).
+- Newton, I. *Philosophiæ Naturalis Principia Mathematica* (1687).
+- Euler, L. *Institutiones calculi integralis*, volume 1 (1768).
+- Verlet, L. "Computer experiments on classical fluids". *Physical Review* 159 (1967).
+- Swope, W. C.; Andersen, H. C.; Berens, P. H.; Wilson, K. R. *Journal of Chemical Physics* 76 (1982).
+- Hairer, E.; Lubich, C.; Wanner, G. "Geometric numerical integration illustrated by the Störmer–Verlet method". *Acta Numerica* 12 (2003). Conta a história do método, de Størmer a Verlet.
+- Runge, C. *Mathematische Annalen* 46 (1895); Kutta, W. *Zeitschrift für Mathematik und Physik* 46 (1901).
+- Valores da Terra: raio médio de 6.371 km e μ = 398.600,4418 km³/s², os mesmos usados no código do jogo.
+- As medições de Euler, Verlet e RK4 foram feitas por nós, com a gravidade e o passo de 1 segundo do jogo.
