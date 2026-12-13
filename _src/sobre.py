@@ -13,6 +13,7 @@ SRC = pathlib.Path(__file__).parent
 RAIZ = SRC.parent
 URL = "https://iluminarapps.com/"
 LINKEDIN = "https://www.linkedin.com/in/eduardojose184/"
+LATTES = "http://lattes.cnpq.br/3546466947253424"
 
 TEXTOS = {
     "pt": {
@@ -70,9 +71,10 @@ TEXTOS = {
             "criança, sonhava em ser cientista; hoje coloca a ciência dentro dos jogos.",
             "É pós-graduado em gestão de projetos e em análise e desenvolvimento de sistemas, e está cursando "
             "pós-graduação em inteligência artificial e aprendizado de máquina. Também é professor de Escola "
-            "Bíblica Dominical e escreve poesia.",
+            "Bíblica Dominical e escreve poesia. Na engenharia mecânica, tem trabalhos apresentados em "
+            "congressos da área.",
         ],
-        "linkedin": "Eduardo no LinkedIn",
+        "linkedin": "Eduardo no LinkedIn", "lattes": "Currículo Lattes",
         "apps_h": "Nossos apps",
         "contato": "Quer falar com a gente? Use o <a href=\"{raiz}#fale\">formulário de contato</a>.",
         "rodape": "Jogos para aprender, feitos no Brasil por Eduardo Silva.",
@@ -134,9 +136,10 @@ TEXTOS = {
             "dreamed of being a scientist; today he puts science inside games.",
             "He holds postgraduate degrees in project management and in systems analysis and development, and "
             "is studying for a postgraduate degree in artificial intelligence and machine learning. He also "
-            "teaches Sunday school and writes poetry.",
+            "teaches Sunday school and writes poetry. As a mechanical engineer, he has presented papers at "
+            "engineering conferences.",
         ],
-        "linkedin": "Eduardo on LinkedIn",
+        "linkedin": "Eduardo on LinkedIn", "lattes": "Lattes CV (Brazilian research CV)",
         "apps_h": "Our apps",
         "contato": "Want to talk to us? Use the <a href=\"{raiz}en/#fale\">contact form</a>.",
         "rodape": "Games for learning, made in Brazil by Eduardo Silva.",
@@ -191,7 +194,7 @@ def pagina(lang):
          "sameAs": ["https://www.instagram.com/iluminarapps/"]},
         {"@type": "Person", "@id": URL + "#eduardo", "name": "Eduardo Silva",
          "jobTitle": "Engenheiro de software" if lang == "pt" else "Software engineer",
-         "sameAs": [LINKEDIN]},
+         "sameAs": [LINKEDIN, LATTES]},
     ]}
     secoes = ""
     for titulo, pars in t["secoes"]:
@@ -245,7 +248,7 @@ def pagina(lang):
     <ul class="difs">{difs}</ul>
     <h2>{_e(t["quem_h"])}</h2>
     {quem}
-    <p><a href="{LINKEDIN}" rel="noopener">{_e(t["linkedin"])}</a></p>
+    <p><a href="{LINKEDIN}" rel="noopener">{_e(t["linkedin"])}</a> · <a href="{LATTES}" rel="noopener">{_e(t["lattes"])}</a></p>
     <h2>{_e(t["apps_h"])}</h2>
     <ul class="apps-sobre">{apps}</ul>
     <p>{t["contato"].format(raiz=raiz)}</p>

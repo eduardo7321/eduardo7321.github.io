@@ -506,6 +506,7 @@ class SobreNos(unittest.TestCase):
         self.assertIn('<link rel="canonical" href="https://iluminarapps.com/en/about/">', self.h["en"])
         for h in self.h.values():
             self.assertIn("https://www.linkedin.com/in/eduardojose184/", h)
+            self.assertIn("http://lattes.cnpq.br/3546466947253424", h)
             self.assertNotIn("jsessionid", h)
         self.assertIn('href="sobre/"', self.pt)
         self.assertIn('href="about/"', self.en)
