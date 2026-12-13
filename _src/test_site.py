@@ -387,5 +387,77 @@ class PaginasDosApps(unittest.TestCase):
             self.assertIn(f"<loc>https://iluminarapps.com/en/{slug}/</loc>", mapa)
 
 
+class Artigos(unittest.TestCase):
+    """Secao de artigos em portugues: /artigos/ e /artigos/<slug>/ (13/12/2026)."""
+    @classmethod
+    def setUpClass(cls):
+        import gerar, artigos_gerar as artigos
+        gerar.main()
+        cls.lista = artigos.carregar()
+        cls.pt = (RAIZ / "index.html").read_text(encoding="utf-8")
+
+    def _html(self, slug):
+        return (RAIZ / "artigos" / slug / "index.html").read_text(encoding="utf-8")
+
+    def test_tem_artigo(self):
+        self.assertGreaterEqual(len(self.lista), 1)
+
+    def test_cabecalho_dos_artigos(self):
+        import paginas_apps
+        for a in self.lista:
+            self.assertTrue(a["titulo"])
+            self.assertLessEqual(len(a["descricao"]), 160, a["slug"])
+            self.assertRegex(a["data"], r"^\d{4}-\d{2}-\d{2}$")
+            self.assertIn(a["app"], paginas_apps.APPS)
+
+    def test_pagina_do_artigo(self):
+        for a in self.lista:
+            h = self._html(a["slug"])
+            self.assertEqual(len(re.findall(r"<h1", h)), 1)
+            self.assertIn(f'<link rel="canonical" href="https://iluminarapps.com/artigos/{a["slug"]}/">', h)
+            self.assertIn(f'href="../../{a["app"]}/"', h)           # leva para a pagina do app
+            self.assertNotIn("{{", h)
+            self.assertNotIn("**", h)
+            self.assertNotIn("](", h)                               # link markdown convertido
+            ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S).group(1))
+            art = [n for n in ld["@graph"] if n["@type"] == "Article"][0]
+            self.assertEqual(art["datePublished"], a["data"])
+            self.assertEqual(art["author"]["name"], "Eduardo Silva")
+
+    def test_tabela_vira_html(self):
+        h = self._html(self.lista[-1]["slug"])
+        self.assertIn("<table", h)
+        self.assertNotIn("|---", h)
+
+    def test_lista_de_artigos(self):
+        h = (RAIZ / "artigos" / "index.html").read_text(encoding="utf-8")
+        for a in self.lista:
+            self.assertIn(f'href="{a["slug"]}/"', h)
+        self.assertIn('<link rel="canonical" href="https://iluminarapps.com/artigos/">', h)
+
+    def test_mais_novo_primeiro(self):
+        datas = [a["data"] for a in self.lista]
+        self.assertEqual(datas, sorted(datas))
+        h = (RAIZ / "artigos" / "index.html").read_text(encoding="utf-8")
+        pos = [h.index(f'href="{a["slug"]}/"') for a in self.lista]
+        self.assertEqual(pos, sorted(pos, reverse=True))
+
+    def test_inicio_e_sitemap(self):
+        self.assertIn('href="artigos/"', self.pt)
+        mapa = (RAIZ / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertIn("<loc>https://iluminarapps.com/artigos/</loc>", mapa)
+        for a in self.lista:
+            self.assertIn(f"<loc>https://iluminarapps.com/artigos/{a['slug']}/</loc>", mapa)
+
+    def test_caminhos_relativos_existem(self):
+        for pasta in [RAIZ / "artigos"] + [RAIZ / "artigos" / a["slug"] for a in self.lista]:
+            h = (pasta / "index.html").read_text(encoding="utf-8")
+            for ref in re.findall(r'(?:src|href)="([^"#:?]+)"', h):
+                alvo = (pasta / ref).resolve()
+                if alvo.is_dir():
+                    alvo = alvo / "index.html"
+                self.assertTrue(alvo.exists(), (pasta, ref))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -8,6 +8,7 @@ import json
 import pathlib
 import re
 
+import artigos_gerar
 import paginas_apps
 import politica
 
@@ -74,6 +75,7 @@ def _sitemap_e_robots():
         alt_app = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/>'
                    f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
         urls += [f"<url><loc>{u}</loc><lastmod>{hoje}</lastmod>{alt_app}</url>" for u in (pt, en)]
+    urls += [f"<url><loc>{u}</loc></url>" for u in artigos_gerar.urls()]
     (RAIZ / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -266,12 +268,14 @@ def _extras(lang, raiz):
             # Link do menu para a secao de doacao: so onde ela existe.
             "url": URL, "rodape_politicas": politica.rodape(lang, raiz),
             **{"mais_" + s.split("-")[-1]: paginas_apps.link_da_inicial(lang, s) for s in paginas_apps.APPS},
+            "nav_artigos": '<a href="artigos/">Artigos</a>' if lang == "pt" else "",
             "nav_apoie": '<a href="#apoie">Apoie</a>' if lang == "pt" else '<a href="#support">Support</a>'}
 
 
 def main():
     politica.gerar()
     _sitemap_e_robots()
+    artigos_gerar.gerar()
     paginas_apps.gerar({"orbita": VIDEO_LABEL, "laboratorio-de-fotons": FOTONS_LABEL,
                         "laboratorio-periodico": PERIODICO_LABEL, "harpa-crista": HARPA_LABEL})
     molde = (SRC / "molde.html").read_text(encoding="utf-8")

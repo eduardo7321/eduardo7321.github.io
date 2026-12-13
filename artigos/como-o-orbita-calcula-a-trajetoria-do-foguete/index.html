@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como o Órbita calcula a trajetória do foguete (e por que a conta mais simples o faria fugir da Terra) | Iluminar Apps</title>
+<meta name="description" content="O foguete do Órbita obedece à gravidade real. Medimos três jeitos de fazer a conta: um deles leva a órbita de 400 para 1.243 km em 10 voltas.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="Como o Órbita calcula a trajetória do foguete (e por que a conta mais simples o faria fugir da Terra) | Iluminar Apps">
+<meta property="og:description" content="O foguete do Órbita obedece à gravidade real. Medimos três jeitos de fazer a conta: um deles leva a órbita de 400 para 1.243 km em 10 voltas.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/como-o-orbita-calcula-a-trajetoria-do-foguete/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/como-o-orbita-calcula-a-trajetoria-do-foguete/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-pt-16x9.jpg">
+<meta property="article:published_time" content="2026-12-12">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Como o Órbita calcula a trajetória do foguete (e por que a conta mais simples o faria fugir da Terra)",
+   "description": "O foguete do Órbita obedece à gravidade real. Medimos três jeitos de fazer a conta: um deles leva a órbita de 400 para 1.243 km em 10 voltas.",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/como-o-orbita-calcula-a-trajetoria-do-foguete/",
+   "image": "https://iluminarapps.com/video/poster-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Como o Órbita calcula a trajetória do foguete (e por que a conta mais simples o faria fugir da Terra)",
+     "item": "https://iluminarapps.com/artigos/como-o-orbita-calcula-a-trajetoria-do-foguete/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #120f2e; --fg: #ece9ff; --soft: #b3acd9; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Órbita</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">Bastidores dos jogos</p>
+    <h1>Como o Órbita calcula a trajetória do foguete (e por que a conta mais simples o faria fugir da Terra)</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2026-12-12">12 de dezembro de 2026</time>.</p>
+    <div class="texto">
+<p>No Órbita, o foguete não anda sobre trilhos. Ele obedece à gravidade real da Terra: se você acelerar demais, ele escapa; se acelerar de menos, ele cai; se acertar, ele fica dando voltas para sempre. Para isso funcionar, o jogo precisa calcular, várias vezes por segundo, onde o foguete está e para onde ele vai.</p>
+<p>Parece simples, mas existe um jeito de fazer essa conta que está certo no papel e dá errado na prática: o foguete ganha energia do nada e vai se afastando da Terra sozinho. Este artigo conta como o jogo evita isso, com números que medimos.</p>
+<h2>O computador não resolve a órbita de uma vez</h2>
+<p>Na escola, a órbita aparece como uma fórmula pronta. No jogo não dá para usar só a fórmula, porque o jogador liga e desliga o motor quando quer. O caminho é dar passos pequenos:</p>
+<ul><li>olhar onde o foguete está e com que velocidade;</li><li>calcular a força da gravidade naquele ponto;</li><li>andar um pouquinho no tempo e atualizar posição e velocidade;</li><li>repetir.</li></ul>
+<p>No Órbita, cada passo vale <strong>1 segundo</strong> de voo. A gravidade usa os valores reais da Terra: raio de 6.371 km e o parâmetro gravitacional de 398.600 km³/s², que é a massa da Terra multiplicada pela constante da gravitação. Uma órbita a 400 km de altura, perto da altura da Estação Espacial Internacional, leva 92,4 minutos e exige 7,67 km/s.</p>
+<p>A pergunta é: <strong>como</strong> dar cada passo. Existem vários métodos, e a diferença entre eles é enorme.</p>
+<h2>A conta mais simples: o método de Euler</h2>
+<p>O jeito mais direto é usar a velocidade de agora para andar e a gravidade de agora para mudar a velocidade. É o método de Euler, o primeiro que aparece nos livros.</p>
+<p>O problema é que, durante aquele segundo, o foguete faz uma curva, e o Euler anda em linha reta. A cada passo ele termina um pouco mais longe da Terra do que deveria. O erro é pequeno, mas sempre para o mesmo lado, e se acumula.</p>
+<p>Medimos o efeito colocando um foguete numa órbita circular a 400 km e deixando ele voar sem motor, com passo de 1 segundo:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Método</th><th scope="col">Depois de 1 volta</th><th scope="col">Depois de 10 voltas</th><th scope="col">Depois de 100 voltas</th></tr></thead><tbody><tr><td>Euler</td><td>496 km</td><td>1.243 km</td><td>5.441 km</td></tr><tr><td>Verlet (o do jogo)</td><td>400 km</td><td>400 km</td><td>400 km</td></tr></tbody></table></div>
+<p>Com Euler, o foguete sobe quase 100 km na primeira volta, sem ninguém tocar no motor. Em 100 voltas ele está a mais de 5 mil km de altura. Num jogo sobre órbitas, seria um desastre: o jogador faria tudo certo e veria a órbita fugir.</p>
+<h2>O método que o jogo usa: Velocity Verlet</h2>
+<p>O Órbita usa um método chamado <strong>Velocity Verlet</strong>. A ideia é usar a gravidade do começo <strong>e</strong> a do fim de cada passo, e mudar a velocidade pela média das duas. Assim a curva que o foguete faz durante aquele segundo entra na conta.</p>
+<p>O Verlet tem uma propriedade especial: ele é <strong>simplético</strong>. Na prática, isso quer dizer que o erro de energia não se acumula. Ele oscila um pouquinho para cima e para baixo e volta, em vez de crescer sem parar. A órbita fecha.</p>
+<p>Nas mesmas 100 voltas da tabela, a altura do foguete variou entre 400,000 e 400,004 km, ou seja, <strong>4 metros</strong>. Fizemos o mesmo teste com uma órbita bem esticada, de 300 km no ponto mais baixo e 40.000 km no mais alto. Depois de 100 voltas, as duas alturas continuavam iguais às do começo.</p>
+<h2>E o famoso RK4?</h2>
+<p>Quem estuda programação científica conhece o RK4, o método de Runge-Kutta de quarta ordem, muito usado por ser preciso. Os livros avisam que ele não é simplético: em voos muito longos, o erro de energia vai para um lado só, e a órbita pode encolher devagar.</p>
+<p>Resolvemos medir em vez de só repetir o aviso. Com passo de 1 segundo, o RK4 também segurou a órbita circular e a esticada pelas mesmas 100 voltas, sem diferença visível. Nessa escala, os dois métodos servem.</p>
+<p>O jogo ficou com o Verlet por dois motivos. Primeiro, a garantia dele vale para qualquer duração, não só para os voos que testamos. Segundo, ele é mais simples e mais barato: calcula a gravidade 2 vezes por passo, contra 4 do RK4. Num celular, isso conta.</p>
+<h2>O relógio da física não é o relógio da tela</h2>
+<p>No celular de testes, a tela do Órbita é redesenhada cerca de 90 vezes por segundo, mas esse ritmo varia: se o celular engasga, um quadro demora mais. Se a física usasse o tempo de cada quadro, a órbita mudaria conforme o celular, e o mesmo voo daria resultados diferentes.</p>
+<p>Por isso a física tem o próprio relógio: o passo é sempre de 1 segundo simulado. A cada quadro, o jogo calcula quantos passos cabem no tempo que passou e roda exatamente esse número.</p>
+<p>Também tem a questão da espera. Uma órbita baixa leva 92 minutos de verdade, e ninguém quer esperar isso olhando para a tela. O jogo acelera o tempo <strong>120 vezes</strong>, e a mesma órbita passa em 46 segundos. Isso é uma simplificação de jogo, e o próprio jogo diz isso: o tempo anda mais rápido, mas a física continua a mesma.</p>
+<p>Quando você aperta o botão TEMPO, que acelera para 2x, 4x ou 8x, o jogo roda <strong>mais passos</strong> por quadro, nunca passos maiores. Isso foi medido: rodar os mesmos passos em grupos diferentes dá exatamente a mesma trajetória, sem diferença de nem um milímetro. Já aumentar o tamanho do passo desviou a trajetória em 35 a 66 km nos voos de teste.</p>
+<p>E o TEMPO fica bloqueado enquanto o motor está ligado. O botão do motor é lido uma vez por quadro; se cada quadro valesse 8 vezes mais tempo, a duração da queima ficaria arredondada em pedaços grandes, e um toque curto viraria uma queima comprida.</p>
+<h2>Um bug de verdade: o foguete que não decolava</h2>
+<p>Nem tudo saiu certo de primeira. Numa das primeiras versões, o foguete funcionava no computador e não decolava no celular.</p>
+<p>A causa era uma palavra: <code>UP</code>. No Godot, o motor do jogo, <code>Vector2.UP</code> quer dizer "para cima <strong>na tela</strong>". Só que na tela o eixo vertical cresce para baixo, e na física ele cresce para cima. Resultado: o código que deveria empurrar o foguete para longe da Terra empurrava em direção ao centro dela. No computador o erro não aparecia porque o primeiro movimento do mouse redefinia a mira.</p>
+<p>Hoje existe uma regra escrita no projeto: na parte da física, ninguém usa <code>Vector2.UP</code>. A direção "para cima" é sempre calculada a partir da posição do foguete em relação ao centro do planeta.</p>
+<h2>O que dá para aprender com isso</h2>
+<p>A lição vale para além dos jogos: uma conta pode estar certa no papel e errada no computador, porque o computador anda em passos. Escolher <strong>como</strong> dar cada passo é tão importante quanto conhecer a lei da física.</p>
+<p>No Órbita, você não vê nada disso na tela, e é essa a ideia. Você vê o foguete subir, a linha da trajetória se fechar e a órbita se manter volta após volta, como aconteceria no espaço.</p>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Órbita">
+      <img src="../../img/orbita-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Órbita</h2>
+        <p>Pilote um foguete com a física de verdade e descubra, voando, como as órbitas funcionam.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.orbita"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../orbita/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+</body>
+</html>
