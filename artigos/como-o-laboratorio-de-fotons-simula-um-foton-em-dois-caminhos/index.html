@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como o Laboratório de Fótons simula um fóton que passa por dois caminhos ao mesmo tempo | Iluminar Apps</title>
+<meta name="description" content="No jogo, o fóton não é uma bolinha: é uma soma de setas. Disparamos 1.000 fótons no interferômetro do jogo e todos caíram no mesmo detector.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="Como o Laboratório de Fótons simula um fóton que passa por dois caminhos ao mesmo tempo | Iluminar Apps">
+<meta property="og:description" content="No jogo, o fóton não é uma bolinha: é uma soma de setas. Disparamos 1.000 fótons no interferômetro do jogo e todos caíram no mesmo detector.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/como-o-laboratorio-de-fotons-simula-um-foton-em-dois-caminhos/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/como-o-laboratorio-de-fotons-simula-um-foton-em-dois-caminhos/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-fotons-pt-16x9.jpg">
+<meta property="article:published_time" content="2026-12-13">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Como o Laboratório de Fótons simula um fóton que passa por dois caminhos ao mesmo tempo",
+   "description": "No jogo, o fóton não é uma bolinha: é uma soma de setas. Disparamos 1.000 fótons no interferômetro do jogo e todos caíram no mesmo detector.",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/como-o-laboratorio-de-fotons-simula-um-foton-em-dois-caminhos/",
+   "image": "https://iluminarapps.com/video/poster-fotons-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Como o Laboratório de Fótons simula um fóton que passa por dois caminhos ao mesmo tempo",
+     "item": "https://iluminarapps.com/artigos/como-o-laboratorio-de-fotons-simula-um-foton-em-dois-caminhos/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #10161f; --fg: #eaf2f8; --soft: #9fb1c2; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Laboratório de Fótons</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">Bastidores dos jogos</p>
+    <h1>Como o Laboratório de Fótons simula um fóton que passa por dois caminhos ao mesmo tempo</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2026-12-13">13 de dezembro de 2026</time>.</p>
+    <div class="texto">
+<p>No Laboratório de Fótons, você monta experimentos com espelhos e divisores de feixe e dispara fótons, um de cada vez. A regra mais importante do jogo é a mesma da natureza: um único fóton pode seguir dois caminhos ao mesmo tempo, e esses dois caminhos podem se apagar um ao outro.</p>
+<p>Isso parece mágica, mas no código é uma conta bem definida. Este artigo mostra como o jogo faz essa conta e o que acontece quando colocamos o simulador do jogo para disparar milhares de fótons.</p>
+<figure><img src="../../img/fotons-tela-3-interferencia.jpg" alt="Tela do Laboratório de Fótons com um interferômetro montado: dois divisores, dois espelhos e dois detectores" loading="lazy"><figcaption>Fase de interferência no jogo: o feixe se divide no primeiro divisor e os dois caminhos se reencontram no segundo.</figcaption></figure>
+<h2>A primeira surpresa: um divisor de feixe sozinho</h2>
+<p>Um divisor de feixe é um espelho que deixa passar metade da luz e reflete a outra metade. Com um feixe forte de laser, ele divide a luz em dois feixes mais fracos. Mas o que acontece com <strong>um</strong> fóton, que não pode ser dividido?</p>
+<p>Ele aparece inteiro em um lado ou no outro, sorteado. Colocamos dois detectores depois de um divisor, um de cada lado, e disparamos 1.000 fótons no simulador do jogo: <strong>518</strong> foram detectados de um lado e <strong>482</strong> do outro. A chance calculada é de 50% para cada lado; o resultado de cada disparo é um sorteio, como uma moeda.</p>
+<p>Até aqui, daria para pensar que o fóton "escolhe" um caminho no divisor. A próxima montagem mostra que não é isso.</p>
+<h2>O interferômetro: 1.000 fótons, 1.000 no mesmo detector</h2>
+<p>Agora juntamos os dois caminhos de novo. Depois do primeiro divisor, dois espelhos levam os dois feixes até um segundo divisor, e depois dele há dois detectores, A e B. Essa montagem se chama <strong>interferômetro de Mach-Zehnder</strong>.</p>
+<p>Se cada fóton escolhesse um caminho no primeiro divisor, o segundo divisor faria outro sorteio, e cada detector receberia metade dos fótons. Não é o que acontece. No simulador do jogo:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Montagem</th><th scope="col">Detector A</th><th scope="col">Detector B</th><th scope="col">Peça no caminho de cima</th></tr></thead><tbody><tr><td>Só um divisor (dois detectores)</td><td>518</td><td>482</td><td>não tem</td></tr><tr><td>Interferômetro</td><td>1.000</td><td>0</td><td>não tem</td></tr><tr><td>Interferômetro com atrasador</td><td>0</td><td>1.000</td><td>atrasador (vidro)</td></tr><tr><td>Interferômetro com detector "espiando"</td><td>270</td><td>212</td><td>518 no detector espião</td></tr><tr><td>Interferômetro com bomba</td><td>25%</td><td>25%</td><td>50% de explosão</td></tr></tbody></table></div>
+<p>Os números são contagens de 1.000 fótons disparados, sorteados com as probabilidades que o jogo calcula, exceto na linha da bomba, que mostra as probabilidades calculadas. O detector B fica <strong>sempre</strong> em silêncio no interferômetro simples. Os dois caminhos chegam a ele e se cancelam. Para entender por quê, é preciso ver como o jogo representa o fóton.</p>
+<h2>O fóton do jogo é uma soma de setas</h2>
+<p>O jogo não guarda "onde está a bolinha". Ele guarda, em cada casa do tabuleiro, uma <strong>amplitude</strong>: um número que dá para imaginar como uma seta, com tamanho e direção. É a mesma imagem que o físico Richard Feynman usava para explicar a luz.</p>
+<p>Tecnicamente, essas setas são números complexos, e no código cada uma é guardada como um par de números. Como a luz também tem polarização (a direção em que ela vibra), cada casa guarda duas setas, uma para a polarização horizontal e outra para a vertical.</p>
+<p>A cada passo, a onda inteira anda uma casa, e cada peça mexe nas setas de um jeito:</p>
+<ul><li><strong>Espelho:</strong> inverte a seta (multiplica por −1).</li><li><strong>Divisor de feixe:</strong> a parte que passa reto fica com a seta encolhida; a parte refletida fica encolhida <strong>e</strong> girada um quarto de volta.</li><li><strong>Atrasador (placa de vidro):</strong> gira a seta sem mudar o caminho; o atrasador padrão dá meia volta.</li><li><strong>Detector ou bomba:</strong> absorve tudo o que chega.</li></ul>
+<p>No divisor, as contas são estas:</p>
+<div class="formula"><var>passa</var> = 1/√2 &nbsp;&nbsp;&nbsp;&nbsp; <var>reflete</var> = <var>i</var>/√2</div>
+<p>O 1/√2 (cerca de 0,707) é o quanto a seta encolhe. O <em>i</em> é o número imaginário, que aqui faz exatamente uma coisa: girar a seta um quarto de volta. Por que 1/√2, e não 1/2? Por causa da regra que transforma seta em chance.</p>
+<h2>Da seta para a chance</h2>
+<p>Quando o fóton chega a um detector, a chance de ele ser detectado ali é o tamanho da seta ao quadrado:</p>
+<div class="formula"><var>P</var> = |<var>A</var>|<sup>2</sup></div>
+<p><em>P</em> é a probabilidade e <em>A</em> é a amplitude, a seta que chegou ao detector; as barras indicam o tamanho dela. Essa é a <strong>regra de Born</strong>, proposta pelo físico Max Born em 1926. Como (1/√2)² = 1/2, cada lado do divisor fica com 50%, que é o que medimos na primeira montagem.</p>
+<p>A parte decisiva é a <strong>ordem</strong>: o jogo primeiro <strong>soma</strong> as setas que chegam à mesma casa, na mesma direção e no mesmo passo, e só depois calcula o quadrado. Há um comentário no código do jogo que resume tudo: "somar antes de medir é o que produz interferência".</p>
+<p>No interferômetro, cada detector recebe duas setas, uma de cada caminho. Seguindo as regras das peças, as duas setas que chegam ao detector A apontam para o mesmo lado e se somam:</p>
+<div class="formula"><var>A</var><sub>A</sub> = −<var>i</var>/2 + (−<var>i</var>/2) = −<var>i</var> &nbsp;&nbsp;&nbsp;&nbsp; <var>P</var><sub>A</sub> = |−<var>i</var>|<sup>2</sup> = 1</div>
+<p>No detector B, as duas setas têm o mesmo tamanho e sentidos opostos, e se anulam:</p>
+<div class="formula"><var>A</var><sub>B</sub> = 1/2 + (−1/2) = 0 &nbsp;&nbsp;&nbsp;&nbsp; <var>P</var><sub>B</sub> = 0</div>
+<p>Os índices A e B dizem de qual detector é cada seta. Se o jogo calculasse a chance de cada caminho separadamente e somasse as chances, teria 1/4 + 1/4 = 1/2 em cada detector, como numa moeda. Somar as setas antes dá 100% e 0%. É essa diferença que o jogo inteiro ensina.</p>
+<h2>Girando um dos caminhos</h2>
+<p>O atrasador é uma placa de vidro no caminho de cima. Ele não desvia a luz, só gira a seta dela. Variando o quanto ela gira, de 0 a 360 graus, o simulador do jogo mostra a chance em cada detector:</p>
+<figure><img src="../../img/artigos/fotons-interferencia.svg" alt="Gráfico: chance de cada detector conforme o atraso no caminho de cima, de 0 a 360 graus" loading="lazy"><figcaption>Medido com o simulador do jogo, de 10 em 10 graus. Sem atraso, tudo vai para o detector A; com meia volta (180°), tudo vai para o B; com um quarto de volta (90°), metade para cada.</figcaption></figure>
+<p>A curva segue uma fórmula simples:</p>
+<div class="formula"><var>P</var><sub>A</sub> = cos<sup>2</sup>(<var>φ</var>/2)</div>
+<p><em>φ</em> (a letra grega "fi") é o ângulo que o atrasador gira a seta, e cos é o cosseno, que vai de 1 a −1 conforme o ângulo. Com <em>φ</em> = 0°, cos²(0°) = 1 e tudo vai para o A; com <em>φ</em> = 180°, cos²(90°) = 0 e tudo vai para o B. Os 37 pontos que o jogo calculou batem com a fórmula até a sexta casa decimal.</p>
+<h2>Quem espia, muda</h2>
+<p>E se colocarmos um detector no caminho de cima, para saber por onde o fóton passou? O jogo responde como a natureza: a interferência some. Na tabela, o detector espião pega metade dos fótons (518 de 1.000), e os que passam pelo outro caminho se dividem entre A e B (270 e 212), porque agora só chega uma seta a cada detector, e não há mais nada para cancelar.</p>
+<p>Com uma <strong>bomba</strong> no lugar do detector espião, a conta é a mesma, e aparece um resultado famoso. Em 25% das vezes, o fóton é detectado em B, o detector que ficava sempre em silêncio. Só existe uma explicação: o outro caminho estava bloqueado. Ou seja, descobrimos que a bomba está lá <strong>sem que o fóton tenha passado por ela</strong>. É o teste de bombas de Elitzur e Vaidman, que no jogo vira o capítulo "A Bomba Silenciosa".</p>
+<figure><img src="../../img/fotons-tela-4-bomba.jpg" alt="Tela do Laboratório de Fótons com uma bomba num dos caminhos do interferômetro" loading="lazy"><figcaption>No capítulo da bomba, o objetivo é descobrir onde ela está sem explodir nada.</figcaption></figure>
+<h2>Decisões de projeto que vieram da física</h2>
+<p>Algumas regras do jogo nasceram de escolhas que tivemos de fazer ao escrever o simulador:</p>
+<ul><li><strong>Caminhos de tamanhos diferentes não interferem.</strong> No jogo, o fóton se comporta como um pacote de onda curto: setas que chegam à mesma casa em passos diferentes não se somam. Isso é física real, e virou desafio: na fase "Na hora certa", do último capítulo, o caminho mais curto dá 50% e 50%, e o jogador precisa descobrir que os dois braços têm de ter o mesmo tamanho.</li><li><strong>O detector mostra "?" antes do disparo.</strong> Numa decisão de 13 de setembro de 2026, as porcentagens calculadas deixaram de aparecer nas fases. O jogador aperta "Disparar 100", ouve os cliques e vê a contagem crescer, como num laboratório. Por isso a contagem nunca dá exatamente 50 e 50: cada fóton é um sorteio, como os 518 e 482 da tabela.</li><li><strong>Zero nem sempre é zero no computador.</strong> Quando duas setas se cancelam, a conta pode deixar restos minúsculos, como 0,00000000000000001. O simulador descarta qualquer parte com chance menor que um trilionésimo, para que um cancelamento perfeito não vire um fóton fantasma.</li><li><strong>Toda fase tem a solução conferida.</strong> Os testes automáticos do jogo verificam que a solução de cada fase funciona e vale três estrelas. As fases difíceis do último capítulo foram conferidas por busca exaustiva, testando todas as combinações de até 4 peças, para não haver atalho.</li></ul>
+<h2>De onde vem essa física</h2>
+<ul><li><strong>Thomas Young</strong>, médico e físico inglês, mostrou entre 1801 e 1803 que a luz que passa por duas fendas forma faixas claras e escuras na parede. Era a interferência, e parecia provar que a luz é onda.</li><li><strong>Albert Einstein</strong> propôs em 1905 que a luz chega em pacotes de energia, para explicar o efeito fotoelétrico; foi por esse trabalho que ganhou o Nobel de 1921. O nome <strong>fóton</strong> foi sugerido pelo químico Gilbert Lewis em 1926.</li><li><strong>Ludwig Zehnder</strong> (1891) e <strong>Ludwig Mach</strong> (1892) descreveram o interferômetro que leva os nomes dos dois, o mesmo do jogo.</li><li><strong>Max Born</strong> propôs em 1926 a regra de que a chance é o quadrado da amplitude.</li><li><strong>Philippe Grangier, Gérard Roger e Alain Aspect</strong> fizeram em 1986 o experimento com um fóton de cada vez num interferômetro: cada fóton chega inteiro a um detector, e mesmo assim a interferência aparece. Aspect ganhou o Nobel de Física de 2022.</li><li><strong>Avshalom Elitzur e Lev Vaidman</strong> propuseram o teste da bomba em 1993. Dois anos depois, Paul Kwiat e colegas o realizaram em laboratório.</li></ul>
+<h2>O que dá para aprender com isso</h2>
+<p>A diferença entre o mundo quântico e o do dia a dia está numa ordem de operações: somar as setas e depois elevar ao quadrado, em vez de somar as chances. O Laboratório de Fótons faz exatamente essa conta, e nada além dela. Por isso o jogador vê no tabuleiro o mesmo resultado que os físicos veem em laboratório.</p>
+<h2>Fontes</h2>
+<ul><li>Feynman, R. P. <em>QED: A estranha teoria da luz e da matéria</em> (1985). A explicação da luz com setas.</li><li>Young, T. "On the theory of light and colours", <em>Philosophical Transactions of the Royal Society</em> (1802), e a palestra de 1803 sobre as duas fendas.</li><li>Einstein, A. "Sobre um ponto de vista heurístico a respeito da produção e transformação da luz", <em>Annalen der Physik</em> 17 (1905).</li><li>Lewis, G. N. "The conservation of photons", <em>Nature</em> 118 (1926).</li><li>Zehnder, L. <em>Zeitschrift für Instrumentenkunde</em> 11 (1891); Mach, L. <em>Zeitschrift für Instrumentenkunde</em> 12 (1892).</li><li>Born, M. <em>Zeitschrift für Physik</em> 37 (1926).</li><li>Grangier, P.; Roger, G.; Aspect, A. <em>Europhysics Letters</em> 1 (1986).</li><li>Elitzur, A. C.; Vaidman, L. "Quantum mechanical interaction-free measurements", <em>Foundations of Physics</em> 23 (1993).</li><li>Kwiat, P. et al. "Interaction-free measurement", <em>Physical Review Letters</em> 74 (1995).</li><li>As medições foram feitas por nós, rodando o simulador do Laboratório de Fótons com 1.000 fótons por montagem.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Laboratório de Fótons">
+      <img src="../../img/fotons-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Laboratório de Fótons</h2>
+        <p>Monte experimentos com luz e descubra, brincando, como a física quântica funciona de verdade.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.laboratoriodefotons"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../laboratorio-de-fotons/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../como-o-orbita-calcula-a-trajetoria-do-foguete/">Como o Órbita calcula a trajetória do foguete (e por que a conta mais simples o faria fugir da Terra)</a><span>12 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+</body>
+</html>
