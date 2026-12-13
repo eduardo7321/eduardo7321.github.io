@@ -476,5 +476,59 @@ class Artigos(unittest.TestCase):
                 self.assertTrue(alvo.exists(), (pasta, ref))
 
 
+class SobreNos(unittest.TestCase):
+    """Pagina Sobre (pt /sobre/, en /en/about/), 13/12/2026."""
+    PAGINAS = {"pt": RAIZ / "sobre" / "index.html", "en": RAIZ / "en" / "about" / "index.html"}
+
+    @classmethod
+    def setUpClass(cls):
+        import gerar
+        gerar.main()
+        cls.h = {l: p.read_text(encoding="utf-8") for l, p in cls.PAGINAS.items()}
+        cls.pt = (RAIZ / "index.html").read_text(encoding="utf-8")
+        cls.en = (RAIZ / "en/index.html").read_text(encoding="utf-8")
+
+    def test_secoes(self):
+        for lang, titulos in (("pt", ["Nossa história", "Missão", "Valores", "Diferenciais", "Quem faz"]),
+                              ("en", ["Our story", "Mission", "Values", "What makes us different", "Who makes it"])):
+            for t in titulos:
+                self.assertIn(f">{t}</h2>", self.h[lang], (lang, t))
+            self.assertEqual(len(re.findall(r"<h1", self.h[lang])), 1)
+
+    def test_nao_se_diz_empresa_registrada(self):
+        for h in self.h.values():
+            t = re.sub(r"<[^>]+>", " ", h).lower()
+            for proibido in ("cnpj", "ltda", "empresa registrada", "registered company"):
+                self.assertNotIn(proibido, t)
+
+    def test_links_e_canonica(self):
+        self.assertIn('<link rel="canonical" href="https://iluminarapps.com/sobre/">', self.h["pt"])
+        self.assertIn('<link rel="canonical" href="https://iluminarapps.com/en/about/">', self.h["en"])
+        for h in self.h.values():
+            self.assertIn("https://www.linkedin.com/in/eduardojose184/", h)
+            self.assertNotIn("jsessionid", h)
+        self.assertIn('href="sobre/"', self.pt)
+        self.assertIn('href="about/"', self.en)
+        mapa = (RAIZ / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertIn("<loc>https://iluminarapps.com/sobre/</loc>", mapa)
+        self.assertIn("<loc>https://iluminarapps.com/en/about/</loc>", mapa)
+
+    def test_dados_estruturados(self):
+        for h in self.h.values():
+            ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S).group(1))
+            tipos = {n["@type"] for n in ld["@graph"]}
+            self.assertIn("AboutPage", tipos)
+            pessoa = [n for n in ld["@graph"] if n["@type"] == "Person"][0]
+            self.assertIn("https://www.linkedin.com/in/eduardojose184/", pessoa["sameAs"])
+
+    def test_caminhos_relativos_existem(self):
+        for lang, pagina in self.PAGINAS.items():
+            for ref in re.findall(r'(?:src|href)="([^"#:?]+)"', self.h[lang]):
+                alvo = (pagina.parent / ref).resolve()
+                if alvo.is_dir():
+                    alvo = alvo / "index.html"
+                self.assertTrue(alvo.exists(), (lang, ref))
+
+
 if __name__ == "__main__":
     unittest.main()
