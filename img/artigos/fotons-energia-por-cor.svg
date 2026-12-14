@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="20">
+<title id="t">Energia de um único fóton de cada cor de luz</title>
+<desc id="d">Calculado com E = hc/λ: violeta (400 nm) 3,10 eV; azul (450 nm) 2,76 eV; verde (532 nm) 2,33 eV; amarelo (580 nm) 2,14 eV; vermelho (650 nm) 1,91 eV; fim do visível (700 nm) 1,77 eV.</desc>
+<rect width="1000" height="520" fill="#10161f"/>
+<text x="40" y="44" fill="#e8eef5" font-size="24" font-weight="700">Energia de um fóton, por cor</text>
+<text x="40" y="72" fill="#9fb1c2" font-size="17">em elétron-volts (eV); quanto menor o comprimento de onda, mais energia</text>
+<text x="40" y="140" fill="#e8eef5">violeta</text>
+<text x="310" y="140" fill="#9fb1c2" text-anchor="end">400 nm</text>
+<rect x="330" y="118" width="557.9" height="34" rx="6" fill="#8f5cff"/>
+<text x="899.9" y="142" fill="#e8eef5" font-weight="700">3,10 eV</text>
+<text x="40" y="204" fill="#e8eef5">azul</text>
+<text x="310" y="204" fill="#9fb1c2" text-anchor="end">450 nm</text>
+<rect x="330" y="182" width="495.9" height="34" rx="6" fill="#3d7dff"/>
+<text x="837.9" y="206" fill="#e8eef5" font-weight="700">2,76 eV</text>
+<text x="40" y="268" fill="#e8eef5">verde</text>
+<text x="310" y="268" fill="#9fb1c2" text-anchor="end">532 nm</text>
+<rect x="330" y="246" width="419.5" height="34" rx="6" fill="#3ddc6a"/>
+<text x="761.5" y="270" fill="#e8eef5" font-weight="700">2,33 eV</text>
+<text x="40" y="332" fill="#e8eef5">amarelo</text>
+<text x="310" y="332" fill="#9fb1c2" text-anchor="end">580 nm</text>
+<rect x="330" y="310" width="384.8" height="34" rx="6" fill="#ffd23d"/>
+<text x="726.8" y="334" fill="#e8eef5" font-weight="700">2,14 eV</text>
+<text x="40" y="396" fill="#e8eef5">vermelho</text>
+<text x="310" y="396" fill="#9fb1c2" text-anchor="end">650 nm</text>
+<rect x="330" y="374" width="343.3" height="34" rx="6" fill="#ff4a3d"/>
+<text x="685.3" y="398" fill="#e8eef5" font-weight="700">1,91 eV</text>
+<text x="40" y="460" fill="#e8eef5">fim do visível</text>
+<text x="310" y="460" fill="#9fb1c2" text-anchor="end">700 nm</text>
+<rect x="330" y="438" width="318.8" height="34" rx="6" fill="#a3221b"/>
+<text x="660.8" y="462" fill="#e8eef5" font-weight="700">1,77 eV</text>
+<text x="40" y="498" fill="#9fb1c2" font-size="16">Calculado com E = hc/λ e os valores exatos de h, c e e do Sistema Internacional (2019).</text>
+</svg>
