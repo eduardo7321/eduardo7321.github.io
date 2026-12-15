@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="18">
+<title id="t">Perigeu a cada toque de freada no estágio 3.1 do Órbita</title>
+<desc id="d">Partindo de uma órbita circular a 540 km: com toques normais o perigeu vai a 361, 188, 20 e −143 km, pulando o corredor antigo de 40 a 160 km. Com o botão FINO, desce de 35 em 35 km e passa várias vezes dentro do corredor.</desc>
+<rect width="1000" height="600" fill="#10161f"/>
+<text x="40" y="40" fill="#e8eef5" font-size="23" font-weight="700">Perigeu depois de cada toque de freada</text>
+<text x="40" y="66" fill="#9fb1c2" font-size="16">órbita circular a 540 km; física do Órbita, freando no apogeu</text>
+<rect x="110" y="305.0" width="850" height="107.5" fill="#1f3b2c" opacity="0.7"/>
+<rect x="110" y="328.9" width="850" height="71.7" fill="none" stroke="#ffcf5a" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="952" y="297.0" fill="#8fe0b0" text-anchor="end" font-size="16">corredor novo: 20 a 200 km</text>
+<text x="952" y="348.9" fill="#ffcf5a" text-anchor="end" font-size="16">corredor antigo: 40 a 160 km</text>
+<line x1="110" x2="960" y1="424.4" y2="424.4" stroke="#6f8193"/>
+<text x="100" y="429.4" fill="#9fb1c2" text-anchor="end" font-size="15">chão</text>
+<text x="100" y="489.2" fill="#6f8193" text-anchor="end" font-size="14">−100 km</text>
+<text x="100" y="369.7" fill="#6f8193" text-anchor="end" font-size="14">100 km</text>
+<text x="100" y="310.0" fill="#6f8193" text-anchor="end" font-size="14">200 km</text>
+<text x="100" y="250.3" fill="#6f8193" text-anchor="end" font-size="14">300 km</text>
+<text x="100" y="190.6" fill="#6f8193" text-anchor="end" font-size="14">400 km</text>
+<text x="100" y="130.8" fill="#6f8193" text-anchor="end" font-size="14">500 km</text>
+<polyline points="110.0,101.9 152.5,123.6 195.0,145.1 237.5,166.5 280.0,187.8 322.5,208.9 365.0,229.8 407.5,250.7 450.0,271.4 492.5,292.0 535.0,312.4 577.5,332.7 620.0,352.9 662.5,372.9 705.0,392.9 747.5,412.7 790.0,432.3" fill="none" stroke="#6fb4ff" stroke-width="2.5"/>
+<circle cx="110.0" cy="101.9" r="4.5" fill="#6fb4ff"/>
+<circle cx="152.5" cy="123.6" r="4.5" fill="#6fb4ff"/>
+<circle cx="195.0" cy="145.1" r="4.5" fill="#6fb4ff"/>
+<circle cx="237.5" cy="166.5" r="4.5" fill="#6fb4ff"/>
+<circle cx="280.0" cy="187.8" r="4.5" fill="#6fb4ff"/>
+<circle cx="322.5" cy="208.9" r="4.5" fill="#6fb4ff"/>
+<circle cx="365.0" cy="229.8" r="4.5" fill="#6fb4ff"/>
+<circle cx="407.5" cy="250.7" r="4.5" fill="#6fb4ff"/>
+<circle cx="450.0" cy="271.4" r="4.5" fill="#6fb4ff"/>
+<circle cx="492.5" cy="292.0" r="4.5" fill="#6fb4ff"/>
+<circle cx="535.0" cy="312.4" r="4.5" fill="#6fb4ff"/>
+<circle cx="577.5" cy="332.7" r="4.5" fill="#6fb4ff"/>
+<circle cx="620.0" cy="352.9" r="4.5" fill="#6fb4ff"/>
+<circle cx="662.5" cy="372.9" r="4.5" fill="#6fb4ff"/>
+<circle cx="705.0" cy="392.9" r="4.5" fill="#6fb4ff"/>
+<circle cx="747.5" cy="412.7" r="4.5" fill="#6fb4ff"/>
+<circle cx="790.0" cy="432.3" r="4.5" fill="#6fb4ff"/>
+<circle cx="110.0" cy="101.9" r="8" fill="#ff7a70"/>
+<circle cx="322.5" cy="208.9" r="8" fill="#ff7a70"/>
+<circle cx="535.0" cy="312.4" r="8" fill="#ff7a70"/>
+<circle cx="747.5" cy="412.7" r="8" fill="#ff7a70"/>
+<circle cx="960.0" cy="509.8" r="8" fill="#ff7a70"/>
+<text x="336.5" y="196.9" fill="#ffb3ad" font-size="16" font-weight="700" text-anchor="start">361</text>
+<text x="549.0" y="300.4" fill="#ffb3ad" font-size="16" font-weight="700" text-anchor="start">188</text>
+<text x="761.5" y="400.7" fill="#ffb3ad" font-size="16" font-weight="700" text-anchor="start">20</text>
+<text x="946.0" y="497.8" fill="#ffb3ad" font-size="16" font-weight="700" text-anchor="end">−143</text>
+<text x="535.0" y="558" fill="#9fb1c2" text-anchor="middle" font-size="16">tempo de motor (cada ponto azul é um toque FINO; cada ponto vermelho, um toque normal = 5 toques FINO)</text>
+<circle cx="60" cy="574" r="7" fill="#ff7a70"/><text x="74" y="580" fill="#e8eef5">toque normal: 50 m/s</text>
+<circle cx="300" cy="574" r="5" fill="#6fb4ff"/><text x="314" y="580" fill="#e8eef5">toque FINO: 10 m/s</text>
+</svg>

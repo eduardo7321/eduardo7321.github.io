@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O estágio em que ninguém conseguia frear | Iluminar Apps</title>
+<meta name="description" content="No estágio 3.1 do Órbita, frear até o alvo virou sorte. Medimos o porquê: cada toque no motor pulava mais que a largura do alvo. Veja como corrigimos.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="O estágio em que ninguém conseguia frear | Iluminar Apps">
+<meta property="og:description" content="No estágio 3.1 do Órbita, frear até o alvo virou sorte. Medimos o porquê: cada toque no motor pulava mais que a largura do alvo. Veja como corrigimos.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/o-estagio-em-que-ninguem-conseguia-frear/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/o-estagio-em-que-ninguem-conseguia-frear/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-pt-16x9.jpg">
+<meta property="article:published_time" content="2026-12-15">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "O estágio em que ninguém conseguia frear",
+   "description": "No estágio 3.1 do Órbita, frear até o alvo virou sorte. Medimos o porquê: cada toque no motor pulava mais que a largura do alvo. Veja como corrigimos.",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/o-estagio-em-que-ninguem-conseguia-frear/",
+   "image": "https://iluminarapps.com/video/poster-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "O estágio em que ninguém conseguia frear",
+     "item": "https://iluminarapps.com/artigos/o-estagio-em-que-ninguem-conseguia-frear/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #120f2e; --fg: #ece9ff; --soft: #b3acd9; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Órbita</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">Bastidores</p>
+    <h1>O estágio em que ninguém conseguia frear</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2026-12-15">15 de dezembro de 2026</time>.</p>
+    <div class="texto">
+<p>O estágio 3.1 do Órbita se chama "Reentrada controlada". Até ali, o jogador passou duas fases inteiras aprendendo a acelerar. Agora, pela primeira vez, ele precisa fazer o contrário: entrar em órbita e <strong>frear</strong>, para trazer o foguete de volta.</p>
+<p>Quem travou nesse estágio fui eu mesmo, testando o jogo no meu celular. A frase que anotei foi: "não consigo frear". Este artigo conta como transformamos essa reclamação em números, o que os números mostraram e o que mudou no jogo.</p>
+<h2>O que o estágio pede</h2>
+<p>Uma órbita tem um ponto mais alto, o <strong>apogeu</strong>, e um ponto mais baixo, o <strong>perigeu</strong>. Quando o foguete freia no apogeu, apontando o motor contra o movimento, a órbita encolhe do outro lado e o perigeu desce. O estágio pede que o perigeu termine dentro do <strong>corredor de reentrada</strong>: baixo o bastante para o foguete entrar na atmosfera, mas não tão baixo que a entrada fique íngreme demais.</p>
+<p>Na primeira versão, esse corredor ia de <strong>40 a 160 km</strong> de altitude, ou seja, tinha 120 km de largura. Parece bastante. Não era.</p>
+<h2>Quanto vale um toque no motor</h2>
+<p>Para entender o problema, precisávamos saber quanto o perigeu desce a cada toque no botão de acelerar. Duas coisas definem isso no jogo:</p>
+<ul><li><strong>O motor empurra a 25 m/s².</strong> A cada segundo de queima, a velocidade muda 25 m/s.</li><li><strong>O tempo passa 120 vezes mais rápido.</strong> Uma volta em órbita baixa leva 92 minutos, e ninguém espera isso num celular. A física do jogo roda 60 vezes por segundo, então cada um desses passos corresponde a 2 segundos de voo.</li></ul>
+<p>Juntando as duas coisas, o menor toque possível, um único quadro com o motor ligado, muda a velocidade em:</p>
+<div class="formula">Δ<var>v</var> = 25 m/s<sup>2</sup> × 2 s = 50 m/s</div>
+<p>Δ<em>v</em> (lê-se "delta v") é a mudança de velocidade que o motor produz. E quanto o perigeu desce com 50 m/s a menos? Isso sai da <strong>equação vis-viva</strong>, que liga a velocidade do foguete ao tamanho da órbita:</p>
+<div class="formula"><var>v</var><sup>2</sup> = <var>GM</var> (2/<var>r</var> − 1/<var>a</var>)</div>
+<p><em>v</em> é a velocidade do foguete, <em>GM</em> é o produto da constante da gravitação pela massa da Terra (3,986 × 10¹⁴ m³/s²), <em>r</em> é a distância do foguete ao centro da Terra e <em>a</em> é o semieixo maior, a metade do comprimento da órbita. Freando no apogeu, <em>r</em> não muda, <em>v</em> diminui e, por isso, <em>a</em> diminui: a órbita encolhe do lado oposto.</p>
+<p>Fizemos a conta para uma órbita circular a 540 km de altura, uma órbita típica de quem chega a esse estágio. Um toque mínimo leva o perigeu de 540 km para <strong>361 km</strong>. O segundo, para <strong>188 km</strong>. O terceiro, para <strong>20 km</strong>. São cerca de <strong>170 km por toque</strong>.</p>
+<p>Aí está o problema: <strong>cada toque andava mais que a largura do alvo.</strong> Com 170 km por toque e um corredor de 120 km, o perigeu pulava de 188 km, acima do corredor, para 20 km, abaixo dele, sem nunca parar dentro.</p>
+<figure><img src="../../img/artigos/orbita-31-toques.svg" alt="Gráfico: o perigeu desce a cada toque de freada; os toques normais vão de 361 para 188 e para 20 km, pulando o corredor antigo de 40 a 160 km; os toques do botão FINO descem de 35 em 35 km e caem várias vezes dentro do corredor" loading="lazy"><figcaption>Os pontos vermelhos são toques normais, e os azuis, toques FINO. Partindo de 540 km, os toques normais saltam por cima do corredor antigo (tracejado amarelo). O corredor novo (verde) é mais largo que um toque, e com o FINO o perigeu cai dentro dele seis toques seguidos.</figcaption></figure>
+<h2>Quantas vezes isso acontecia</h2>
+<p>Um caso só não prova nada. Então repetimos a conta para todas as órbitas circulares de 300 a 800 km de altura, de 1 em 1 km: são 501 órbitas de partida. Em cada uma, freamos com toques mínimos, um de cada vez, até o perigeu passar do chão.</p>
+<p>Resultado: em <strong>158 das 501 órbitas (32%)</strong>, nenhum toque caía dentro do corredor antigo. Ou seja, em quase um terço dos casos, nem um piloto perfeito, que acerta sempre o toque mais curto possível, conseguiria vencer o estágio. Só restava reiniciar e tentar de uma órbita diferente, sem saber por quê.</p>
+<p>E um dedo de verdade não liga o motor por um único quadro de 1/60 de segundo. Na prática, a situação era ainda pior que nessa conta.</p>
+<h2>O que mudou no jogo</h2>
+<p>A correção saiu na versão 1.0.1, publicada em 26 de novembro, e tem duas partes.</p>
+<p><strong>1. O corredor ficou mais largo: 20 a 200 km.</strong> Com 180 km de largura, ele passou a caber um toque inteiro. Repetimos a mesma conta com as 501 órbitas: agora <strong>nenhuma</strong> pula o corredor. Pela física real, um perigeu a 200 km também acaba levando o foguete de volta, mas devagar, ao longo de semanas, e não numa passagem só. Essa parte é uma simplificação de jogo, e o código diz isso com todas as letras.</p>
+<p><strong>2. Nasceu o botão FINO.</strong> Ligado, ele faz o motor trabalhar a <strong>1/5 da força</strong>, e também gastar 1/5 do combustível. Cada toque passa a mudar a velocidade em 10 m/s, e o perigeu desce uns <strong>35 km</strong> por toque, em vez de 170. O combustível total rende a mesma coisa: o FINO não dá vantagem, só dá precisão. Na nave de verdade, esse papel é dos <strong>propulsores de controle de atitude e de correção</strong> (RCS, na sigla em inglês): motores pequenos, feitos para ajustes finos, ao lado do motor principal.</p>
+<figure><img src="../../img/artigos/orbita-31-dica-fino.jpg" alt="Tela da dica do estágio 3.1: o foguete em órbita depois de frear, com o perigeu marcado em 116 km e a mensagem &quot;Perigeu: 116 km (corredor: 20-200 km)&quot;" loading="lazy"><figcaption>A dica do estágio, voada pelo próprio jogo: freia normal até perto do corredor e termina no FINO. O perigeu para em 116 km, no meio do alvo.</figcaption></figure>
+<p>Lado a lado, antes e depois:</p>
+<div class="tabela"><table><thead><tr><th scope="col"></th><th scope="col">Versão 1.0.0</th><th scope="col">Versão 1.0.1</th></tr></thead><tbody><tr><td>Corredor de reentrada</td><td>40 a 160 km</td><td>20 a 200 km</td></tr><tr><td>Largura do corredor</td><td>120 km</td><td>180 km</td></tr><tr><td>Perigeu por toque normal</td><td>cerca de 170 km</td><td>cerca de 170 km</td></tr><tr><td>Perigeu por toque FINO</td><td>não existia</td><td>cerca de 35 km</td></tr><tr><td>Órbitas que pulam o corredor</td><td>158 de 501 (32%)</td><td>nenhuma</td></tr></tbody></table></div>
+<p>A dica do estágio também mudou. Agora ela ensina a estratégia que os números mostraram: "freie normal até perto do corredor e termine no FINO". É o mesmo jeito de estacionar um carro: primeiro andando, depois devagarinho.</p>
+<h2>Um teste para isso nunca voltar</h2>
+<p>Corrigir uma vez não basta. O jogo tem uma bateria de testes automáticos que rodam sem abrir a tela, e ganhou um teste novo por causa desse estágio. Para cada estágio que pede uma faixa de precisão, o teste calcula, com a mesma equação vis-viva, quanto um toque move a órbita. Se algum alvo ficar mais estreito que um toque, o teste falha e acusa o estágio pelo nome.</p>
+<p>Assim, se um dia alguém apertar um alvo sem fazer a conta, o próprio jogo avisa antes de a versão chegar à loja.</p>
+<p>Pelo mesmo caminho apareceu um segundo defeito, também nesse estágio. O jogo fechava o resultado cedo demais, antes de o foguete chegar ao apogeu, que é o ponto onde a freada funciona. Agora, enquanto o foguete está em órbita e ainda tem combustível, o jogo espera.</p>
+<h2>O que dá para aprender com isso</h2>
+<p>"Está difícil" é uma reclamação. "Cada toque anda 170 km e o alvo tem 120" é um problema que dá para resolver. A diferença entre as duas frases é uma conta.</p>
+<p>E nem toda dificuldade é igual. Um estágio difícil porque exige planejamento ensina alguma coisa. Um estágio difícil porque o controle não tem precisão suficiente só frustra. O 3.1 continua pedindo para frear no lugar certo, na hora certa. Ele só deixou de depender da sorte.</p>
+<p>O Órbita é grátis na Google Play. O estágio 3.1 está na fase 3, Espaço Profundo.</p>
+<h2>Fontes</h2>
+<ul><li>As medições foram feitas por nós, com a física do Órbita: <em>GM</em> e raio reais da Terra, empuxo de 25 m/s², tempo 120 vezes acelerado e física a 60 passos por segundo.</li><li>A equação vis-viva: Curtis, H. D. <em>Orbital Mechanics for Engineering Students</em>, capítulo 2 (Elsevier).</li><li><em>GM</em> da Terra: 3,986004418 × 10¹⁴ m³/s² (IERS Conventions, 2010).</li><li>Os números do jogo (corredor, empuxo, botão FINO) estão no código do Órbita, versão 1.0.1, de 25 de novembro de 2026.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Órbita">
+      <img src="../../img/orbita-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Órbita</h2>
+        <p>Pilote um foguete com a física de verdade e descubra, voando, como as órbitas funcionam.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.orbita"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../orbita/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../por-que-toda-reacao-do-laboratorio-periodico-tem-fonte/">Por que toda reação do Laboratório Periódico tem fonte, e o que acontece quando não tem</a><span>14 de dezembro de 2026</span></li><li><a href="../por-que-o-aluminio-nao-enferruja-como-o-ferro/">Por que o alumínio não enferruja como o ferro?</a><span>14 de dezembro de 2026</span></li><li><a href="../por-que-a-orbita-e-uma-queda-que-nunca-chega-ao-chao/">Por que a órbita é uma queda que nunca chega ao chão</a><span>13 de dezembro de 2026</span></li><li><a href="../o-que-e-um-foton-afinal/">O que é um fóton, afinal?</a><span>13 de dezembro de 2026</span></li><li><a href="../como-o-laboratorio-de-fotons-simula-um-foton-em-dois-caminhos/">Como o Laboratório de Fótons simula um fóton que passa por dois caminhos ao mesmo tempo</a><span>13 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+</body>
+</html>
