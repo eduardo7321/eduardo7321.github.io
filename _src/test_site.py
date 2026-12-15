@@ -610,5 +610,16 @@ class CursosHarpaEArtigos(unittest.TestCase):
         self.assertEqual("Artigos sobre" in periodico, tem)
 
 
+
+class MenuNoCelular(unittest.TestCase):
+    """No celular o menu do topo (com Artigos) tem de continuar visivel."""
+
+    def test_menu_nao_some_no_celular(self):
+        for arq in ("index.html", "en/index.html"):
+            h = (RAIZ / arq).read_text(encoding="utf-8")
+            self.assertNotIn(".top nav { display: none; }", h, arq)
+        pt = (RAIZ / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="artigos/"', pt.split("</header>")[0])  # artigos so existem em pt
+
 if __name__ == "__main__":
     unittest.main()
