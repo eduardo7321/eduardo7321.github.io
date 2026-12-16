@@ -10,13 +10,25 @@ O jogo se chamava **Spacewar!**, com ponto de exclamação. Ele não foi o prime
 
 ![Foto do monitor redondo do PDP-1 com o Spacewar! rodando: duas naves desenhadas em linhas verdes, a estrela brilhando e o fundo de pontos que reproduz o céu noturno](img/artigos/spacewar-pdp1-joi-ito.jpg "O Spacewar! rodando no PDP-1 restaurado do Museu de História do Computador, na Califórnia, em 2007. Foto: Joi Ito, licença CC BY 2.0, via Wikimedia Commons.")
 
-## Um computador do tamanho de uma geladeira
+## Um computador de 730 quilos
 
 Em 1961, o MIT recebeu um **PDP-1**, da empresa Digital Equipment Corporation. Para a época, era um computador moderno: em vez de cartões perfurados e filas de espera, ele tinha uma **tela**, um monitor redondo de raios catódicos, parecido com o de um radar, que desenhava pontos de luz.
 
-Mas, comparado com qualquer celular de hoje, era minúsculo. Segundo J. M. Graetz, um dos criadores do jogo, a máquina tinha **4 mil palavras de memória**, cerca de 9 mil bytes, e um ciclo de instrução de 5 milionésimos de segundo. Ela nem sabia multiplicar com um circuito próprio: multiplicação e divisão eram feitas por uma sub-rotina, um pequeno programa. Na prática, o PDP-1 fazia por volta de **93 mil operações de aritmética por segundo**.
+Mas, comparado com qualquer celular de hoje, era minúsculo. A ficha técnica dá a dimensão:
 
-Para comparar: uma única foto tirada com um celular de hoje ocupa centenas de vezes mais espaço que a memória inteira do PDP-1.
+| Peça | PDP-1 |
+|---|---|
+| Processador | não havia chip: os circuitos eram montados com cerca de 2.700 transistores e 3.000 diodos avulsos, em placas |
+| Memória | 4.096 palavras de 18 bits (cerca de 9 KB), em núcleos magnéticos; dava para ampliar até 65.536 palavras |
+| Velocidade | ciclo de memória de pouco mais de 5 milionésimos de segundo: cerca de 93 mil operações de aritmética por segundo |
+| Multiplicação | sem circuito próprio: multiplicar e dividir eram feitos por uma sub-rotina, um pequeno programa |
+| Tela | Type 30, redonda, de 16 polegadas: 1.024 × 1.024 posições, desenhando até 20 mil pontos por segundo |
+| Guardar programas | fita de papel perfurada |
+| Teclado | uma máquina de escrever elétrica adaptada |
+| Peso | cerca de 730 kg |
+| Preço | US$ 120 mil; só 53 unidades foram entregues |
+
+Para comparar: uma única foto tirada com um celular de hoje ocupa centenas de vezes mais espaço que a memória inteira do PDP-1. E ela não guardava só o jogo: o programa, a tabela de senos e cossenos, o mapa das estrelas e tudo o mais tinham de caber nessas 4 mil palavras.
 
 ## Do "e se?" ao jogo
 
@@ -51,7 +63,21 @@ $$ <var>r</var> = √(<var>dx</var><sup>2</sup> + <var>dy</var><sup>2</sup>)
 
 São multiplicações, uma raiz quadrada e uma divisão para cada nave, várias vezes por segundo, para o movimento parecer contínuo. Num computador que multiplicava por sub-rotina, isso pesava. Graetz conta que a gravidade das duas naves era **tudo o que o programa aguentava**. Por isso os torpedos ficaram de fora: eles **não sentiam a estrela**, e dava para atirar através dela.
 
-Para sobrar tempo, Dan Edwards escreveu um "compilador" que transformava o desenho das naves em instruções diretas da máquina, e isso, nas palavras de Graetz, reduziu drasticamente o tempo de cálculo. Foi uma otimização feita por necessidade, o mesmo tipo de problema que quem faz jogos enfrenta até hoje.
+## Fazer um jogo bom com quase nada
+
+A gravidade foi só uma das brigas com a máquina. Fazer Spacewar! era negociar com o computador o tempo todo.
+
+**A tela não tinha memória.** Hoje, a placa de vídeo guarda a imagem e o processador só muda o que precisa. No PDP-1, o brilho de cada ponto se apagava pouco depois de aceso, e o programa tinha de redesenhar tudo, ponto por ponto, várias vezes por segundo: cada estrela, cada linha das naves, cada torpedo. A tela desenhava no máximo 20 mil pontos por segundo. Se a imagem fosse redesenhada 30 vezes por segundo, sobrariam uns **670 pontos por quadro** para a cena inteira. Quanto mais coisas na tela, menos vezes por segundo dava para redesenhar, e a imagem começava a **piscar**.
+
+Foi exatamente isso que a gravidade causou. Nas palavras de Graetz, a gravidade "empurrou o Spacewar! para além do limite da tela sem cintilação". A solução de Dan Edwards foi o "compilador" de contornos: em vez de interpretar o desenho de cada nave a todo instante, o programa, no começo da partida, transformava esse desenho num pequeno programa próprio, muito mais rápido. Foi uma otimização feita por necessidade, o mesmo tipo de problema que quem faz jogos enfrenta até hoje.
+
+**Não sobrava nada para um adversário de computador.** Spacewar! só podia ser jogado por duas pessoas, porque o computador não tinha recursos sobrando para controlar a outra nave sozinho. Os torpedos sem gravidade vieram da mesma falta de espaço e de tempo. Graetz resume: não havia "nem espaço nem tempo" para contas mais sofisticadas.
+
+**Tudo era escrito à mão, na língua da máquina.** Não havia motor de jogo, biblioteca gráfica nem linguagem de alto nível para isso. O jogo foi escrito em linguagem de montagem (*assembly*), instrução por instrução, e Russell levou cerca de 200 horas, umas seis semanas, para a primeira versão. Até a conta de seno e cosseno, necessária para girar as naves, teve de vir emprestada da fábrica da DEC.
+
+**Nem o controle existia.** Em 1962, não havia joystick à venda. Os jogadores usavam as chaves do painel do computador, até Kotok e Saunders montarem as caixas de controle com sucata do clube de ferromodelismo.
+
+**E o computador era caro e disputado.** Uma máquina de US$ 120 mil existia para pesquisa, não para jogar. O laboratório logo proibiu partidas fora do horário de almoço e depois do expediente. O nome "Planetário Caro" é uma piada com isso: era um planetário feito num computador caríssimo, imitando o que um planetário comum fazia muito mais barato.
 
 ## O que a gravidade mudou no jogo
 
@@ -90,7 +116,8 @@ Se você gostou da ideia de pilotar sob gravidade de verdade, o Órbita, um dos 
 
 - Graetz, J. M. "The Origin of Spacewar", *Creative Computing* 7, n. 8 (agosto de 1981). Reproduzido em masswerk.at/spacewar. É a fonte dos detalhes sobre a criação, a gravidade, os torpedos, o Planetário Caro, o hiperespaço, os controles e o PDP-1.
 - Computer History Museum. *PDP-1 Restoration Project*: a restauração do PDP-1 e a volta do Spacewar! em 2005.
-- Digital Equipment Corporation. *PDP-1 Handbook* (1961), via Wikipedia, "PDP-1": tempo de ciclo da memória e das instruções de aritmética.
+- Wikipedia, "PDP-1" (com base no *PDP-1 Handbook* da DEC): transistores e diodos, memória, velocidade, tela Type 30, fita de papel, peso, preço e unidades entregues.
+- Wikipedia, "Spacewar!": linguagem de montagem, as cerca de 200 horas da primeira versão, o jogo só para duas pessoas, a proibição fora do almoço e do expediente e a origem do nome "Planetário Caro".
 - Brand, S. "SPACEWAR: Fanatic Life and Symbolic Death Among the Computer Bums", *Rolling Stone* (7 de dezembro de 1972).
 - Guinness World Records. "First videogame tournament": as Olimpíadas Intergalácticas de Spacewar, Stanford, 19 de outubro de 1972.
 - Foto do Spacewar! no PDP-1: Joi Ito, "Spacewar running on PDP-1" (2007), licença Creative Commons Atribuição 2.0 (CC BY 2.0), via Wikimedia Commons.
