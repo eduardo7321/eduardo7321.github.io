@@ -129,6 +129,26 @@
   }
   :root { --bg: #3a1214; --fg: #fbeee6; --soft: #dcb9a9; }
 </style>
+<style>
+  .barra { display: none; }
+  @media (max-width: 560px) {
+    .barra { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+             z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
+             padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
+  }
+  @media (max-width: 560px) {
+    .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
+               text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    .barra .ic { display: grid; place-items: center; width: 52px; height: 30px; border-radius: 999px; }
+    .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                 stroke-linecap: round; stroke-linejoin: round; }
+    .barra a[aria-current="page"] { color: #14213d; }
+    .barra a[aria-current="page"] .ic { background: #ffcf5a; }
+    .barra a:focus-visible { outline: 3px solid #ffcf5a; outline-offset: -3px; border-radius: 12px; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .top nav { display: none; }
+  }
+</style>
 </head>
 <body>
 <header>
@@ -177,5 +197,6 @@
     <p><a href="../">All games and apps</a> · <a href="../#fale">Contact us</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
   </div>
 </footer>
+<nav class="barra" aria-label="Sections"><a href="../../en/#jogos" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4z"/><path d="M7 11.5v3M5.5 13h3"/><circle cx="16" cy="12.5" r=".6"/><circle cx="17.8" cy="14.3" r=".6"/></svg></span><span>Games</span></a><a href="../../en/#school"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span>School</span></a><a href="../../en/about/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span>About</span></a><a href="../../en/#fale"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span>Contact</span></a></nav>
 </body>
 </html>

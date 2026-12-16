@@ -611,15 +611,56 @@ class CursosHarpaEArtigos(unittest.TestCase):
 
 
 
-class MenuNoCelular(unittest.TestCase):
-    """No celular o menu do topo (com Artigos) tem de continuar visivel."""
+class BarraNoCelular(unittest.TestCase):
+    """No celular, uma barra fixa embaixo leva a Jogos, School, Artigos e Sobre em toda pagina."""
 
-    def test_menu_nao_some_no_celular(self):
-        for arq in ("index.html", "en/index.html"):
-            h = (RAIZ / arq).read_text(encoding="utf-8")
-            self.assertNotIn(".top nav { display: none; }", h, arq)
-        pt = (RAIZ / "index.html").read_text(encoding="utf-8")
-        self.assertIn('href="artigos/"', pt.split("</header>")[0])  # artigos so existem em pt
+    @classmethod
+    def setUpClass(cls):
+        import gerar
+        gerar.main()
+        cls.paginas = sorted(p for p in RAIZ.rglob("index.html")
+                             if "_src" not in p.parts and "video" not in p.parts
+                             and not p.parent.name.endswith("-privacidade"))
+
+    def _barra(self, p):
+        h = p.read_text(encoding="utf-8")
+        self.assertEqual(h.count('<nav class="barra"'), 1, p)
+        return h.split('<nav class="barra"')[1].split("</nav>")[0]
+
+    def test_toda_pagina_tem_uma_barra(self):
+        self.assertGreater(len(self.paginas), 20)
+        for p in self.paginas:
+            self._barra(p)
+
+    def test_links_da_barra_existem(self):
+        for p in self.paginas:
+            for href in re.findall(r'href="([^"]+)"', self._barra(p)):
+                alvo = (p.parent / href.split("#")[0]).resolve()
+                if alvo.is_dir():
+                    alvo = alvo / "index.html"
+                self.assertTrue(alvo.exists(), f"{p}: {href}")
+
+    def test_rotulos_por_idioma(self):
+        pt = self._barra(RAIZ / "index.html")
+        for r in ("Jogos", "School", "Artigos", "Sobre"):
+            self.assertIn(f">{r}<", pt)
+        en = self._barra(RAIZ / "en/index.html")
+        for r in ("Games", "School", "About", "Contact"):
+            self.assertIn(f">{r}<", en)
+        self.assertNotIn("artigos/", en)
+
+    def test_marca_a_secao_atual(self):
+        casos = {"artigos/index.html": "Artigos", "orbita/index.html": "Jogos", "sobre/index.html": "Sobre",
+                 "cursos/ia/index.html": "School", "en/about/index.html": "About"}
+        for arq, rotulo in casos.items():
+            b = self._barra(RAIZ / arq)
+            atual = re.findall(r'aria-current="page"[^>]*>.*?<span>([^<]+)</span>', b, re.S)
+            self.assertEqual(atual, [rotulo], arq)
+
+    def test_barra_so_aparece_no_celular(self):
+        h = (RAIZ / "index.html").read_text(encoding="utf-8")
+        self.assertIn(".barra { display: none; }", h)
+        self.assertRegex(h, r"@media \(max-width: 560px\) \{[^}]*\.barra \{ display: grid;")
 
 if __name__ == "__main__":
     unittest.main()
