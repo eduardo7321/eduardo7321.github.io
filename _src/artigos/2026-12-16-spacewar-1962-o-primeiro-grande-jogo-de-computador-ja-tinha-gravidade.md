@@ -69,7 +69,7 @@ A gravidade foi só uma das brigas com a máquina. Fazer Spacewar! era negociar 
 
 **A tela não tinha memória.** Hoje, a placa de vídeo guarda a imagem e o processador só muda o que precisa. No PDP-1, o brilho de cada ponto se apagava pouco depois de aceso, e o programa tinha de redesenhar tudo, ponto por ponto, várias vezes por segundo: cada estrela, cada linha das naves, cada torpedo. A tela desenhava no máximo 20 mil pontos por segundo. Se a imagem fosse redesenhada 30 vezes por segundo, sobrariam uns **670 pontos por quadro** para a cena inteira. Quanto mais coisas na tela, menos vezes por segundo dava para redesenhar, e a imagem começava a **piscar**.
 
-Foi exatamente isso que a gravidade causou. Nas palavras de Graetz, a gravidade "empurrou o Spacewar! para além do limite da tela sem cintilação". A solução de Dan Edwards foi o "compilador" de contornos: em vez de interpretar o desenho de cada nave a todo instante, o programa, no começo da partida, transformava esse desenho num pequeno programa próprio, muito mais rápido. Foi uma otimização feita por necessidade, o mesmo tipo de problema que quem faz jogos enfrenta até hoje.
+Foi exatamente isso que a gravidade causou. Nas palavras de Graetz, a gravidade "empurrou o Spacewar! para além do limite da tela sem cintilação". A solução de Dan Edwards foi o "compilador" de contornos: em vez de interpretar o desenho de cada nave a todo instante, o programa, no começo da partida, transformava esse desenho num pequeno programa próprio, muito mais rápido. Foi uma otimização feita por necessidade, o mesmo tipo de problema que quem faz jogos enfrenta até hoje. Saber quanto cada conta custa, e o que dá para calcular uma vez só em vez de repetir, continua sendo uma habilidade de quem programa. Ela é o assunto do tópico "Big-O para decidir" no [curso grátis de Engenharia de software da Iluminar School](https://software.iluminarapps.com/).
 
 **Não sobrava nada para um adversário de computador.** Spacewar! só podia ser jogado por duas pessoas, porque o computador não tinha recursos sobrando para controlar a outra nave sozinho. Os torpedos sem gravidade vieram da mesma falta de espaço e de tempo. Graetz resume: não havia "nem espaço nem tempo" para contas mais sofisticadas.
 
@@ -84,6 +84,8 @@ Foi exatamente isso que a gravidade causou. Nas palavras de Graetz, a gravidade 
 Sem gravidade, Spacewar! seria só um jogo de mira. Com ela, virou um jogo de **física**.
 
 Uma nave parada começa a cair na estrela. Para não cair, ela precisa se mover **de lado**, e aí passa a contornar a estrela, como um planeta em volta do Sol. É a mesma ideia que explicamos no artigo [Por que a órbita é uma queda que nunca chega ao chão](https://iluminarapps.com/artigos/por-que-a-orbita-e-uma-queda-que-nunca-chega-ao-chao/). Os jogadores aprendiam isso sem fórmula nenhuma, porque a física cobrava: uma nave que cai em direção à estrela ganha velocidade, e quem não se movia de lado acabava dentro dela.
+
+Hoje, a mesma lei de Newton roda num celular sem esforço. No [Órbita](https://play.google.com/store/apps/details?id=com.eduardo.orbita), um dos jogos da Iluminar Apps, a gravidade da Terra é calculada com os valores reais, centenas de vezes por segundo, e o jogador aprende do mesmo jeito: tentando, caindo e tentando de novo.
 
 Em 1962, ninguém tinha ido à Lua, e o primeiro satélite, o Sputnik, tinha só cinco anos. Para quem jogava, pilotar uma nave sob gravidade era ficção científica com regras de verdade.
 
@@ -110,7 +112,7 @@ Spacewar! nasceu com tudo o que um bom jogo de ciência precisa: uma regra simpl
 
 E nasceu também com a limitação que acompanha todo jogo: o computador nunca tem tempo para tudo. A equipe escolheu gastar o pouco que tinha na gravidade das naves e deixou os torpedos de fora. Mais de sessenta anos depois, quem faz jogos ainda faz esse mesmo tipo de escolha.
 
-Se você gostou da ideia de pilotar sob gravidade de verdade, o Órbita, um dos jogos da Iluminar Apps, é grátis na Google Play.
+Se você gostou da ideia de pilotar sob gravidade de verdade, o Órbita é [grátis na Google Play](https://play.google.com/store/apps/details?id=com.eduardo.orbita).
 
 ## Fontes
 
