@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="19">
+<title id="t">Como se calcula a gravidade sobre uma nave</title>
+<desc id="d">Uma nave a uma distância r da estrela, com as componentes dx e dy. A gravidade puxa a nave em direção à estrela com força proporcional a 1 dividido por r ao quadrado. Para isso o computador precisa de duas multiplicações para r ao quadrado, uma raiz quadrada e uma divisão, para cada nave.</desc>
+<rect width="1000" height="610" fill="#0b1020"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffcf5a"/></marker><radialGradient id="brilho"><stop offset="0" stop-color="#fff6c9"/><stop offset="0.35" stop-color="#ffd54a"/><stop offset="1" stop-color="#ffd54a" stop-opacity="0"/></radialGradient></defs>
+<circle cx="238" cy="332" r="1" fill="#c9d6ff" opacity="0.85"/>
+<circle cx="474" cy="354" r="1.4" fill="#c9d6ff" opacity="0.31"/>
+<circle cx="837" cy="158" r="0.8" fill="#c9d6ff" opacity="0.42"/>
+<circle cx="717" cy="330" r="1.4" fill="#c9d6ff" opacity="0.59"/>
+<circle cx="639" cy="92" r="1.4" fill="#c9d6ff" opacity="0.39"/>
+<circle cx="926" cy="238" r="0.8" fill="#c9d6ff" opacity="0.70"/>
+<circle cx="64" cy="463" r="1.4" fill="#c9d6ff" opacity="0.33"/>
+<circle cx="780" cy="502" r="1" fill="#c9d6ff" opacity="0.58"/>
+<circle cx="719" cy="536" r="1.4" fill="#c9d6ff" opacity="0.77"/>
+<circle cx="427" cy="444" r="1.4" fill="#c9d6ff" opacity="0.57"/>
+<circle cx="936" cy="536" r="0.8" fill="#c9d6ff" opacity="0.32"/>
+<circle cx="495" cy="157" r="1.4" fill="#c9d6ff" opacity="0.56"/>
+<circle cx="627" cy="184" r="1.4" fill="#c9d6ff" opacity="0.80"/>
+<circle cx="574" cy="326" r="1" fill="#c9d6ff" opacity="0.65"/>
+<circle cx="904" cy="416" r="0.8" fill="#c9d6ff" opacity="0.81"/>
+<circle cx="991" cy="409" r="0.8" fill="#c9d6ff" opacity="0.72"/>
+<circle cx="326" cy="330" r="1.4" fill="#c9d6ff" opacity="0.64"/>
+<circle cx="714" cy="129" r="1.4" fill="#c9d6ff" opacity="0.46"/>
+<circle cx="124" cy="294" r="1.4" fill="#c9d6ff" opacity="0.89"/>
+<circle cx="89" cy="488" r="1" fill="#c9d6ff" opacity="0.84"/>
+<circle cx="20" cy="261" r="1" fill="#c9d6ff" opacity="0.82"/>
+<circle cx="44" cy="375" r="0.8" fill="#c9d6ff" opacity="0.53"/>
+<circle cx="586" cy="336" r="1" fill="#c9d6ff" opacity="0.60"/>
+<circle cx="999" cy="189" r="0.8" fill="#c9d6ff" opacity="0.36"/>
+<circle cx="536" cy="579" r="1" fill="#c9d6ff" opacity="0.47"/>
+<circle cx="263" cy="421" r="1" fill="#c9d6ff" opacity="0.49"/>
+<circle cx="959" cy="547" r="1" fill="#c9d6ff" opacity="0.53"/>
+<circle cx="870" cy="236" r="1.4" fill="#c9d6ff" opacity="0.71"/>
+<circle cx="103" cy="593" r="1.4" fill="#c9d6ff" opacity="0.46"/>
+<circle cx="634" cy="437" r="1" fill="#c9d6ff" opacity="0.56"/>
+<circle cx="258" cy="185" r="1" fill="#c9d6ff" opacity="0.31"/>
+<circle cx="415" cy="354" r="0.8" fill="#c9d6ff" opacity="0.53"/>
+<circle cx="589" cy="81" r="1.4" fill="#c9d6ff" opacity="0.68"/>
+<circle cx="466" cy="414" r="1" fill="#c9d6ff" opacity="0.67"/>
+<circle cx="279" cy="299" r="1.4" fill="#c9d6ff" opacity="0.34"/>
+<circle cx="676" cy="588" r="1" fill="#c9d6ff" opacity="0.68"/>
+<circle cx="299" cy="367" r="0.8" fill="#c9d6ff" opacity="0.52"/>
+<circle cx="313" cy="225" r="1.4" fill="#c9d6ff" opacity="0.46"/>
+<circle cx="787" cy="64" r="0.8" fill="#c9d6ff" opacity="0.88"/>
+<circle cx="684" cy="80" r="1.4" fill="#c9d6ff" opacity="0.43"/>
+<circle cx="804" cy="146" r="0.8" fill="#c9d6ff" opacity="0.71"/>
+<circle cx="650" cy="59" r="1.4" fill="#c9d6ff" opacity="0.49"/>
+<circle cx="334" cy="508" r="1" fill="#c9d6ff" opacity="0.79"/>
+<circle cx="961" cy="49" r="1.4" fill="#c9d6ff" opacity="0.69"/>
+<circle cx="885" cy="275" r="0.8" fill="#c9d6ff" opacity="0.77"/>
+<circle cx="34" cy="584" r="1" fill="#c9d6ff" opacity="0.78"/>
+<circle cx="838" cy="112" r="1" fill="#c9d6ff" opacity="0.50"/>
+<circle cx="828" cy="52" r="1.4" fill="#c9d6ff" opacity="0.51"/>
+<circle cx="130" cy="178" r="1" fill="#c9d6ff" opacity="0.58"/>
+<circle cx="634" cy="177" r="1.4" fill="#c9d6ff" opacity="0.55"/>
+<circle cx="921" cy="95" r="0.8" fill="#c9d6ff" opacity="0.59"/>
+<circle cx="833" cy="380" r="1.4" fill="#c9d6ff" opacity="0.56"/>
+<circle cx="950" cy="566" r="0.8" fill="#c9d6ff" opacity="0.32"/>
+<circle cx="457" cy="460" r="1.4" fill="#c9d6ff" opacity="0.61"/>
+<circle cx="289" cy="208" r="0.8" fill="#c9d6ff" opacity="0.82"/>
+<circle cx="858" cy="592" r="0.8" fill="#c9d6ff" opacity="0.79"/>
+<circle cx="45" cy="551" r="1.4" fill="#c9d6ff" opacity="0.61"/>
+<circle cx="198" cy="539" r="1" fill="#c9d6ff" opacity="0.65"/>
+<circle cx="13" cy="455" r="0.8" fill="#c9d6ff" opacity="0.60"/>
+<circle cx="239" cy="12" r="1.4" fill="#c9d6ff" opacity="0.55"/>
+<circle cx="939" cy="373" r="1" fill="#c9d6ff" opacity="0.38"/>
+<circle cx="972" cy="330" r="0.8" fill="#c9d6ff" opacity="0.51"/>
+<circle cx="197" cy="326" r="0.8" fill="#c9d6ff" opacity="0.40"/>
+<circle cx="792" cy="562" r="0.8" fill="#c9d6ff" opacity="0.79"/>
+<circle cx="8" cy="383" r="1" fill="#c9d6ff" opacity="0.33"/>
+<circle cx="271" cy="164" r="1.4" fill="#c9d6ff" opacity="0.61"/>
+<circle cx="51" cy="197" r="0.8" fill="#c9d6ff" opacity="0.81"/>
+<circle cx="775" cy="28" r="0.8" fill="#c9d6ff" opacity="0.34"/>
+<circle cx="975" cy="521" r="0.8" fill="#c9d6ff" opacity="0.61"/>
+<circle cx="490" cy="96" r="0.8" fill="#c9d6ff" opacity="0.51"/>
+<circle cx="330" cy="330" r="60" fill="url(#brilho)"/><circle cx="330" cy="330" r="9" fill="#fff6c9"/>
+<text x="330" y="422" fill="#ffe08a" text-anchor="middle">estrela</text>
+<line x1="330" y1="330" x2="700" y2="140" stroke="#8fa3d9" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="497.0" y="223.0" fill="#cfd9ff" font-style="italic" font-size="22">r</text>
+<line x1="330" y1="330" x2="700" y2="330" stroke="#5f6f99" stroke-width="2"/>
+<line x1="700" y1="330" x2="700" y2="140" stroke="#5f6f99" stroke-width="2"/>
+<text x="515.0" y="358" fill="#9fb1d9" text-anchor="middle" font-style="italic">dx</text>
+<text x="714" y="241.0" fill="#9fb1d9" font-style="italic">dy</text>
+<g transform="translate(700,140) rotate(-35)"><path d="M-14 10 L0 -20 L14 10 L0 3 Z" fill="none" stroke="#e8eef5" stroke-width="2.4"/></g>
+<text x="724" y="122" fill="#e8eef5">nave</text>
+<line x1="694" y1="144" x2="619" y2="182" stroke="#ffcf5a" stroke-width="4" marker-end="url(#seta)"/>
+<text x="607" y="168" fill="#ffcf5a" text-anchor="end">gravidade</text>
+<rect x="560" y="365" width="410" height="190" rx="14" fill="#151c33" stroke="#2c3a66"/>
+<text x="582" y="398" fill="#ffe08a" font-size="20" font-weight="700">A conta, para cada nave:</text>
+<text x="582" y="432" fill="#e8eef5" font-size="19" font-weight="400">1. r² = dx² + dy²  (2 multiplicações)</text>
+<text x="582" y="466" fill="#e8eef5" font-size="19" font-weight="400">2. r = √(r²)  (uma raiz quadrada)</text>
+<text x="582" y="500" fill="#e8eef5" font-size="19" font-weight="400">3. força ∝ 1 / r²  (uma divisão)</text>
+<text x="582" y="534" fill="#e8eef5" font-size="19" font-weight="400">4. separar em x e y  (mais multiplicações)</text>
+<text x="30" y="590" fill="#7f8fb8" font-size="15">Diagrama ilustrativo da conta da gravidade: não é uma captura nem o código original do jogo.</text>
+</svg>
