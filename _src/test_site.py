@@ -642,11 +642,13 @@ class BarraNoCelular(unittest.TestCase):
 
     def test_rotulos_por_idioma(self):
         pt = self._barra(RAIZ / "index.html")
-        for r in ("Jogos", "School", "Artigos", "Sobre"):
+        for r in ("Jogos", "School", "Artigos", "Sobre", "Apoie"):
             self.assertIn(f">{r}<", pt)
+        self.assertIn('href="#apoie"', pt)
         en = self._barra(RAIZ / "en/index.html")
-        for r in ("Games", "School", "About", "Contact"):
+        for r in ("Games", "School", "About", "Contact", "Support"):
             self.assertIn(f">{r}<", en)
+        self.assertIn('href="../en/#support"', en)
         self.assertNotIn("artigos/", en)
 
     def test_marca_a_secao_atual(self):

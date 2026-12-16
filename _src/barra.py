@@ -14,14 +14,17 @@ ICONES = {
     "school": '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/>',
     "artigos": '<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/>',
     "sobre": '<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/>',
+    "apoie": '<path d="M12 20s-7.5-4.6-9.2-9.2C1.6 7.4 4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3 0 5.4 2.9 4.2 6.3C19.5 15.4 12 20 12 20z"/>',
     "contato": '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/>',
 }
 
 ITENS = {
     "pt": [("jogos", "Jogos", "#jogos"), ("school", "School", "#school"),
-           ("artigos", "Artigos", "artigos/"), ("sobre", "Sobre", "sobre/")],
+           ("artigos", "Artigos", "artigos/"), ("sobre", "Sobre", "sobre/"),
+           ("apoie", "Apoie", "#apoie")],
     "en": [("jogos", "Games", "en/#jogos"), ("school", "School", "en/#school"),
-           ("sobre", "About", "en/about/"), ("contato", "Contact", "en/#fale")],
+           ("sobre", "About", "en/about/"), ("contato", "Contact", "en/#fale"),
+           ("apoie", "Support", "en/#support")],
 }
 
 APPS = {"orbita", "laboratorio-de-fotons", "laboratorio-periodico", "harpa-crista"}
@@ -29,14 +32,14 @@ APPS = {"orbita", "laboratorio-de-fotons", "laboratorio-periodico", "harpa-crist
 CSS = """<style>
   .barra { display: none; }
   @media (max-width: 560px) {
-    .barra { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+    .barra { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
              z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
              padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
   }
   @media (max-width: 560px) {
     .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
                text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
-    .barra .ic { display: grid; place-items: center; width: 52px; height: 30px; border-radius: 999px; }
+    .barra .ic { display: grid; place-items: center; width: 48px; height: 30px; border-radius: 999px; }
     .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
                  stroke-linecap: round; stroke-linejoin: round; }
     .barra a[aria-current="page"] { color: #14213d; }
