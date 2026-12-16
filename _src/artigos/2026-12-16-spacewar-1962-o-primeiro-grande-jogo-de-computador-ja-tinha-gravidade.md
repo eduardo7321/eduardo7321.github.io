@@ -8,6 +8,8 @@ Em 1962, muito antes do Atari, do fliperama e do videogame em casa, um grupo de 
 
 O jogo se chamava **Spacewar!**, com ponto de exclamação. Ele não foi o primeiro jogo eletrônico da história, mas foi o primeiro a se espalhar por computadores de vários lugares e a influenciar diretamente os primeiros jogos comerciais. E já tinha física de verdade dentro.
 
+![Foto do monitor redondo do PDP-1 com o Spacewar! rodando: duas naves desenhadas em linhas verdes, a estrela brilhando e o fundo de pontos que reproduz o céu noturno](img/artigos/spacewar-pdp1-joi-ito.jpg "O Spacewar! rodando no PDP-1 restaurado do Museu de História do Computador, na Califórnia, em 2007. Foto: Joi Ito, licença CC BY 2.0, via Wikimedia Commons.")
+
 ## Um computador do tamanho de uma geladeira
 
 Em 1961, o MIT recebeu um **PDP-1**, da empresa Digital Equipment Corporation. Para a época, era um computador moderno: em vez de cartões perfurados e filas de espera, ele tinha uma **tela**, um monitor redondo de raios catódicos, parecido com o de um radar, que desenhava pontos de luz.
@@ -91,4 +93,5 @@ Se você gostou da ideia de pilotar sob gravidade de verdade, o Órbita, um dos 
 - Digital Equipment Corporation. *PDP-1 Handbook* (1961), via Wikipedia, "PDP-1": tempo de ciclo da memória e das instruções de aritmética.
 - Brand, S. "SPACEWAR: Fanatic Life and Symbolic Death Among the Computer Bums", *Rolling Stone* (7 de dezembro de 1972).
 - Guinness World Records. "First videogame tournament": as Olimpíadas Intergalácticas de Spacewar, Stanford, 19 de outubro de 1972.
+- Foto do Spacewar! no PDP-1: Joi Ito, "Spacewar running on PDP-1" (2007), licença Creative Commons Atribuição 2.0 (CC BY 2.0), via Wikimedia Commons.
 - Wikipedia: "Spacewar!", "Galaxy Game" e "Computer Space", para as datas de 1971 e 1972.
