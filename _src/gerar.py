@@ -9,6 +9,7 @@ import pathlib
 import re
 
 import artigos_gerar
+import barra
 import cursos
 import paginas_apps
 import politica
@@ -297,6 +298,7 @@ def main():
         destino = RAIZ / pasta / "index.html"
         destino.parent.mkdir(exist_ok=True)
         destino.write_text(html, encoding="utf-8")
+    barra.aplicar(RAIZ)
 
 
 if __name__ == "__main__":
