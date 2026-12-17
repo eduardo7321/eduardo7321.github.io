@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="16">
+<title id="t">O balanço de energia da formação do sal</title>
+<desc id="d">Partindo de sódio sólido e gás cloro, gasta-se 107 kJ para soltar o átomo de sódio, 496 para arrancar seu elétron e 122 para quebrar meia molécula de cloro; o cloro devolve 349 ao ganhar o elétron, e a atração dos íons no cristal libera 787. O saldo é de 411 kJ liberados por mol de sal.</desc>
+<rect width="1000" height="640" fill="#0b1020"/>
+<line x1="40" y1="371" x2="960" y2="371" stroke="#5f6f99" stroke-dasharray="6 6"/>
+<text x="44" y="395" fill="#9fb1d9">Na(s) + ½ Cl₂(g): ponto de partida (0)</text>
+<rect x="60" y="332" width="100" height="39" fill="#ff7a59" opacity=".85" rx="4"/>
+<text x="110" y="358" fill="#0b1020" text-anchor="middle" font-weight="700" font-size="18">+107</text>
+<line x1="160" y1="332" x2="210" y2="332" stroke="#9fb1d9" stroke-width="1.5"/>
+<rect x="210" y="154" width="100" height="179" fill="#ff7a59" opacity=".85" rx="4"/>
+<text x="260" y="249" fill="#0b1020" text-anchor="middle" font-weight="700" font-size="18">+496</text>
+<line x1="310" y1="154" x2="360" y2="154" stroke="#9fb1d9" stroke-width="1.5"/>
+<rect x="360" y="110" width="100" height="44" fill="#ff7a59" opacity=".85" rx="4"/>
+<text x="410" y="138" fill="#0b1020" text-anchor="middle" font-weight="700" font-size="18">+122</text>
+<line x1="460" y1="110" x2="510" y2="110" stroke="#9fb1d9" stroke-width="1.5"/>
+<rect x="510" y="110" width="100" height="126" fill="#5fd38a" opacity=".85" rx="4"/>
+<text x="560" y="179" fill="#0b1020" text-anchor="middle" font-weight="700" font-size="18">-349</text>
+<line x1="610" y1="236" x2="660" y2="236" stroke="#9fb1d9" stroke-width="1.5"/>
+<rect x="660" y="236" width="100" height="283" fill="#5fd38a" opacity=".85" rx="4"/>
+<text x="710" y="383" fill="#0b1020" text-anchor="middle" font-weight="700" font-size="18">-787</text>
+<rect x="810" y="371" width="80" height="148" fill="#ffd54a" rx="4"/>
+<text x="850" y="503" fill="#0b1020" text-anchor="middle" font-weight="700" font-size="18">-411</text>
+<text x="850" y="580" fill="#ffe08a" text-anchor="middle" font-size="14">saldo</text>
+<text x="110" y="580" fill="#cfd9ff" text-anchor="middle" font-size="14">soltar o átomo</text>
+<text x="260" y="580" fill="#cfd9ff" text-anchor="middle" font-size="14">arrancar o elétron</text>
+<text x="410" y="580" fill="#cfd9ff" text-anchor="middle" font-size="14">quebrar o Cl₂</text>
+<text x="560" y="580" fill="#cfd9ff" text-anchor="middle" font-size="14">Cl ganha o elétron</text>
+<text x="710" y="580" fill="#cfd9ff" text-anchor="middle" font-size="14">íons formam o cristal</text>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">Energia de cada etapa, em kJ por mol de sal</text>
+<text x="40" y="72" fill="#9fb1d9" font-size="15">vermelho: energia gasta; verde: energia liberada</text>
+<text x="20" y="624" fill="#7f8fb8" font-size="13">Valores da OpenStax Química 2e (ciclo de Born-Haber do NaCl). As etapas são um caminho de cálculo, não o que acontece passo a passo na reação.</text>
+</svg>
