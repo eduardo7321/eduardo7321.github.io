@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O teste da bomba: como descobrir uma bomba sem que a luz encoste nela | Iluminar Apps</title>
+<meta name="description" content="Em 1993, dois físicos propuseram achar uma bomba sem tocá-la com um único fóton. Medimos o teste no simulador do Laboratório de Fótons.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="O teste da bomba: como descobrir uma bomba sem que a luz encoste nela | Iluminar Apps">
+<meta property="og:description" content="Em 1993, dois físicos propuseram achar uma bomba sem tocá-la com um único fóton. Medimos o teste no simulador do Laboratório de Fótons.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/o-teste-da-bomba-como-descobrir-uma-bomba-sem-encostar-nela/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/o-teste-da-bomba-como-descobrir-uma-bomba-sem-encostar-nela/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-fotons-pt-16x9.jpg">
+<meta property="article:published_time" content="2026-12-17">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "O teste da bomba: como descobrir uma bomba sem que a luz encoste nela",
+   "description": "Em 1993, dois físicos propuseram achar uma bomba sem tocá-la com um único fóton. Medimos o teste no simulador do Laboratório de Fótons.",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/o-teste-da-bomba-como-descobrir-uma-bomba-sem-encostar-nela/",
+   "image": "https://iluminarapps.com/video/poster-fotons-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "O teste da bomba: como descobrir uma bomba sem que a luz encoste nela",
+     "item": "https://iluminarapps.com/artigos/o-teste-da-bomba-como-descobrir-uma-bomba-sem-encostar-nela/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #10161f; --fg: #eaf2f8; --soft: #9fb1c2; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+<style>
+  .barra { display: none; }
+  @media (max-width: 560px) {
+    .barra { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+             z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
+             padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
+  }
+  @media (max-width: 560px) {
+    .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
+               text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    .barra .ic { display: grid; place-items: center; width: 48px; height: 30px; border-radius: 999px; }
+    .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                 stroke-linecap: round; stroke-linejoin: round; }
+    .barra a[aria-current="page"] { color: #14213d; }
+    .barra a[aria-current="page"] .ic { background: #ffcf5a; }
+    .barra a:focus-visible { outline: 3px solid #ffcf5a; outline-offset: -3px; border-radius: 12px; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .top nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Laboratório de Fótons</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">Bastidores dos jogos</p>
+    <h1>O teste da bomba: como descobrir uma bomba sem que a luz encoste nela</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2026-12-17">17 de dezembro de 2026</time>.</p>
+    <div class="texto">
+<p>Imagine uma pilha de bombas. Algumas funcionam, outras estão estragadas, e a única forma de saber é olhar para elas. O problema é que as boas são tão sensíveis que explodem com a luz: basta <strong>um único fóton</strong> encostar nelas.</p>
+<p>Parece um beco sem saída. Para ver, a luz precisa bater no objeto e voltar até o olho. Se a luz não pode encostar, não dá para ver. Mas em 1993 dois físicos de Israel mostraram que a física quântica abre uma porta: dá para descobrir, em parte das vezes, que a bomba está lá <strong>sem que nenhuma luz encoste nela</strong>.</p>
+<p>No Laboratório de Fótons, esse experimento é o capítulo 5, "A bomba silenciosa". Este artigo conta de onde veio a ideia, mostra as contas que o jogo faz e o que medimos quando colocamos o simulador do jogo para disparar milhares de fótons.</p>
+<figure><img src="../../img/artigos/fotons-lev-vaidman.jpg" alt="Lev Vaidman sorrindo diante de um quadro branco, onde desenha com caneta linhas que lembram espelhos e caminhos de luz" loading="lazy"><figcaption>O físico Lev Vaidman, um dos autores do teste da bomba, na sua sala na Universidade de Tel Aviv, em 2009. Foto: Yairm, licença CC BY-SA 3.0, via Wikimedia Commons.</figcaption></figure>
+<h2>A ideia de Elitzur e Vaidman</h2>
+<p>Em 1993, os físicos israelenses <strong>Avshalom Elitzur</strong> e <strong>Lev Vaidman</strong> publicaram na revista <em>Foundations of Physics</em> um artigo chamado "Medições quânticas sem interação". A bomba era só um jeito dramático de contar a ideia. A pergunta de verdade era esta: dá para saber que um objeto está num lugar sem que nada interaja com ele?</p>
+<p>A resposta deles usa o mesmo aparelho que aparece no jogo: o <strong>interferômetro de Mach-Zehnder</strong>. Ele tem um divisor de feixe, que manda a luz por dois caminhos, dois espelhos, que fazem os caminhos se reencontrarem, e um segundo divisor, onde eles se juntam de novo, antes de dois detectores.</p>
+<p>Como explicamos em <a href="https://iluminarapps.com/artigos/como-o-laboratorio-de-fotons-simula-um-foton-em-dois-caminhos/">Como o Laboratório de Fótons simula um fóton que passa por dois caminhos</a>, um único fóton segue os dois caminhos ao mesmo tempo, e no segundo divisor os dois se somam. Ajustado do jeito certo, um dos detectores recebe tudo e o outro, nada. Esse detector que nunca dispara é o segredo do teste.</p>
+<p>Agora coloque a bomba num dos caminhos. Ela funciona como um detector: se o fóton passar por ali, ela explode. Com isso, o fóton não pode mais seguir os dois caminhos ao mesmo tempo, e o cancelamento que deixava o detector em silêncio desaparece. De vez em quando, o detector que nunca disparava <strong>dispara</strong>. E quando isso acontece, o fóton certamente veio pelo caminho livre, porque, se tivesse ido pelo outro, teria explodido a bomba.</p>
+<h2>O que o jogo calcula</h2>
+<p>A fase 5-1, "Detectar sem tocar", monta exatamente esse experimento, já pronto, com a bomba no caminho de cima. Rodamos o simulador do próprio jogo nesse tabuleiro, primeiro sem a bomba e depois com ela:</p>
+<figure><img src="../../img/artigos/fotons-bomba-sem-e-com.svg" alt="Diagrama de dois interferômetros lado a lado. Sem bomba: 100% no detector da direita e 0% no de baixo. Com a bomba no caminho de cima: 50% na bomba, 25% no detector da direita e 25% no de baixo" loading="lazy"><figcaption>O interferômetro da fase 5-1, sem e com a bomba. Os números são os do simulador do jogo.</figcaption></figure>
+
+<div class="tabela"><table><thead><tr><th scope="col"></th><th scope="col">Bomba</th><th scope="col">Detector da direita</th><th scope="col">Detector de baixo</th></tr></thead><tbody><tr><td>Sem bomba (chance calculada)</td><td>não tem</td><td>100%</td><td>0%</td></tr><tr><td>Com bomba (chance calculada)</td><td>50%</td><td>25%</td><td>25%</td></tr><tr><td>Sem bomba, 1.000 fótons disparados</td><td>não tem</td><td>1.000</td><td>0</td></tr><tr><td>Com bomba, 1.000 fótons disparados</td><td>517 explosões</td><td>236</td><td>247</td></tr></tbody></table></div>
+<p>As duas últimas linhas são sorteios, fóton a fóton, com as chances que o jogo calcula. Por isso dão perto de 50%, 25% e 25%, mas não exatamente, do mesmo jeito que mil lançamentos de moeda quase nunca dão 500 caras.</p>
+<p>O que importa está na última coluna. Sem a bomba, o detector de baixo <strong>nunca</strong> dispara, nem uma vez em mil. Com a bomba, ele dispara em cerca de um quarto das vezes. Cada um desses 247 cliques é uma bomba descoberta sem ter sido tocada.</p>
+<h2>Por que o detector de baixo fica em silêncio</h2>
+<p>No jogo, o fóton não é uma bolinha, e sim uma <strong>amplitude</strong>: um número que dá para imaginar como uma seta, com tamanho e direção. A chance de o fóton ser detectado num lugar é o tamanho dessa seta ao quadrado:</p>
+<div class="formula"><var>P</var> = |<var>A</var>|<sup>2</sup></div>
+<p><em>P</em> é a probabilidade, <em>A</em> é a amplitude que chega ao detector e as barras indicam o tamanho da seta. É a <strong>regra de Born</strong>, de 1926.</p>
+<p>Cada divisor encolhe a seta para 1/√2 do tamanho. Depois de dois divisores, cada caminho chega ao detector de baixo com uma seta de tamanho 1/√2 × 1/√2 = 1/2. Só que as duas setas chegam apontando para lados opostos, por causa dos giros que cada espelho e cada reflexão provocam. O jogo <strong>soma</strong> as setas antes de elevar ao quadrado:</p>
+<div class="formula"><var>P</var><sub>baixo</sub> = |½ − ½|<sup>2</sup> = 0</div>
+<p>O índice "baixo" diz de qual detector estamos falando. Com a bomba no caminho de cima, a seta que vinha por ali é absorvida pela bomba e nunca chega. Sobra só a seta do caminho de baixo:</p>
+<div class="formula"><var>P</var><sub>baixo</sub> = |½|<sup>2</sup> = ¼</div>
+<p>É daí que sai o 25%. Não foi preciso nenhuma regra especial para a bomba: no código, ela é uma peça que absorve tudo o que chega, igual a um detector. O efeito "mágico" aparece sozinho, só porque o jogo soma as setas antes de calcular a chance. O mesmo princípio é o tema do artigo <a href="https://iluminarapps.com/artigos/o-que-e-um-foton-afinal/">O que é um fóton, afinal</a>.</p>
+<h2>O preço: uma em cada três</h2>
+<p>O teste não é de graça. Em metade das vezes a bomba explode, e em um quarto das vezes o fóton vai para o detector da direita, que não diz nada: ele dispararia com ou sem bomba. Nesse caso, dá para disparar outro fóton e tentar de novo.</p>
+<p>Repetindo até ter uma resposta, a chance de descobrir a bomba sem explodi-la é:</p>
+<div class="formula"><var>η</var> = <var>P</var><sub>baixo</sub> / (<var>P</var><sub>baixo</sub> + <var>P</var><sub>bomba</sub>) = ¼ / (¼ + ½) = ⅓</div>
+<p><em>η</em> (a letra grega "eta") é a <strong>eficiência</strong> do teste: de todas as bombas boas testadas até o fim, a fração que é descoberta sem explodir. O índice "bomba" indica a chance de explosão em cada fóton. Simulamos 100 mil bombas, disparando fótons até o resultado sair, e deu 33,6% de bombas descobertas intactas e 66,4% de explosões.</p>
+<p>Com divisores que não dividem meio a meio, a conta melhora, mas tem um teto: nesta montagem simples, a eficiência nunca passa de 50%. Para ir além, os físicos precisaram de outra ideia.</p>
+<h2>Do papel ao laboratório</h2>
+<p>Em 1995, dois anos depois da proposta, <strong>Paul Kwiat</strong>, <strong>Harald Weinfurter</strong>, <strong>Thomas Herzog</strong>, <strong>Anton Zeilinger</strong> e <strong>Mark Kasevich</strong> fizeram o experimento com fótons de verdade, no grupo de Zeilinger na Universidade de Innsbruck, na Áustria, e publicaram o resultado na <em>Physical Review Letters</em>. No lugar da bomba havia um objeto que absorvia a luz, fazendo o mesmo papel: se o fóton fosse por aquele caminho, era capturado.</p>
+<p>O mesmo grupo propôs, ainda em 1995, um jeito de passar do limite de 50%, usando o <strong>efeito Zenão quântico</strong>. A ideia é dividir a mudança em muitos passos pequenos. Em vez de girar a polarização da luz de uma vez, a montagem gira um pouquinho a cada volta, e a bomba fica num caminho que só a parte girada percorre. Se não há bomba, os pequenos giros se acumulam. Se a bomba está lá, a cada volta ela "corta" o pouco que tinha girado, e o fóton volta ao estado inicial. A chance de chegar ao fim sem explodir é:</p>
+<div class="formula"><var>P</var> = [cos<sup>2</sup>(90°/<var>N</var>)]<sup><var>N</var></sup></div>
+<p><em>N</em> é o número de voltas, e cos é o cosseno. Cada volta gira 90°/<em>N</em>, e cos²(90°/<em>N</em>) é a chance de o fóton sobreviver àquela volta. Com mais voltas, cada giro fica menor, e a chance total sobe:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Voltas (<em>N</em>)</th><th scope="col">Chance de descobrir sem explodir</th></tr></thead><tbody><tr><td>2</td><td>25%</td></tr><tr><td>6</td><td>66%</td></tr><tr><td>20</td><td>88%</td></tr><tr><td>100</td><td>97,6%</td></tr></tbody></table></div>
+<p>O grupo de Kwiat mostrou o caso de 6 voltas numa demonstração com polarizadores, e o detector disparou em cerca de 2/3 das vezes, como a conta prevê. Em 1999, uma versão com o efeito Zenão publicada na <em>Physical Review Letters</em> passou do teto de 50% da montagem original. Na teoria, com voltas suficientes, a chance de explosão pode ficar tão pequena quanto se queira. Anton Zeilinger, que participou dos dois trabalhos, ganhou o Nobel de Física de 2022 por experimentos com fótons emaranhados.</p>
+<h2>Como o capítulo 5 foi construído</h2>
+<p>No jogo, o capítulo da bomba ensina em quatro passos, do olhar ao construir:</p>
+<ul><li><strong>5-1, Detectar sem tocar:</strong> o experimento já vem montado. O jogador só dispara pelo menos 20 fótons e vê o detector de baixo, que antes nunca disparava, começar a clicar.</li><li><strong>5-2, Monte o detector de bombas:</strong> a bomba e os detectores estão no lugar, e o jogador recebe dois espelhos e um divisor para montar o interferômetro.</li><li><strong>5-3, Duas bombas:</strong> uma bomba em cada caminho. Nenhum fóton chega aos detectores, e a lição é que um dos caminhos precisa estar livre.</li><li><strong>5-4, Troque o alarme:</strong> a bomba muda de caminho, e o jogador usa um atrasador, uma placa que gira a seta, para escolher qual detector fica em silêncio.</li></ul>
+<p>No último capítulo, a bomba volta em dois desafios: <strong>Dois alarmes</strong>, com dois detectores de bombas em sequência, e <strong>Bomba marcada</strong>, que junta o teste da bomba com a borracha quântica.</p>
+<figure><img src="../../img/artigos/fotons-bomba-tela-do-jogo.jpg" alt="Tela do Laboratório de Fótons na fase 5-2: o interferômetro montado pelo jogador, com a bomba no caminho de cima marcando 51% e os dois detectores com 20% e 28% depois de 99 fótons disparados" loading="lazy"><figcaption>A fase 5-2 depois de 99 fótons disparados: 51% explodiram a bomba, e os 28% do detector marcado foram descobertas sem toque.</figcaption></figure>
+<p>O desafio de programação estava no objetivo dessas fases. "O detector deve disparar com a bomba" é fácil de conferir, mas "e <strong>nunca</strong> disparar sem ela" é sobre um tabuleiro que o jogador não está vendo. A solução foi deixar o objetivo levar uma lista de peças a retirar antes da conta. Na fase 5-2, o jogo calcula dois tabuleiros: o que o jogador montou, em que o detector marcado precisa receber pelo menos 20%, e uma cópia sem a bomba, em que ele precisa receber exatamente 0%. Só passa quem acerta os dois.</p>
+<p>Esse tipo de regra é conferido por testes automáticos, que montam a solução de cada fase e verificam se ela realmente vale as três estrelas (aprenda sobre testes automatizados em <a href="https://software.iluminarapps.com/">software.iluminarapps.com</a>).</p>
+<h2>O que já é simplificação de jogo</h2>
+<p>Algumas coisas no jogo são mais limpas que no laboratório, e vale dizer quais:</p>
+<ul><li><strong>Peças ideais.</strong> No jogo, espelhos refletem 100% e divisores dividem exatamente meio a meio. Nos experimentos reais há perdas, e o detector não pega todos os fótons.</li><li><strong>Um fóton por vez, sempre.</strong> O jogo dispara fótons perfeitamente isolados. No laboratório, produzir um fóton de cada vez é difícil; em 1995 o grupo de Kwiat usou pares de fótons criados num cristal, em que a chegada de um avisa que o outro está a caminho.</li><li><strong>A bomba é uma ideia.</strong> Ninguém testa bombas assim. O objeto sensível de verdade pode ser uma amostra biológica que se estraga com luz forte. Por isso o próprio jogo, ao fim do capítulo, conta que cientistas já fizeram imagens de objetos com fótons que quase nunca encostam neles.</li></ul>
+<h2>O que dá para aprender com isso</h2>
+<p>O teste da bomba mostra que, na física quântica, até o que <strong>não aconteceu</strong> dá informação. O fóton que chegou ao detector de baixo não passou pela bomba, e mesmo assim ficamos sabendo que ela estava lá, só porque o outro caminho estava bloqueado.</p>
+<p>No Laboratório de Fótons, isso vira um quebra-cabeça que dá para montar com as próprias mãos: espelhos, divisores e uma bomba que, se você fizer tudo certo, vai ser descoberta sem explodir em parte das vezes. O jogo é <a href="https://play.google.com/store/apps/details?id=com.eduardo.laboratoriodefotons">grátis na Google Play</a>.</p>
+<h2>Fontes</h2>
+<ul><li>Elitzur, A. C.; Vaidman, L. "Quantum mechanical interaction-free measurements", <em>Foundations of Physics</em> 23, 987–997 (1993). A proposta original do teste da bomba.</li><li>Kwiat, P.; Weinfurter, H.; Herzog, T.; Zeilinger, A.; Kasevich, M. A. "Interaction-Free Measurement", <em>Physical Review Letters</em> 74, 4763–4766 (1995). A primeira realização em laboratório e a proposta com o efeito Zenão.</li><li>Kwiat, P. G. e colaboradores. "High-Efficiency Quantum Interrogation Measurements via the Quantum Zeno Effect", <em>Physical Review Letters</em> 83, 4725–4728 (1999).</li><li>Kwiat Quantum Information Group, Universidade de Illinois. "Interaction-Free Measurements" (página do grupo): a demonstração com 6 voltas e cerca de 2/3 de detecções.</li><li>Vaidman, L. "Interaction-Free Measurements" (1996), arXiv quant-ph/9610033: uma revisão curta do tema.</li><li>Nobel Prize Outreach. Prêmio Nobel de Física de 2022: Alain Aspect, John Clauser e Anton Zeilinger.</li><li>Medições próprias: simulador do Laboratório de Fótons rodando a fase 5-1 (1.000 fótons sorteados com semente fixa) e a simulação de 100 mil bombas testadas até o resultado; scripts guardados com os arquivos do artigo.</li><li>Foto de Lev Vaidman: Yairm, "Lev vaidman.jpg" (2009), licença Creative Commons Atribuição-CompartilhaIgual 3.0 (CC BY-SA 3.0), via Wikimedia Commons.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Laboratório de Fótons">
+      <img src="../../img/fotons-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Laboratório de Fótons</h2>
+        <p>Monte experimentos com luz e descubra, brincando, como a física quântica funciona de verdade.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.laboratoriodefotons"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../laboratorio-de-fotons/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../spacewar-1962-o-primeiro-grande-jogo-de-computador-ja-tinha-gravidade/">Spacewar!, de 1962: o primeiro grande jogo de computador já tinha gravidade de verdade</a><span>16 de dezembro de 2026</span></li><li><a href="../o-estagio-em-que-ninguem-conseguia-frear/">O estágio em que ninguém conseguia frear</a><span>15 de dezembro de 2026</span></li><li><a href="../por-que-toda-reacao-do-laboratorio-periodico-tem-fonte/">Por que toda reação do Laboratório Periódico tem fonte, e o que acontece quando não tem</a><span>14 de dezembro de 2026</span></li><li><a href="../por-que-o-aluminio-nao-enferruja-como-o-ferro/">Por que o alumínio não enferruja como o ferro?</a><span>14 de dezembro de 2026</span></li><li><a href="../por-que-a-orbita-e-uma-queda-que-nunca-chega-ao-chao/">Por que a órbita é uma queda que nunca chega ao chão</a><span>13 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+<nav class="barra" aria-label="Seções"><a href="../../#jogos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4z"/><path d="M7 11.5v3M5.5 13h3"/><circle cx="16" cy="12.5" r=".6"/><circle cx="17.8" cy="14.3" r=".6"/></svg></span><span>Jogos</span></a><a href="../../#school"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span>School</span></a><a href="../../artigos/" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/></svg></span><span>Artigos</span></a><a href="../../sobre/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span>Sobre</span></a><a href="../../#apoie"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.2C1.6 7.4 4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3 0 5.4 2.9 4.2 6.3C19.5 15.4 12 20 12 20z"/></svg></span><span>Apoie</span></a></nav>
+</body>
+</html>
