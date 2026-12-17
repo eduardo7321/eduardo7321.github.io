@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O GPS do seu celular precisa da relatividade de Einstein | Iluminar Apps</title>
+<meta name="description" content="O relógio de um satélite de GPS adianta 38 microssegundos por dia. Sem a correção de Einstein, o mapa erraria uns 11 km por dia. Fizemos as contas.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="O GPS do seu celular precisa da relatividade de Einstein | Iluminar Apps">
+<meta property="og:description" content="O relógio de um satélite de GPS adianta 38 microssegundos por dia. Sem a correção de Einstein, o mapa erraria uns 11 km por dia. Fizemos as contas.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/o-gps-do-seu-celular-precisa-da-relatividade-de-einstein/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/o-gps-do-seu-celular-precisa-da-relatividade-de-einstein/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-pt-16x9.jpg">
+<meta property="article:published_time" content="2026-12-24">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "O GPS do seu celular precisa da relatividade de Einstein",
+   "description": "O relógio de um satélite de GPS adianta 38 microssegundos por dia. Sem a correção de Einstein, o mapa erraria uns 11 km por dia. Fizemos as contas.",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/o-gps-do-seu-celular-precisa-da-relatividade-de-einstein/",
+   "image": "https://iluminarapps.com/video/poster-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "O GPS do seu celular precisa da relatividade de Einstein",
+     "item": "https://iluminarapps.com/artigos/o-gps-do-seu-celular-precisa-da-relatividade-de-einstein/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #120f2e; --fg: #ece9ff; --soft: #b3acd9; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+<style>
+  .barra { display: none; }
+  @media (max-width: 560px) {
+    .barra { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+             z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
+             padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
+  }
+  @media (max-width: 560px) {
+    .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
+               text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    .barra .ic { display: grid; place-items: center; width: 48px; height: 30px; border-radius: 999px; }
+    .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                 stroke-linecap: round; stroke-linejoin: round; }
+    .barra a[aria-current="page"] { color: #14213d; }
+    .barra a[aria-current="page"] .ic { background: #ffcf5a; }
+    .barra a:focus-visible { outline: 3px solid #ffcf5a; outline-offset: -3px; border-radius: 12px; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .top nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Órbita</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">Ciência dos jogos</p>
+    <h1>O GPS do seu celular precisa da relatividade de Einstein</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2026-12-24">24 de dezembro de 2026</time>.</p>
+    <div class="texto">
+<p>Quando você abre o mapa no celular e vê a bolinha azul no lugar certo da rua, está usando duas teorias de Albert Einstein. Parece exagero, mas não é: sem a <strong>relatividade</strong>, o GPS acumularia um erro de mais de 10 quilômetros por dia e ficaria inútil em pouco tempo.</p>
+<p>Este artigo explica como o GPS descobre onde você está, por que os relógios dos satélites andam num ritmo diferente dos nossos e quanto isso dá em números. Para conferir a órbita, voamos um satélite de GPS no simulador do Órbita.</p>
+<figure><img src="../../img/artigos/orbita-satelite-gps.jpg" alt="Ilustração de um satélite de GPS em órbita: um corpo central com antenas apontadas para a Terra e dois grandes painéis solares abertos dos lados, com a Terra azul ao fundo" loading="lazy"><figcaption>Ilustração de um satélite de GPS do bloco IIF em órbita. Imagem: NASA (domínio público), via Wikimedia Commons.</figcaption></figure>
+<h2>Medir distância com o tempo</h2>
+<p>O GPS é uma rede de satélites dos Estados Unidos: pelo menos 24, e hoje cerca de 30 em funcionamento, a uns 20 mil quilômetros de altitude. Cada um leva <strong>relógios atômicos</strong> muito precisos e transmite, sem parar, uma mensagem com a hora exata em que ela saiu e a posição do satélite.</p>
+<p>O seu celular só escuta. Quando a mensagem chega, ele compara a hora de envio com a hora de chegada e sabe quanto tempo o sinal levou. Como o sinal viaja à velocidade da luz, o tempo vira distância:</p>
+<div class="formula"><var>d</var> = <var>c</var> · Δ<var>t</var></div>
+<p><em>d</em> é a distância até o satélite, <em>c</em> é a velocidade da luz, quase 300 mil quilômetros por segundo, e Δ<em>t</em> é o tempo que o sinal levou para chegar. Com a distância até um satélite, você sabe que está em algum ponto de uma esfera em volta dele. Com três satélites, as três esferas se cruzam num ponto. O celular usa <strong>quatro</strong>, porque o relógio dele é comum, e o quarto satélite serve para descobrir também o erro desse relógio.</p>
+<p>O problema está no tamanho de <em>c</em>. Como a luz é muito rápida, um erro minúsculo no tempo vira um erro grande na distância: <strong>um milionésimo de segundo</strong>, um microssegundo, dá <strong>300 metros</strong>. Para acertar a sua posição em poucos metros, os relógios dos satélites precisam concordar com uma precisão de alguns bilionésimos de segundo.</p>
+<h2>A órbita do GPS, no simulador do Órbita</h2>
+<p>Os satélites de GPS ficam a cerca de 26.560 km do centro da Terra. Pegamos o integrador de física do Órbita, o mesmo método Velocity Verlet, com passo de 1 segundo e a gravidade real da Terra, e voamos uma órbita circular nessa distância:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Órbita</th><th scope="col">Velocidade</th><th scope="col">Uma volta (medida no simulador)</th></tr></thead><tbody><tr><td>Estação Espacial Internacional, 400 km de altitude</td><td>7,67 km/s</td><td>1 h 32 min</td></tr><tr><td>Satélite de GPS, 26.560 km do centro</td><td>3,87 km/s</td><td>11 h 58 min</td></tr></tbody></table></div>
+<p>As 11 horas e 58 minutos não são acaso: é meio <strong>dia sideral</strong>, o tempo que a Terra leva para girar uma vez em relação às estrelas. Assim, cada satélite passa sobre os mesmos lugares duas vezes por dia. A velocidade sai da mesma conta que usamos no artigo <a href="https://iluminarapps.com/artigos/por-que-a-orbita-e-uma-queda-que-nunca-chega-ao-chao/">Por que a órbita é uma queda que nunca chega ao chão</a>: quanto mais longe da Terra, mais devagar se anda em órbita.</p>
+<p>Essa velocidade de quase 4 km/s e essa altura de 20 mil quilômetros são justamente o que mexe com o tempo.</p>
+<h2>Primeiro efeito: quem anda rápido envelhece devagar</h2>
+<p>Em 1905, Einstein publicou a <strong>relatividade restrita</strong>. Uma das consequências é que um relógio em movimento anda mais devagar do que um relógio parado, visto por quem está parado. O efeito é pequeno nas velocidades do dia a dia, mas existe:</p>
+<div class="formula">Δ<var>t</var>/<var>t</var> ≈ −<var>v</var><sup>2</sup> / (2<var>c</var><sup>2</sup>)</div>
+<p>Δ<em>t</em>/<em>t</em> é a fração de tempo que o relógio ganha ou perde, <em>v</em> é a velocidade do relógio e <em>c</em> é a velocidade da luz. O sinal negativo quer dizer que o relógio atrasa. Com <em>v</em> = 3,87 km/s, a conta dá um atraso de <strong>7,2 microssegundos por dia</strong>.</p>
+<h2>Segundo efeito: gravidade mais fraca, tempo mais rápido</h2>
+<p>Em 1915, Einstein publicou a <strong>relatividade geral</strong>, a teoria da gravidade. Ela diz que o tempo passa mais devagar perto de uma massa grande. No chão, mais perto do centro da Terra, o tempo corre um pouquinho mais devagar do que lá em cima, onde a gravidade é mais fraca:</p>
+<div class="formula">Δ<var>t</var>/<var>t</var> ≈ (<var>G</var><var>M</var>/<var>c</var><sup>2</sup>) · (1/<var>R</var> − 1/<var>r</var>)</div>
+<p><em>G</em> é a constante da gravitação, <em>M</em> é a massa da Terra (o produto <em>GM</em> é o mesmo número que o Órbita usa em toda a física do jogo), <em>R</em> é o raio da Terra, onde estamos, e <em>r</em> é a distância do satélite ao centro da Terra. Agora o sinal é positivo: o relógio do satélite <strong>adianta</strong>, e a conta dá <strong>45,7 microssegundos por dia</strong>.</p>
+<h2>O saldo: 38 microssegundos por dia</h2>
+<p>Somando os dois efeitos:</p>
+<div class="formula">−7,2 + 45,7 = +38,5 microssegundos por dia</div>
+<p>O relógio do satélite adianta cerca de 38 microssegundos por dia em relação a um relógio no chão. Parece nada, mas é aqui que a velocidade da luz cobra o preço:</p>
+<div class="formula">38,5 × 10<sup>−6</sup> s × 300.000 km/s ≈ 11,5 km</div>
+<p>Se ninguém corrigisse, a posição calculada pelo GPS se afastaria da real em cerca de <strong>11 quilômetros a cada dia</strong>. Em uma semana, o mapa colocaria você em outra cidade.</p>
+<p>O efeito depende da altura da órbita, e muda de sinal. Perto da Terra, a velocidade ganha, e o relógio atrasa; mais longe, a gravidade mais fraca ganha, e o relógio adianta:</p>
+<figure><img src="../../img/artigos/orbita-relogio-em-orbita.svg" alt="Gráfico: quanto um relógio em órbita circular adianta ou atrasa por dia, conforme a altitude. A curva começa negativa, cruza o zero perto de 3.186 km e sobe: a Estação Espacial fica em −24,7, o GPS em +38,5 e a órbita geoestacionária em +46,5 microssegundos por dia" loading="lazy"><figcaption>Na Estação Espacial, o relógio atrasa uns 25 microssegundos por dia; no GPS, adianta uns 38. Os dois efeitos empatam numa órbita de 3.186 km de altitude.</figcaption></figure>
+<h2>Como o GPS se corrige</h2>
+<p>A solução foi decidida antes mesmo de o sistema existir. Os relógios atômicos dos satélites são ajustados, ainda no chão, para andar <strong>um pouquinho mais devagar</strong>. A frequência de referência do sistema é de 10,23 megahertz, e os relógios dos satélites são regulados para 10,22999999543 megahertz. Lá em cima, com a relatividade somada, eles marcam exatamente o ritmo certo.</p>
+<p>A diferença está na décima casa decimal: uma parte em 2,2 bilhões. É a nossa conta de 38,5 microssegundos por dia, escrita como fração. Além desse ajuste fixo, o receptor faz uma pequena correção a mais, porque as órbitas não são perfeitamente circulares e o satélite ora está um pouco mais perto, ora um pouco mais longe da Terra.</p>
+<p>Em 1977, antes dos primeiros satélites de GPS, um satélite de teste chamado NTS-2 levou um relógio atômico de césio para o espaço. Durante os primeiros 20 dias, os engenheiros deixaram o relógio sem correção nenhuma e mediram quanto ele adiantava. O resultado confirmou a previsão de Einstein.</p>
+<h2>O Órbita usa Newton, e tudo bem</h2>
+<p>O Órbita calcula as trajetórias com a gravidade de <strong>Newton</strong>, sem relatividade. Isso é uma escolha consciente, e a conta deste artigo mostra por quê. A relatividade muda o ritmo dos relógios em partes por bilhão, o que é enorme para um sistema que mede distância pela luz, mas desprezível para a forma de uma órbita: nas velocidades dos foguetes, a trajetória de Newton e a de Einstein ficam praticamente coladas.</p>
+<p>Ou seja, para pilotar um foguete, Newton basta. Para saber onde você está com precisão de metros usando relógios, não basta. Separar o que importa em cada caso é uma parte grande do trabalho de quem faz simulação (aprenda sobre algoritmos e simulação em <a href="https://software.iluminarapps.com/">software.iluminarapps.com</a>). Para ver como o Órbita calcula cada passo da trajetória, leia <a href="https://iluminarapps.com/artigos/como-o-orbita-calcula-a-trajetoria-do-foguete/">Como o Órbita calcula a trajetória do foguete</a>.</p>
+<h2>O tempo medido de verdade</h2>
+<figure><img src="../../img/artigos/orbita-einstein-1921.jpg" alt="Retrato em preto e branco de Albert Einstein em 1921, com cabelo grisalho e bigode, de terno, olhando para o lado" loading="lazy"><figcaption>Albert Einstein durante uma palestra em Viena, em 1921. Foto: Ferdinand Schmutzer (restauração de Adam Cuerden), domínio público, via Wikimedia Commons.</figcaption></figure>
+<p>A relatividade do tempo não ficou só no papel. Ela foi medida várias vezes, com precisão cada vez maior:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Ano</th><th scope="col">Experimento</th><th scope="col">O que mediu</th></tr></thead><tbody><tr><td>1905</td><td>Einstein publica a relatividade restrita</td><td>relógios em movimento atrasam</td></tr><tr><td>1915</td><td>Einstein publica a relatividade geral</td><td>relógios mais perto de uma massa atrasam</td></tr><tr><td>1959</td><td>Pound e Rebka, numa torre de 22,5 m na Universidade Harvard</td><td>a luz que desce a torre muda de frequência, como a teoria previa</td></tr><tr><td>1971</td><td>Hafele e Keating levam relógios atômicos em aviões comerciais em volta do mundo</td><td>os relógios dos aviões se desencontram dos que ficaram no chão</td></tr><tr><td>1976</td><td>Gravity Probe A, um relógio atômico num foguete a 10 mil km de altura</td><td>o relógio adianta com a altura, de acordo com a teoria com precisão melhor que 0,01%</td></tr><tr><td>1977</td><td>satélite NTS-2</td><td>o relógio em órbita adianta como a conta do GPS prevê</td></tr></tbody></table></div>
+<h2>O que dá para aprender com isso</h2>
+<p>O tempo não passa igual para todo mundo. Ele depende da velocidade e da gravidade, e a diferença, embora minúscula, aparece toda vez que um sistema depende de relógios muito precisos. O GPS é o exemplo mais comum disso: uma teoria que parecia só filosofia em 1905 é hoje parte do que guia carros, aviões e entregas pelo mapa do celular.</p>
+<p>Se quiser pilotar órbitas de verdade, da órbita baixa até o sistema solar, o Órbita é <a href="https://play.google.com/store/apps/details?id=com.eduardo.orbita">grátis na Google Play</a>.</p>
+<h2>Fontes</h2>
+<ul><li>Ashby, N. "Relativity in the Global Positioning System", <em>Living Reviews in Relativity</em> 6, 1 (2003): os efeitos de −7, +45 e +38 microssegundos por dia, a frequência de 10,22999999543 MHz e o teste do NTS-2.</li><li>GPS.gov (governo dos Estados Unidos). <em>Space Segment</em>: número de satélites, altitude e período das órbitas.</li><li>Pound, R. V.; Rebka, G. A. "Apparent Weight of Photons", <em>Physical Review Letters</em> 4, 337 (1960).</li><li>Hafele, J. C.; Keating, R. E. "Around-the-World Atomic Clocks", <em>Science</em> 177, 166–170 (1972).</li><li>Vessot, R. F. C. e outros. "Test of Relativistic Gravitation with a Space-Borne Hydrogen Maser", <em>Physical Review Letters</em> 45, 2081 (1980): o Gravity Probe A.</li><li>Medições e contas próprias: órbita do GPS voada com o integrador do Órbita (Velocity Verlet, passo de 1 s) e as contas de relatividade num script curto, guardados com os arquivos do artigo.</li><li>Ilustração do satélite: NASA, "GPS Satellite NASA art-iif.jpg", domínio público. Foto de Einstein: Ferdinand Schmutzer, 1921, restauração de Adam Cuerden, domínio público; ambas via Wikimedia Commons.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Órbita">
+      <img src="../../img/orbita-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Órbita</h2>
+        <p>Pilote um foguete com a física de verdade e descubra, voando, como as órbitas funcionam.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.orbita"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../orbita/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../por-que-plutao-deixou-de-ser-planeta/">Por que Plutão deixou de ser planeta</a><span>26 de dezembro de 2026</span></li><li><a href="../unity-unreal-ou-godot-qual-motor-usar-para-fazer-jogos/">Unity, Unreal ou Godot: qual motor usar para fazer jogos?</a><span>25 de dezembro de 2026</span></li><li><a href="../sodio-e-cloro-dois-perigos-que-viram-sal-de-cozinha/">Sódio e cloro: dois perigos que viram sal de cozinha</a><span>23 de dezembro de 2026</span></li><li><a href="../interferencia-quando-dois-caminhos-de-luz-se-apagam/">Interferência: quando dois caminhos de luz se apagam</a><span>22 de dezembro de 2026</span></li><li><a href="../pong-1972-a-fisica-do-quique-e-a-regra-que-a-quebrou/">Pong, de 1972: a física do quique e a regra que a quebrou de propósito</a><span>21 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+<nav class="barra" aria-label="Seções"><a href="../../#jogos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4z"/><path d="M7 11.5v3M5.5 13h3"/><circle cx="16" cy="12.5" r=".6"/><circle cx="17.8" cy="14.3" r=".6"/></svg></span><span>Jogos</span></a><a href="../../#school"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span>School</span></a><a href="../../artigos/" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/></svg></span><span>Artigos</span></a><a href="../../sobre/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span>Sobre</span></a><a href="../../#apoie"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.2C1.6 7.4 4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3 0 5.4 2.9 4.2 6.3C19.5 15.4 12 20 12 20z"/></svg></span><span>Apoie</span></a></nav>
+</body>
+</html>
