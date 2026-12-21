@@ -152,6 +152,12 @@
   .harpa .shots img { width: 170px; }
 
   /* apoie */
+  .sob-chamada { padding: 0 0 64px; }
+  .sob-box { display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between; padding: 32px 36px; border-radius: 18px; background: var(--ink); color: #fff; }
+  .sob-box h2 { font-size: clamp(1.6rem, 3.3vw, 2.2rem); font-weight: 800; color: #fff; }
+  .sob-box p { color: #cfd7e6; margin: 10px 0 0; max-width: 56ch; }
+  .sob-box .btn-ink { background: var(--gold); color: #1d1500; }
+  .sob-box .btn-ink:hover { background: #ffd977; }
   .apoio { padding: 0 0 84px; }
   .apoio-box { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding: 36px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
   .apoio h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); font-weight: 800; }
@@ -241,6 +247,7 @@
     {{nav_school}}
     {{nav_artigos}}
     {{nav_sobre}}
+    {{nav_sob}}
     <a href="#professores"{{nav_prof}}
     {{nav_contato}}
     {{nav_apoie}}
@@ -446,6 +453,16 @@
   </section>
 
 
+  <section class="wrap sob-chamada" id="sob-medida" aria-labelledby="t-sob">
+    <div class="sob-box">
+      <div>
+        {{sob_h2}}
+        <p>{{sob_p}}</p>
+      </div>
+      <a class="btn btn-ink" href="{{sob_href}}">{{sob_btn}}</a>
+    </div>
+  </section>
+
   {{apoio}}
   <section class="wrap talk" id="fale" aria-labelledby="t-talk">
     <div class="talk-box">
@@ -473,6 +490,7 @@
             {{f_o2}}
             {{f_o3}}
             {{f_o4}}
+            {{f_o6}}
             {{f_o5}}
           </select>
         </div>

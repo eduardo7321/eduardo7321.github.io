@@ -13,6 +13,7 @@ import barra
 import cursos
 import paginas_apps
 import politica
+import sob_medida
 import sobre
 
 SRC = pathlib.Path(__file__).parent
@@ -275,6 +276,7 @@ def _extras(lang, raiz):
             "url": URL, "rodape_politicas": politica.rodape(lang, raiz),
             **{"mais_" + s.split("-")[-1]: paginas_apps.link_da_inicial(lang, s) for s in paginas_apps.APPS},
             "nav_sobre": '<a href="sobre/">Sobre</a>' if lang == "pt" else '<a href="about/">About</a>',
+            "nav_sob": '<a href="sob-medida/">Sob medida</a>' if lang == "pt" else '<a href="custom/">Custom work</a>',
             "nav_artigos": '<a href="artigos/">Artigos</a>' if lang == "pt" else "",
             "nav_apoie": '<a href="#apoie">Apoie</a>' if lang == "pt" else '<a href="#support">Support</a>'}
 
@@ -285,6 +287,7 @@ def main():
     artigos_gerar.gerar()
     cursos.gerar()
     sobre.gerar()
+    sob_medida.gerar()
     paginas_apps.gerar({"orbita": VIDEO_LABEL, "laboratorio-de-fotons": FOTONS_LABEL,
                         "laboratorio-periodico": PERIODICO_LABEL, "harpa-crista": HARPA_LABEL},
                        artigos_gerar.carregar())

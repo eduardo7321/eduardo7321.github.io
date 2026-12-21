@@ -664,5 +664,89 @@ class BarraNoCelular(unittest.TestCase):
         self.assertIn(".barra { display: none; }", h)
         self.assertRegex(h, r"@media \(max-width: 560px\) \{[^}]*\.barra \{ display: grid;")
 
+
+class SobMedida(unittest.TestCase):
+    """Pagina de jogos e apps sob encomenda (21/12/2026): /sob-medida/ e /en/custom/."""
+    PAGINAS = {"pt": RAIZ / "sob-medida/index.html", "en": RAIZ / "en/custom/index.html"}
+
+    @classmethod
+    def setUpClass(cls):
+        import gerar
+        gerar.main()
+        cls.h = {l: p.read_text(encoding="utf-8") for l, p in cls.PAGINAS.items()}
+        cls.pt = (RAIZ / "index.html").read_text(encoding="utf-8")
+        cls.en = (RAIZ / "en/index.html").read_text(encoding="utf-8")
+
+    def test_titulo_e_canonica(self):
+        self.assertIn("<h1>Jogos e apps sob medida</h1>", self.h["pt"])
+        self.assertIn("<h1>Custom games and apps</h1>", self.h["en"])
+        self.assertIn('<link rel="canonical" href="https://iluminarapps.com/sob-medida/">', self.h["pt"])
+        self.assertIn('<link rel="canonical" href="https://iluminarapps.com/en/custom/">', self.h["en"])
+        for h in self.h.values():
+            self.assertEqual(len(re.findall(r"<h1", h)), 1)
+
+    def test_formulario_proprio(self):
+        for h in self.h.values():
+            self.assertIn('action="https://api.web3forms.com/submit"', h)
+            self.assertIn('name="access_key" value="05b9c1f4-1745-42df-a26c-b01f97ce2084"', h)
+            for campo in ('name="nome"', 'name="email"', 'name="tipo"', 'name="prazo"', 'name="mensagem"',
+                          'name="botcheck"'):
+                self.assertIn(campo, h)
+        self.assertIn('"Sob medida: "', self.h["pt"])
+        self.assertIn('"Custom (EN): "', self.h["en"])
+
+    def test_portfolio_com_os_quatro_apps_e_os_tres_web(self):
+        for h in self.h.values():
+            for pacote in ("com.eduardo.orbita", "com.eduardo.laboratoriodefotons",
+                           "com.eduardo.laboratorioperiodico", "com.eduardo.harpacrista"):
+                self.assertIn(pacote, h)
+            for web in ("https://orbita.iluminarapps.com/", "https://fotons.iluminarapps.com/",
+                        "https://periodico.iluminarapps.com/"):
+                self.assertIn(web, h)
+
+    def test_sem_preco_e_sem_empresa_registrada(self):
+        for h in self.h.values():
+            t = re.sub(r"<[^>]+>", " ", h).lower()
+            for proibido in ("cnpj", "ltda", "empresa registrada", "registered company", "r$", "us$"):
+                self.assertNotIn(proibido, t)
+
+    def test_contato_do_dominio(self):
+        for h in self.h.values():
+            self.assertIn("contato@iluminarapps.com", h)
+            self.assertNotIn("gmail.com", h)
+
+    def test_inicial_chama_para_a_pagina(self):
+        self.assertIn('href="sob-medida/"', self.pt)
+        self.assertIn('href="custom/"', self.en)
+        self.assertIn("<option>Quero um jogo ou app sob medida</option>", self.pt)
+        self.assertIn(">I want a custom game or app</option>", self.en)
+
+    def test_caminhos_relativos_existem(self):
+        for lang, pagina in self.PAGINAS.items():
+            for ref in re.findall(r'(?:src|href)="([^"#:?]+)"', self.h[lang]):
+                alvo = (pagina.parent / ref).resolve()
+                if alvo.is_dir():
+                    alvo = alvo / "index.html"
+                self.assertTrue(alvo.exists(), (lang, ref))
+
+
+class EmailDeContato(unittest.TestCase):
+    """O site mostra o e-mail do dominio, nunca o pessoal (21/12/2026)."""
+
+    @classmethod
+    def setUpClass(cls):
+        import gerar
+        gerar.main()
+
+    def test_nenhuma_pagina_com_o_gmail(self):
+        for p in RAIZ.rglob("*"):
+            if p.suffix in (".html", ".md") and ".git" not in p.parts:
+                self.assertNotIn("eduardo.jose184@gmail.com", p.read_text(encoding="utf-8"), p)
+
+    def test_politicas_com_o_contato_do_dominio(self):
+        for slug in ("orbita", "laboratorio-de-fotons", "laboratorio-periodico", "harpa-crista"):
+            h = (RAIZ / f"{slug}-privacidade/index.html").read_text(encoding="utf-8")
+            self.assertIn("contato@iluminarapps.com", h, slug)
+
 if __name__ == "__main__":
     unittest.main()
