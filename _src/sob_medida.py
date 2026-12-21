@@ -21,6 +21,12 @@ PLAY = "https://play.google.com/store/apps/details?id="
 WEB = {"orbita": "https://orbita.iluminarapps.com/", "laboratorio-de-fotons": "https://fotons.iluminarapps.com/",
        "laboratorio-periodico": "https://periodico.iluminarapps.com/"}
 
+SITES = {  # os tres sites da Iluminar Apps (pedido de 21/12/2026): ia, software e acoes
+    "ia": {"url": "https://ia.iluminarapps.com/", "icone": "ia-icone.svg"},
+    "software": {"url": "https://software.iluminarapps.com/", "icone": "software-icone.svg"},
+    "acoes": {"url": "https://acoes.iluminarapps.com/", "icone": "acoes-icone.svg"},
+}
+
 TEXTOS = {
     "pt": {
         "pasta": "sob-medida", "html_lang": "pt-BR", "inicio": "Início",
@@ -42,8 +48,15 @@ TEXTOS = {
             ("Aplicativos", "Apps de consulta e de conteúdo, que funcionam sem internet, como a Harpa Cristã."),
         ],
         "port_h": "O que já fizemos",
-        "port_p": "Quatro apps publicados na Google Play, três deles também jogáveis no navegador:",
-        "play": "Google Play", "web": "Jogar no navegador",
+        "port_p": "Quatro apps publicados na Google Play, três deles também jogáveis no navegador, e três sites:",
+        "play": "Google Play", "web": "Jogar no navegador", "abrir": "Abrir o site",
+        "sites": {
+            "ia": ("IA na prática", "Curso grátis de IA, da estatística aos LLMs, com Python corrigido na hora."),
+            "software": ("Engenharia de software", "Curso grátis de SQL, Git, Docker, APIs e algoritmos, com "
+                         "exercícios no navegador."),
+            "acoes": ("Iluminar Ações", "Probabilidades para ações da B3, com estatística, backtest e Monte "
+                      "Carlo."),
+        },
         "port": {
             "orbita": "Mecânica orbital com a gravidade real da Terra.",
             "laboratorio-de-fotons": "Quebra-cabeças com física quântica de verdade.",
@@ -96,8 +109,16 @@ TEXTOS = {
             ("Apps", "Reference and content apps that work offline, like the Harpa Cristã."),
         ],
         "port_h": "What we have built",
-        "port_p": "Four apps on Google Play, three of them also playable in the browser:",
-        "play": "Google Play", "web": "Play in the browser",
+        "port_p": "Four apps on Google Play, three of them also playable in the browser, and three websites:",
+        "play": "Google Play", "web": "Play in the browser", "abrir": "Open the site",
+        "sites": {
+            "ia": ("IA na prática", "Free AI course (in Portuguese), from statistics to LLMs, with Python "
+                   "graded instantly."),
+            "software": ("Engenharia de software", "Free software engineering course (in Portuguese): SQL, Git, "
+                         "Docker, APIs and algorithms."),
+            "acoes": ("Iluminar Ações", "Odds for Brazilian stocks, with statistics, backtesting and Monte "
+                      "Carlo (in Portuguese)."),
+        },
         "port": {
             "orbita": "Orbital mechanics with Earth's real gravity.",
             "laboratorio-de-fotons": "Puzzles with real quantum physics.",
@@ -255,6 +276,11 @@ def pagina(lang):
         port += (f'<li><img src="{raiz}img/{a["icone"]}" alt="" width="192" height="192" loading="lazy">'
                  f'<div><strong><a href="{raiz}{t["pasta_apps"]}{s}/">{_e(a[lang]["nome"])}</a></strong>'
                  f'<span>{_e(t["port"][s])}</span>{links}</div></li>')
+    for s, d in SITES.items():
+        nome, texto = t["sites"][s]
+        port += (f'<li><img src="{raiz}img/{d["icone"]}" alt="" width="56" height="56" loading="lazy">'
+                 f'<div><strong><a href="{d["url"]}" rel="noopener">{_e(nome)}</a></strong>'
+                 f'<span>{_e(texto)}</span><a href="{d["url"]}" rel="noopener">{_e(t["abrir"])}</a></div></li>')
     como = "".join(f"<li><div><h3>{_e(n)}</h3><p>{_e(d)}</p></div></li>" for n, d in t["como"])
     return f"""<!doctype html>
 <html lang="{t["html_lang"]}">

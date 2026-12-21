@@ -704,6 +704,16 @@ class SobMedida(unittest.TestCase):
                         "https://periodico.iluminarapps.com/"):
                 self.assertIn(web, h)
 
+    def test_portfolio_com_os_tres_sites(self):
+        for h in self.h.values():
+            for site in ("https://ia.iluminarapps.com/", "https://software.iluminarapps.com/",
+                         "https://acoes.iluminarapps.com/"):
+                self.assertIn(f'href="{site}"', h)
+            for icone in ("ia-icone.svg", "software-icone.svg", "acoes-icone.svg"):
+                self.assertIn(f'img/{icone}"', h)
+        self.assertIn("Iluminar Ações", self.h["pt"])
+        self.assertIn("IA na prática", self.h["pt"])
+
     def test_sem_preco_e_sem_empresa_registrada(self):
         for h in self.h.values():
             t = re.sub(r"<[^>]+>", " ", h).lower()
