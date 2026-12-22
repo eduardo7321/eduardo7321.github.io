@@ -286,6 +286,12 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
   .harpa .shots img { width: 170px; }
 
   /* apoie */
+  .sob-chamada { padding: 0 0 64px; }
+  .sob-box { display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between; padding: 32px 36px; border-radius: 18px; background: var(--ink); color: #fff; }
+  .sob-box h2 { font-size: clamp(1.6rem, 3.3vw, 2.2rem); font-weight: 800; color: #fff; }
+  .sob-box p { color: #cfd7e6; margin: 10px 0 0; max-width: 56ch; }
+  .sob-box .btn-ink { background: var(--gold); color: #1d1500; }
+  .sob-box .btn-ink:hover { background: #ffd977; }
   .apoio { padding: 0 0 84px; }
   .apoio-box { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding: 36px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
   .apoio h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); font-weight: 800; }
@@ -395,6 +401,7 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
     <a href="#school">School</a>
     
     <a href="about/">About</a>
+    <a href="custom/">Custom work</a>
     <a href="#professores">For teachers</a>
     <a href="#fale">Contact</a>
     <a href="#support">Support</a>
@@ -636,6 +643,16 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
   </section>
 
 
+  <section class="wrap sob-chamada" id="sob-medida" aria-labelledby="t-sob">
+    <div class="sob-box">
+      <div>
+        <h2 id="t-sob">Need a game or an app?</h2>
+        <p>We also build to order: mobile and web games, educational games, games for brands and events, and apps. Tell us your idea and get a free quote.</p>
+      </div>
+      <a class="btn btn-ink" href="custom/">Custom games and apps</a>
+    </div>
+  </section>
+
   <section class="wrap apoio" id="support" aria-labelledby="t-apoio">
     <div class="apoio-box">
       <div>
@@ -675,6 +692,7 @@ if (typeof window !== "undefined" && location.protocol !== "file:" &&
             <option value="Sugestão">Suggestion</option>
             <option value="Encontrei um erro">I found a bug</option>
             <option value="Sou professor(a)">I'm a teacher</option>
+            <option value="Sob medida">I want a custom game or app</option>
             <option value="Outro">Other</option>
           </select>
         </div>

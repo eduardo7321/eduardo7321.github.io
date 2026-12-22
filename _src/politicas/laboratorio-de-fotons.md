@@ -64,7 +64,7 @@ Se esta política mudar, a nova versão será publicada nesta mesma página, com
 
 ## Contato
 
-Dúvidas sobre esta política: eduardo.jose184@gmail.com
+Dúvidas sobre esta política: contato@iluminarapps.com
 
 ---
 
@@ -131,4 +131,4 @@ If this policy changes, the new version will be published on this same page, wit
 
 ## Contact
 
-Questions about this policy: eduardo.jose184@gmail.com
+Questions about this policy: contato@iluminarapps.com
