@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" width="1000" height="670" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="17">
+<title id="t">Quanto cada corpo domina a própria órbita</title>
+<desc id="d">Discriminante planetário de Soter, em escala logarítmica: os oito planetas ficam entre 5 mil e 1,7 milhão; Ceres, Plutão e Éris ficam abaixo de 1. Há um vazio de mais de dez mil vezes entre Marte e Ceres.</desc>
+<rect width="1000" height="670" fill="#0b1020"/>
+<text x="150" y="38" fill="#ffe08a" font-size="21" font-weight="700">Quanto cada corpo domina a própria órbita (escala logarítmica)</text>
+<line x1="150" y1="70" x2="150" y2="586" stroke="#202a4d"/>
+<text x="150" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">0,01</text>
+<line x1="236" y1="70" x2="236" y2="586" stroke="#202a4d"/>
+<text x="236" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">0,1</text>
+<line x1="322" y1="70" x2="322" y2="586" stroke="#202a4d"/>
+<text x="322" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">1</text>
+<line x1="408" y1="70" x2="408" y2="586" stroke="#202a4d"/>
+<text x="408" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">10</text>
+<line x1="494" y1="70" x2="494" y2="586" stroke="#5f6f99"/>
+<text x="494" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">100</text>
+<line x1="581" y1="70" x2="581" y2="586" stroke="#202a4d"/>
+<text x="581" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">mil</text>
+<line x1="667" y1="70" x2="667" y2="586" stroke="#202a4d"/>
+<text x="667" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">10 mil</text>
+<line x1="753" y1="70" x2="753" y2="586" stroke="#202a4d"/>
+<text x="753" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">100 mil</text>
+<line x1="839" y1="70" x2="839" y2="586" stroke="#202a4d"/>
+<text x="839" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">1 milhão</text>
+<line x1="925" y1="70" x2="925" y2="586" stroke="#202a4d"/>
+<text x="925" y="610" fill="#9fb1d9" text-anchor="middle" font-size="14">10 milhões</text>
+<text x="138" y="109" fill="#e8eef5" text-anchor="end">Terra</text>
+<rect x="150" y="90" width="708.7" height="26" fill="#ffcf5a" rx="3"/>
+<text x="867" y="109" fill="#c9d4ee" font-size="15">1.700.000</text>
+<text x="138" y="155" fill="#e8eef5" text-anchor="end">Vênus</text>
+<rect x="150" y="136" width="700.1" height="26" fill="#ffcf5a" rx="3"/>
+<text x="858" y="155" fill="#c9d4ee" font-size="15">1.350.000</text>
+<text x="138" y="201" fill="#e8eef5" text-anchor="end">Júpiter</text>
+<rect x="150" y="182" width="671.3" height="26" fill="#ffcf5a" rx="3"/>
+<text x="829" y="201" fill="#c9d4ee" font-size="15">625.000</text>
+<text x="138" y="247" fill="#e8eef5" text-anchor="end">Saturno</text>
+<rect x="150" y="228" width="626.8" height="26" fill="#ffcf5a" rx="3"/>
+<text x="785" y="247" fill="#c9d4ee" font-size="15">190.000</text>
+<text x="138" y="293" fill="#e8eef5" text-anchor="end">Mercúrio</text>
+<rect x="150" y="274" width="599.3" height="26" fill="#ffcf5a" rx="3"/>
+<text x="757" y="293" fill="#c9d4ee" font-size="15">91.000</text>
+<text x="138" y="339" fill="#e8eef5" text-anchor="end">Urano</text>
+<rect x="150" y="320" width="556.5" height="26" fill="#ffcf5a" rx="3"/>
+<text x="714" y="339" fill="#c9d4ee" font-size="15">29.000</text>
+<text x="138" y="385" fill="#e8eef5" text-anchor="end">Netuno</text>
+<rect x="150" y="366" width="549.4" height="26" fill="#ffcf5a" rx="3"/>
+<text x="707" y="385" fill="#c9d4ee" font-size="15">24.000</text>
+<text x="138" y="431" fill="#e8eef5" text-anchor="end">Marte</text>
+<rect x="150" y="412" width="491.5" height="26" fill="#ffcf5a" rx="3"/>
+<text x="649" y="431" fill="#c9d4ee" font-size="15">5.100</text>
+<text x="138" y="477" fill="#e8eef5" text-anchor="end">Ceres</text>
+<rect x="150" y="458" width="130.8" height="26" fill="#7fd1ff" rx="3"/>
+<text x="289" y="477" fill="#c9d4ee" font-size="15">0,33</text>
+<text x="138" y="523" fill="#e8eef5" text-anchor="end">Éris</text>
+<rect x="150" y="504" width="86.1" height="26" fill="#7fd1ff" rx="3"/>
+<text x="244" y="523" fill="#c9d4ee" font-size="15">0,1</text>
+<text x="138" y="569" fill="#e8eef5" text-anchor="end">Plutão</text>
+<rect x="150" y="550" width="76.3" height="26" fill="#7fd1ff" rx="3"/>
+<text x="234" y="569" fill="#c9d4ee" font-size="15">0,077</text>
+<text x="502" y="466" fill="#9fb1d9" font-size="14">linha de 100: limite proposto por Soter</text>
+<text x="20" y="656" fill="#7f8fb8" font-size="13">Dados: Soter (2006), Astronomical Journal 132, 2513, Tabela 1. Massa do corpo dividida pela massa do resto que divide a mesma faixa de órbita.</text>
+</svg>
