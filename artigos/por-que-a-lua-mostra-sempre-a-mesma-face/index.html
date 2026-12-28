@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por que a Lua mostra sempre a mesma face | Iluminar Apps</title>
+<meta name="description" content="A Lua gira, sim: uma volta a cada volta em torno da Terra. Como a maré travou esse giro, por que vemos 59% dela e o que isso tem a ver com o Órbita.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="Por que a Lua mostra sempre a mesma face | Iluminar Apps">
+<meta property="og:description" content="A Lua gira, sim: uma volta a cada volta em torno da Terra. Como a maré travou esse giro, por que vemos 59% dela e o que isso tem a ver com o Órbita.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/por-que-a-lua-mostra-sempre-a-mesma-face/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/por-que-a-lua-mostra-sempre-a-mesma-face/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-pt-16x9.jpg">
+<meta property="article:published_time" content="2026-12-31">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Por que a Lua mostra sempre a mesma face",
+   "description": "A Lua gira, sim: uma volta a cada volta em torno da Terra. Como a maré travou esse giro, por que vemos 59% dela e o que isso tem a ver com o Órbita.",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/por-que-a-lua-mostra-sempre-a-mesma-face/",
+   "image": "https://iluminarapps.com/video/poster-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Por que a Lua mostra sempre a mesma face",
+     "item": "https://iluminarapps.com/artigos/por-que-a-lua-mostra-sempre-a-mesma-face/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #120f2e; --fg: #ece9ff; --soft: #b3acd9; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+<style>
+  .barra { display: none; }
+  @media (max-width: 560px) {
+    .barra { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+             z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
+             padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
+  }
+  @media (max-width: 560px) {
+    .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
+               text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    .barra .ic { display: grid; place-items: center; width: 48px; height: 30px; border-radius: 999px; }
+    .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                 stroke-linecap: round; stroke-linejoin: round; }
+    .barra a[aria-current="page"] { color: #14213d; }
+    .barra a[aria-current="page"] .ic { background: #ffcf5a; }
+    .barra a:focus-visible { outline: 3px solid #ffcf5a; outline-offset: -3px; border-radius: 12px; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .top nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Órbita</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">Ciência dos jogos</p>
+    <h1>Por que a Lua mostra sempre a mesma face</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2026-12-31">31 de dezembro de 2026</time>.</p>
+    <div class="texto">
+<p>Todo ser humano que já olhou para a Lua viu as mesmas manchas. As mesmas que, no Brasil, muita gente aprendeu a enxergar como São Jorge enfrentando o dragão. Nenhuma pessoa na Terra viu o outro lado da Lua com os próprios olhos antes de 1968, e só com uma nave em volta dela.</p>
+<p>Parece que a Lua não gira. Mas é o contrário: ela gira exatamente na medida certa para esconder sempre o mesmo lado. Este artigo explica por que isso acontece, quanto da Lua dá para ver de verdade, e usa o simulador do Órbita para medir o "balanço" que deixa a gente espiar um pouquinho do lado de trás.</p>
+<figure><img src="../../img/artigos/orbita-lua-face-visivel-e-oculta.jpg" alt="Duas fotos da Lua lado a lado: à esquerda, a face que vemos da Terra, com grandes manchas escuras; à direita, a face oculta, clara e cheia de crateras, quase sem manchas escuras" loading="lazy"><figcaption>À esquerda, a face que vemos da Terra (foto: Gregory H. Revera, CC BY-SA 3.0). À direita, a face oculta, montada com imagens da sonda Lunar Reconnaissance Orbiter (NASA/GSFC/Arizona State University, domínio público). Montagem nossa, sob CC BY-SA 3.0, via Wikimedia Commons.</figcaption></figure>
+<h2>Ela gira, sim</h2>
+<p>A Lua leva cerca de <strong>27,3 dias</strong> para dar uma volta em torno da Terra, medindo em relação às estrelas. E leva exatamente o mesmo tempo para dar uma volta em torno de si mesma. Como os dois giros têm o mesmo ritmo, a face que estava virada para a Terra continua virada para a Terra o mês inteiro.</p>
+<figure><img src="../../img/artigos/orbita-lua-gira-uma-vez.svg" alt="Dois desenhos da Lua em quatro pontos da órbita em volta da Terra, cada uma com uma marca laranja: à esquerda, a Lua não gira e a marca aponta sempre para o mesmo lado da página; à direita, a Lua gira uma vez por volta e a marca aponta sempre para a Terra" loading="lazy"><figcaption>Se a Lua não girasse, a Terra veria todos os lados dela ao longo do mês. Girando uma vez por volta, ela mostra sempre a mesma face. Desenho nosso.</figcaption></figure>
+<p>Esse acerto tem nome: <strong>rotação sincronizada</strong>, ou <strong>travamento por maré</strong>. E não é exclusividade da Lua. Todas as dezenove luas do Sistema Solar grandes o bastante para serem redondas estão travadas assim com o seu planeta.</p>
+<h2>Fase e volta não são a mesma coisa</h2>
+<p>Se a Lua dá uma volta em 27,3 dias, por que de uma lua cheia à outra passam uns 29,5 dias? Porque, enquanto a Lua dá a volta na Terra, a Terra anda na sua órbita em torno do Sol. Para a Lua voltar à mesma posição em relação ao Sol, e repetir a fase, ela precisa andar um pouco mais. A conta é:</p>
+<div class="formula">1/<var>S</var> = 1/<var>P</var> − 1/<var>A</var></div>
+<p><em>S</em> é o tempo entre duas luas cheias (o <strong>mês sinódico</strong>), <em>P</em> é o tempo de uma volta em relação às estrelas (o <strong>mês sideral</strong>, 27,32 dias) e <em>A</em> é o ano, 365,26 dias. A conta dá <strong>29,53 dias</strong>, o mês das fases que aparece nos calendários.</p>
+<h2>A maré que travou o giro</h2>
+<p>A gravidade fica mais fraca com a distância. Por isso a Terra puxa o lado da Lua que está mais perto um pouco mais forte do que o lado mais longe. Essa diferença estica a Lua ao longo da linha que a liga à Terra e cria dois pequenos calombos, um de cada lado. É a mesma <strong>força de maré</strong> que a Lua faz nos nossos oceanos, só que ao contrário. Para um corpo de raio <em>R</em> a uma distância <em>d</em> de uma massa <em>M</em>, a diferença de puxão entre os dois lados é cerca de:</p>
+<div class="formula">Δ<var>a</var> ≈ 2 · <var>G</var><var>M</var> · <var>R</var> / <var>d</var><sup>3</sup></div>
+<p><em>Δa</em> é a diferença de aceleração entre o lado de perto e o centro; <em>G</em> é a constante da gravitação; <em>M</em> é a massa de quem puxa; <em>R</em> é o raio de quem é puxado; e <em>d</em> é a distância entre os dois. Fizemos a conta nos dois sentidos, com os valores reais:</p>
+<div class="tabela"><table><thead><tr><th scope="col"></th><th scope="col">Maré</th></tr></thead><tbody><tr><td>da Terra sobre a Lua</td><td>0,0000244 m/s²</td></tr><tr><td>da Lua sobre a Terra</td><td>0,0000011 m/s²</td></tr><tr><td>razão</td><td>a Terra estica a Lua <strong>22 vezes</strong> mais</td></tr></tbody></table></div>
+<p>Quando a Lua girava mais depressa, no começo da história, os calombos eram arrastados pelo giro para fora da linha da Terra. A Terra puxava esses calombos de volta, e isso funcionava como um freio. O freio só para de agir quando o calombo fica parado, apontado para a Terra, ou seja, quando a Lua gira exatamente uma vez por volta. A Lua, pequena e esticada 22 vezes mais forte, chegou lá há muito tempo.</p>
+<h2>Por que vemos 59%, e não 50%</h2>
+<p>Se o travamento fosse perfeito, veríamos exatamente metade da Lua. Mas a órbita da Lua não é um círculo: é uma elipse, com excentricidade 0,055. Pela segunda lei de Kepler, a Lua anda mais rápido quando está mais perto da Terra e mais devagar quando está mais longe. Já o giro em torno de si mesma tem ritmo constante. Os dois ficam um pouco desencontrados ao longo do mês, e a Lua parece balançar de um lado para o outro. Esse balanço se chama <strong>libração</strong>.</p>
+<p>Para medir, voamos a órbita da Lua com o integrador de física do Órbita, o mesmo método Velocity Verlet do jogo, com a gravidade real da Terra e da Lua, e pusemos a Lua para girar em ritmo constante. Uma volta levou <strong>27,28 dias</strong> no simulador. Os 27,32 dias reais incluem o puxão do Sol, que a nossa conta deixa de fora. E a face da Lua se desviou da direção da Terra assim:</p>
+<figure><img src="../../img/artigos/orbita-libracao-da-lua.svg" alt="Gráfico de dois meses: o ângulo entre a face da Lua e a direção da Terra oscila como uma onda entre mais e menos 6,3 graus, passando por zero no perigeu e no apogeu" loading="lazy"><figcaption>Simulação nossa com a órbita elíptica da Lua e um giro de ritmo constante. O desvio chega a 6,3 graus para cada lado.</figcaption></figure>
+<p>O balanço de <strong>6,3 graus</strong> para cada lado que medimos é o dobro da excentricidade, convertido em graus, como a teoria prevê. Na Lua de verdade, ele chega a 7°54′, porque o Sol vai mudando a forma da órbita ao longo do ano. Há também um balanço para cima e para baixo, de uns 6,7 graus, porque o eixo da Lua é inclinado em relação ao plano da órbita. E há um efeito menor: duas pessoas em lados opostos da Terra veem a Lua de ângulos um pouco diferentes.</p>
+<div class="tabela"><table><thead><tr><th scope="col">Balanço</th><th scope="col">Tamanho</th><th scope="col">Causa</th></tr></thead><tbody><tr><td>para os lados (longitude)</td><td>até 7°54′</td><td>órbita elíptica: a velocidade muda, o giro não</td></tr><tr><td>para cima e para baixo (latitude)</td><td>cerca de 6,7°</td><td>eixo da Lua inclinado em relação à órbita</td></tr><tr><td>total visível da Terra ao longo do tempo</td><td><strong>59%</strong> da superfície</td><td>soma dos balanços</td></tr></tbody></table></div>
+<h2>O lado oculto não é escuro</h2>
+<p>É comum chamar a face oculta de "lado escuro da Lua", mas ele recebe tanta luz do Sol quanto o lado que vemos. Quando é lua nova para nós, é dia cheio do lado de lá. "Escuro", nesse caso, só quer dizer "desconhecido".</p>
+<figure><img src="../../img/artigos/orbita-luna3-1959.jpg" alt="Foto em preto e branco, granulada e com listras, da face oculta da Lua: um disco claro com poucas manchas escuras" loading="lazy"><figcaption>A primeira foto da face oculta, feita pela sonda soviética Luna 3 em outubro de 1959 e transmitida para a Terra. Foto: OKB-1, domínio público, via Wikimedia Commons.</figcaption></figure>
+
+<div class="tabela"><table><thead><tr><th scope="col">Ano</th><th scope="col">Primeira vez</th></tr></thead><tbody><tr><td>1959</td><td>a sonda soviética Luna 3 fotografa a face oculta, em 7 de outubro</td></tr><tr><td>1968</td><td>os astronautas da Apollo 8 veem a face oculta com os próprios olhos</td></tr><tr><td>2019</td><td>a sonda chinesa Chang'e 4 pousa na face oculta, em 3 de janeiro</td></tr></tbody></table></div>
+<h2>A maré também mexe na Terra</h2>
+<p>A Lua não só foi travada pela Terra: ela também freia a Terra, devagar. A maré que a Lua levanta nos oceanos atrita com o fundo e com o giro do planeta, e o dia fica cerca de <strong>2,3 milissegundos mais longo a cada século</strong>. Parece pouco, mas em um milhão de anos são uns 23 segundos. Corais fósseis de uns 400 milhões de anos guardam anéis de crescimento diários e anuais, como as árvores, e mostram anos com uns 400 dias: naquela época, o dia tinha só umas 22 horas.</p>
+<p>A energia que a Terra perde no giro vai para a Lua, que sobe devagar para uma órbita mais alta. Ela se afasta <strong>3,8 centímetros por ano</strong>, e isso é medido com laser. Os astronautas da Apollo 11, 14 e 15 e dois robôs soviéticos deixaram espelhos especiais na Lua. Observatórios disparam pulsos de laser até eles e cronometram a volta, como contamos em <a href="https://iluminarapps.com/artigos/por-que-a-luz-do-laser-e-tao-diferente-da-luz-de-uma-lampada/">Por que a luz do laser é tão diferente da luz de uma lâmpada</a>. Desde 1969, a Lua já se afastou mais de 2 metros.</p>
+<figure><img src="../../img/artigos/orbita-refletor-apollo11.jpg" alt="Equipamento instalado no chão da Lua: uma caixa quadrada inclinada, com a face coberta por pequenos espelhos redondos, com o módulo lunar e pegadas de astronauta em volta" loading="lazy"><figcaption>O conjunto de espelhos deixado pela Apollo 11 em julho de 1969, ainda usado para medir a distância da Lua com laser. Foto: NASA, domínio público, via Wikimedia Commons.</figcaption></figure>
+<p>E a Terra também vai travar com a Lua? Em teoria, sim: os dois acabariam mostrando sempre a mesma face um para o outro, como Plutão e a sua lua Caronte já fazem hoje. Mas isso levaria tanto tempo que o Sol vira uma gigante vermelha antes. Contamos mais sobre Plutão em <a href="https://iluminarapps.com/artigos/por-que-plutao-deixou-de-ser-planeta/">Por que Plutão deixou de ser planeta</a>.</p>
+<h2>E no Órbita?</h2>
+<p>O <a href="https://play.google.com/store/apps/details?id=com.eduardo.orbita">Órbita</a> tem três estágios com a Lua: o encontro (2.8), a ida e volta (3.3) e a órbita rasante (3.6). Ali há algumas <strong>simplificações</strong> de jogo, que o próprio jogo conta. A Lua fica a 40 mil quilômetros, e não a 384 mil, porque na distância real a Terra viraria um pontinho na tela e uma volta levaria muito tempo. Ela também não tem gravidade nos estágios de encontro, para a previsão da trajetória continuar exata.</p>
+<p>E tem uma que este artigo revelou: no jogo, a Lua é desenhada <strong>sem girar</strong>. As crateras ficam sempre na mesma posição da tela, como no desenho da esquerda lá em cima. Para estar travada como a de verdade, ela teria de girar uma vez a cada volta, e mostrar sempre o mesmo lado para o planeta. É uma diferença só de desenho, que não muda nada no voo, mas agora você sabe que ela existe.</p>
+<p>Para entender por que a Lua não cai na Terra, mesmo sendo puxada o tempo todo, leia <a href="https://iluminarapps.com/artigos/por-que-a-orbita-e-uma-queda-que-nunca-chega-ao-chao/">Por que a órbita é uma queda que nunca chega ao chão</a>. E para ver o caminho mais econômico entre duas órbitas, o mesmo raciocínio usado para chegar à Lua, leia <a href="https://iluminarapps.com/artigos/transferencia-de-hohmann-o-caminho-mais-barato-ate-marte/">Transferência de Hohmann: o caminho mais barato até Marte</a>.</p>
+<h2>O que dá para aprender com isso</h2>
+<p>A Lua mostra sempre a mesma face não porque está parada, mas porque a maré da Terra freou o giro dela até ele bater exatamente com a volta. Esse acerto não é perfeito: a órbita elíptica e o eixo inclinado deixam a gente ver 59% dela. E a mesma maré continua trabalhando hoje, alongando os nossos dias e afastando a Lua alguns centímetros por ano, uma mudança que só dá para medir com laser e paciência.</p>
+<p>Se quiser levar um foguete até a Lua com a física de verdade, o Órbita é <a href="https://play.google.com/store/apps/details?id=com.eduardo.orbita">grátis na Google Play</a>.</p>
+<h2>Fontes</h2>
+<ul><li>Wikipedia. "Tidal locking": a Lua com rotação e órbita sincronizadas, os calombos de maré, as dezenove luas redondas travadas, Plutão e Caronte, o dia 2,3 ms mais longo por século e a Terra que não chega a travar antes de o Sol virar gigante vermelha.</li><li>Wikipedia. "Libration": 59% da superfície visível, 7°54′ em longitude por causa da excentricidade, cerca de 6,7° em latitude por causa da inclinação do eixo.</li><li>Wikipedia. "Far side of the Moon": Luna 3 (7 de outubro de 1959), Apollo 8 (dezembro de 1968), Chang'e 4 (3 de janeiro de 2019) e o engano do "lado escuro".</li><li>Wikipedia. "Lunar Laser Ranging experiments": afastamento de 3,8 cm por ano e os refletores da Apollo 11, 14 e 15 e dos Lunokhod 1 e 2.</li><li>Wells, J. W. "Coral Growth and Geochronometry", <em>Nature</em> 197, 948–950 (1963): anos de cerca de 400 dias registrados em corais do Devoniano.</li><li>NASA. <em>Moon Fact Sheet</em>: semieixo de 384.399 km, excentricidade 0,0549 e mês sideral de 27,32 dias.</li><li>Medições e contas próprias: órbita da Lua voada com o integrador do Órbita (Velocity Verlet), libração em longitude, mês sinódico, marés nos dois sentidos e afastamento desde 1969, num script curto guardado com os arquivos do artigo. Desenho da Lua no jogo: <code>SpaceArt.moon</code>, no código do Órbita.</li><li>Fotos: face visível por Gregory H. Revera (CC BY-SA 3.0); face oculta, NASA/GSFC/Arizona State University (domínio público); Luna 3, OKB-1 (domínio público); refletor da Apollo 11, NASA (domínio público); todas via Wikimedia Commons. Gráficos: nossos.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Órbita">
+      <img src="../../img/orbita-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Órbita</h2>
+        <p>Pilote um foguete com a física de verdade e descubra, voando, como as órbitas funcionam.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.orbita"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../orbita/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../o-litio-da-bateria-do-seu-celular-por-que-ele-e-nao-outro-metal/">O lítio da bateria do seu celular: por que ele, e não outro metal</a><span>30 de dezembro de 2026</span></li><li><a href="../por-que-a-luz-do-laser-e-tao-diferente-da-luz-de-uma-lampada/">Por que a luz do laser é tão diferente da luz de uma lâmpada</a><span>29 de dezembro de 2026</span></li><li><a href="../o-computador-da-apollo-11-e-o-alarme-que-quase-cancelou-o-pouso/">O computador da Apollo 11 e o alarme que quase cancelou o pouso na Lua</a><span>28 de dezembro de 2026</span></li><li><a href="../por-que-plutao-deixou-de-ser-planeta/">Por que Plutão deixou de ser planeta</a><span>26 de dezembro de 2026</span></li><li><a href="../unity-unreal-ou-godot-qual-motor-usar-para-fazer-jogos/">Unity, Unreal ou Godot: qual motor usar para fazer jogos?</a><span>25 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+<nav class="barra" aria-label="Seções"><a href="../../#jogos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4z"/><path d="M7 11.5v3M5.5 13h3"/><circle cx="16" cy="12.5" r=".6"/><circle cx="17.8" cy="14.3" r=".6"/></svg></span><span>Jogos</span></a><a href="../../#school"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span>School</span></a><a href="../../artigos/" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/></svg></span><span>Artigos</span></a><a href="../../sobre/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span>Sobre</span></a><a href="../../#apoie"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.2C1.6 7.4 4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3 0 5.4 2.9 4.2 6.3C19.5 15.4 12 20 12 20z"/></svg></span><span>Apoie</span></a></nav>
+</body>
+</html>
