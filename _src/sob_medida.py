@@ -205,6 +205,10 @@ def url(lang):
     return URL + TEXTOS[lang]["pasta"] + "/"
 
 
+def urls():
+    return [(url("pt"), url("en"))]
+
+
 def _form(t):
     tipos = "".join(f"<option>{_e(o)}</option>" for o in t["tipos"])
     js = {k: json.dumps(t[k], ensure_ascii=False) for k in ("js_assunto", "js_enviando", "js_ok", "js_err")}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="17">
+<title id="t">Memória do computador da Apollo 11 comparada com a de hoje</title>
+<desc id="d">Em escala logarítmica: a memória de trabalho do computador da Apollo tinha 4 KB e a do programa 72 KB. O código que escrevemos no Órbita tem 300 KB, o aplicativo instalado 27 MB, e um celular com 8 GB de RAM tem 2 milhões de vezes a memória de trabalho da Apollo.</desc>
+<rect width="1000" height="520" fill="#0b1020"/>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">Quanta memória (escala logarítmica: cada linha é 10 vezes mais)</text>
+<line x1="330" y1="76" x2="330" y2="452" stroke="#202a4d"/>
+<text x="330" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">1 KB</text>
+<line x1="419" y1="76" x2="419" y2="452" stroke="#202a4d"/>
+<text x="419" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">10 KB</text>
+<line x1="507" y1="76" x2="507" y2="452" stroke="#202a4d"/>
+<text x="507" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">100 KB</text>
+<line x1="596" y1="76" x2="596" y2="452" stroke="#202a4d"/>
+<text x="596" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">1 MB</text>
+<line x1="684" y1="76" x2="684" y2="452" stroke="#202a4d"/>
+<text x="684" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">10 MB</text>
+<line x1="773" y1="76" x2="773" y2="452" stroke="#202a4d"/>
+<text x="773" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">100 MB</text>
+<line x1="861" y1="76" x2="861" y2="452" stroke="#202a4d"/>
+<text x="861" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">1 GB</text>
+<line x1="950" y1="76" x2="950" y2="452" stroke="#202a4d"/>
+<text x="950" y="476" fill="#9fb1d9" text-anchor="middle" font-size="14">10 GB</text>
+<text x="316" y="116" fill="#e8eeff" text-anchor="end">AGC: memória de trabalho</text>
+<rect x="330" y="96" width="54" height="30" rx="5" fill="#ffb347"/>
+<text x="394" y="117" fill="#e8eeff" font-weight="700">4 KB</text>
+<text x="316" y="178" fill="#e8eeff" text-anchor="end">AGC: memória do programa</text>
+<rect x="330" y="158" width="165" height="30" rx="5" fill="#ffb347"/>
+<text x="505" y="179" fill="#e8eeff" font-weight="700">72 KB</text>
+<text x="316" y="240" fill="#e8eeff" text-anchor="end">PDP-1 do Spacewar! (1962)</text>
+<rect x="330" y="220" width="85" height="30" rx="5" fill="#8fb7ff"/>
+<text x="425" y="241" fill="#e8eeff" font-weight="700">9 KB</text>
+<text x="316" y="302" fill="#e8eeff" text-anchor="end">Código que escrevemos no Órbita</text>
+<rect x="330" y="282" width="220" height="30" rx="5" fill="#7ee2a8"/>
+<text x="560" y="303" fill="#e8eeff" font-weight="700">300 KB</text>
+<text x="316" y="364" fill="#e8eeff" text-anchor="end">Órbita instalado (APK)</text>
+<rect x="330" y="344" width="395" height="30" rx="5" fill="#7ee2a8"/>
+<text x="735" y="365" fill="#e8eeff" font-weight="700">27 MB</text>
+<text x="316" y="426" fill="#e8eeff" text-anchor="end">Celular com 8 GB de RAM</text>
+<rect x="330" y="406" width="614" height="30" rx="5" fill="#c9a7ff"/>
+<text x="954" y="427" fill="#e8eeff" font-weight="700">8 GB</text>
+</svg>

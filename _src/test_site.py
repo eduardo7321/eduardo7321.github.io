@@ -685,6 +685,11 @@ class SobMedida(unittest.TestCase):
         for h in self.h.values():
             self.assertEqual(len(re.findall(r"<h1", h)), 1)
 
+    def test_no_sitemap_com_as_duas_linguas(self):
+        mapa = (RAIZ / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertIn("<loc>https://iluminarapps.com/sob-medida/</loc>", mapa)
+        self.assertIn("<loc>https://iluminarapps.com/en/custom/</loc>", mapa)
+
     def test_formulario_proprio(self):
         for h in self.h.values():
             self.assertIn('action="https://api.web3forms.com/submit"', h)
