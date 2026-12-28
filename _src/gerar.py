@@ -75,7 +75,7 @@ def _sitemap_e_robots():
     alt = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{URL}"/>'
            f'<xhtml:link rel="alternate" hreflang="en" href="{URL}en/"/>')
     urls = [f"<url><loc>{URL}{pasta}</loc><lastmod>{hoje}</lastmod>{alt}</url>" for pasta, _ in IDIOMAS.values()]
-    for pt, en in paginas_apps.urls() + sobre.urls():
+    for pt, en in paginas_apps.urls() + sobre.urls() + sob_medida.urls():
         alt_app = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{pt}"/>'
                    f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>')
         urls += [f"<url><loc>{u}</loc><lastmod>{hoje}</lastmod>{alt_app}</url>" for u in (pt, en)]
