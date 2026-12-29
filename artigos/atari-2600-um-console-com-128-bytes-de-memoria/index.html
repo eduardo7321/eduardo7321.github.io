@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atari 2600: um console com 128 bytes de memória | Iluminar Apps</title>
+<meta name="description" content="O Atari não tinha memória nem para guardar a tela: o programa desenhava linha por linha. E o Pitfall! gerava 255 salas com um byte. As contas.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="Atari 2600: um console com 128 bytes de memória | Iluminar Apps">
+<meta property="og:description" content="O Atari não tinha memória nem para guardar a tela: o programa desenhava linha por linha. E o Pitfall! gerava 255 salas com um byte. As contas.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/atari-2600-um-console-com-128-bytes-de-memoria/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/atari-2600-um-console-com-128-bytes-de-memoria/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-pt-16x9.jpg">
+<meta property="article:published_time" content="2027-01-02">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Atari 2600: um console com 128 bytes de memória",
+   "description": "O Atari não tinha memória nem para guardar a tela: o programa desenhava linha por linha. E o Pitfall! gerava 255 salas com um byte. As contas.",
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/atari-2600-um-console-com-128-bytes-de-memoria/",
+   "image": "https://iluminarapps.com/video/poster-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Atari 2600: um console com 128 bytes de memória",
+     "item": "https://iluminarapps.com/artigos/atari-2600-um-console-com-128-bytes-de-memoria/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #120f2e; --fg: #ece9ff; --soft: #b3acd9; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+<style>
+  .barra { display: none; }
+  @media (max-width: 560px) {
+    .barra { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+             z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
+             padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
+  }
+  @media (max-width: 560px) {
+    .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
+               text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    .barra .ic { display: grid; place-items: center; width: 48px; height: 30px; border-radius: 999px; }
+    .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                 stroke-linecap: round; stroke-linejoin: round; }
+    .barra a[aria-current="page"] { color: #14213d; }
+    .barra a[aria-current="page"] .ic { background: #ffcf5a; }
+    .barra a:focus-visible { outline: 3px solid #ffcf5a; outline-offset: -3px; border-radius: 12px; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .top nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Órbita</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">História dos games</p>
+    <h1>Atari 2600: um console com 128 bytes de memória</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2027-01-02">2 de janeiro de 2027</time>.</p>
+    <div class="texto">
+<p>Este parágrafo, sozinho, tem mais de 128 letras. <strong>128 bytes</strong> era toda a memória de trabalho do Atari 2600, o console que levou os videogames para dentro de milhões de casas a partir de 1977. Com tão pouco, o Atari não conseguia nem guardar a imagem da tela. Os programadores tiveram de desenhar cada linha no instante em que a televisão a mostrava, uma técnica que ficou conhecida como <strong>correr atrás do feixe</strong>.</p>
+<p>Este artigo explica como isso funcionava, faz as contas do tempo que o programa tinha para cada linha e refaz, em poucas linhas de código, o truque que permitiu ao <em>Pitfall!</em> ter 255 salas diferentes num cartucho de 4 KB.</p>
+<figure><img src="../../img/artigos/atari-2600-console.jpg" alt="Console Atari 2600 com acabamento imitando madeira na frente, quatro chaves no painel e um joystick preto com botão vermelho ao lado" loading="lazy"><figcaption>Um Atari 2600 de quatro chaves, fabricado entre 1980 e 1982, com o joystick de um botão. Foto: Evan Amos, domínio público, via Wikimedia Commons.</figcaption></figure>
+<h2>O console</h2>
+<p>O aparelho foi lançado nos Estados Unidos por volta de setembro de 1977 com o nome de <strong>Atari Video Computer System</strong>, ou VCS. O nome Atari 2600 só veio em 1982. No Brasil, ele chegou em setembro de 1983. Foi vendido até 1992, e estima-se que tenham saído cerca de <strong>30 milhões</strong> de unidades.</p>
+<div class="tabela"><table><thead><tr><th scope="col">Peça</th><th scope="col">O que tinha</th></tr></thead><tbody><tr><td>processador</td><td>MOS 6507, a 1,19 MHz</td></tr><tr><td>memória de trabalho</td><td>128 bytes</td></tr><tr><td>cartuchos</td><td>2 KB nos jogos de lançamento, depois 4 KB; mais tarde, truques de troca de bancos para 8 KB ou mais</td></tr><tr><td>chip de vídeo e som</td><td>TIA (<em>Television Interface Adaptor</em>), projeto liderado por Jay Miner</td></tr><tr><td>cores</td><td>128 na versão para televisões americanas (NTSC)</td></tr><tr><td>objetos na tela</td><td>um fundo de 40 blocos, 2 jogadores de 8 pontos, 2 mísseis e 1 bola</td></tr></tbody></table></div>
+<p>O jogo que vinha na caixa era o <em>Combat</em>, de tanques e aviões.</p>
+<h2>Por que a tela não cabia na memória</h2>
+<p>Uma televisão antiga desenha a imagem com um <strong>feixe de elétrons</strong> que varre a tela linha por linha, de cima para baixo, 60 vezes por segundo. No Atari, cada quadro tem 262 linhas, das quais 192 aparecem na tela. Cada linha visível tem 160 pontos de largura.</p>
+<p>Para guardar uma tela inteira na memória, com um byte por ponto, seriam precisos:</p>
+<div class="formula">160 × 192 = 30.720 bytes</div>
+<p>São <strong>240 vezes</strong> a memória do console. Mesmo guardando só "aceso ou apagado", com um bit por ponto, seriam 3.840 bytes, 30 vezes mais do que havia. O chip de vídeo foi projetado sem essa memória de tela.</p>
+<figure><img src="../../img/artigos/atari-corrida-do-feixe.svg" alt="Diagrama em duas partes. À esquerda, uma tela de televisão com as linhas do feixe, uma delas sendo desenhada. À direita, um quadrado grande que representa 30.720 bytes e, no canto, um quadradinho laranja que representa os 128 bytes do Atari" loading="lazy"><figcaption>Contas nossas. Os dois quadrados estão na mesma escala de área.</figcaption></figure>
+<p>Então o programa faz outra coisa: enquanto o feixe desenha uma linha, ele prepara os registros do chip de vídeo para a linha seguinte, dizendo onde fica cada jogador, que cor usar e quais blocos do fundo acender. O livro <em>Racing the Beam</em> ("correndo atrás do feixe"), de Nick Montfort e Ian Bogost, de 2009, deu nome a essa técnica.</p>
+<h2>Quanto tempo o programa tinha por linha</h2>
+<p>O processador do Atari roda a um terço da frequência do sinal de cor da televisão americana. Fizemos a conta:</p>
+<div class="formula"><var>f</var> = 3,579545 MHz / 3 = 1,1932 MHz</div>
+
+<div class="formula"><var>c</var> = <var>f</var> / (262 × 59,94) ≈ 76 ciclos por linha</div>
+<p><em>f</em> é quantos ciclos o processador faz por segundo; 3,579545 MHz é a frequência do sinal de cor; <em>c</em> é o número de ciclos que cabem numa linha; 262 são as linhas de um quadro; e 59,94 é quantos quadros a televisão mostra por segundo. Uma linha dura <strong>63,7 microssegundos</strong>. Como uma instrução simples do 6507 leva de 2 a 7 ciclos, o programa tem tempo para umas <strong>vinte instruções por linha</strong>, e precisa contar cada uma. Boa parte do jogo em si, como ler o joystick, mover os inimigos e marcar pontos, fica para as linhas em que o feixe está fora da área visível.</p>
+<h2>Pitfall!: 255 salas num byte</h2>
+<p>Em setembro de 1982, a Activision lançou o <em>Pitfall!</em>, de David Crane. O jogador corre por uma selva com <strong>255 salas</strong> e 32 tesouros escondidos, com 20 minutos para achá-los, tudo num cartucho de 4 KB. Guardar a descrição de cada sala ocuparia espaço demais. A solução foi não guardar: cada sala é <strong>calculada</strong> a partir de um único byte.</p>
+<p>O byte passa por um circuito matemático chamado <strong>registrador de deslocamento com realimentação linear</strong>, ou LFSR. Para ir à sala da direita, os oito bits andam uma casa para a esquerda, e o bit que entra na ponta é calculado assim:</p>
+<div class="formula"><var>b</var><sub>novo</sub> = <var>b</var><sub>3</sub> ⊕ <var>b</var><sub>4</sub> ⊕ <var>b</var><sub>5</sub> ⊕ <var>b</var><sub>7</sub></div>
+<p><em>b</em>₃, <em>b</em>₄, <em>b</em>₅ e <em>b</em>₇ são os bits nas posições 3, 4, 5 e 7 do byte da sala atual (contando do 0, à direita), e <em>⊕</em> é o <strong>ou exclusivo</strong>: dá 1 quando há uma quantidade ímpar de bits 1 e 0 quando é par. Para ir à esquerda, existe a conta inversa, que desfaz o passo.</p>
+<p>Refizemos esse LFSR em Python, partindo da sala inicial, que tem o byte C4 (11000100 em binário). As medições:</p>
+<ul><li>ele passa por <strong>255 bytes diferentes</strong> antes de voltar ao começo, todos menos o zero, que é a quantidade de salas do jogo;</li><li>a conta da esquerda desfaz a da direita para todos os 255 bytes;</li><li>os bits 3 a 5 escolhem o chão da sala, e o padrão 101 põe um tesouro. Como esse padrão aparece em exatamente um oitavo dos bytes, saem <strong>32 tesouros</strong>, o número do jogo.</li></ul>
+<p>Cada parte do byte decide uma coisa: os bits 0 a 2 escolhem os obstáculos (troncos, fogueira ou cobra), os bits 3 a 5 escolhem o chão (buracos, lagoa com crocodilos, piche ou areia movediça) e os bits 6 e 7 escolhem o desenho das árvores. As primeiras salas, andando para a direita:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Sala</th><th scope="col">Byte</th><th scope="col">Chão</th><th scope="col">Obstáculo</th></tr></thead><tbody><tr><td>1</td><td>C4 = 11000100</td><td>um buraco</td><td>um tronco parado</td></tr><tr><td>2</td><td>89 = 10001001</td><td>três buracos</td><td>dois troncos rolando</td></tr><tr><td>3</td><td>12 = 00010010</td><td>sem buraco</td><td>dois troncos rolando</td></tr><tr><td>4</td><td>25 = 00100101</td><td>lagoa com crocodilos</td><td>três troncos parados</td></tr><tr><td>5</td><td>4B = 01001011</td><td>três buracos</td><td>três troncos rolando</td></tr><tr><td>6</td><td>97 = 10010111</td><td>sem buraco</td><td>cobra</td></tr></tbody></table></div>
+
+<figure><img src="../../img/artigos/atari-pitfall-255-salas.svg" alt="Grade de 255 quadrados coloridos, um por sala, na ordem do jogo; as cores marcam o tipo de chão, e os 32 tesouros, em amarelo, aparecem espalhados sem padrão visível" loading="lazy"><figcaption>As 255 salas geradas pelo nosso LFSR, a partir do byte C4. A legenda mostra quantas salas há de cada tipo de chão.</figcaption></figure>
+<p>O mapa parece aleatório, mas é sempre o mesmo, em todo cartucho e em toda partida. Segundo a Wikipedia, as 255 salas ocupam menos de 50 bytes do cartucho.</p>
+<h2>A queda</h2>
+<p>O Atari 2600 viveu o auge e a queda dos videogames da primeira geração. Em 1980, <em>Adventure</em> trouxe o primeiro "segredo escondido" (<em>easter egg</em>) amplamente conhecido: uma sala secreta com o nome do programador, Warren Robinett. Em 1982, o jogo do filme <em>E.T.</em> foi feito às pressas para chegar às lojas no Natal, e jogos assim ajudaram a causar a <strong>crise dos videogames de 1983</strong> na América do Norte.</p>
+<div class="tabela"><table><thead><tr><th scope="col">Ano</th><th scope="col">Momento</th></tr></thead><tbody><tr><td>1977</td><td>lançamento do Atari VCS nos Estados Unidos</td></tr><tr><td>1980</td><td><em>Adventure</em> e o primeiro <em>easter egg</em> famoso</td></tr><tr><td>1982</td><td><em>Pitfall!</em>; o console passa a se chamar Atari 2600</td></tr><tr><td>1983</td><td>chegada ao Brasil e crise dos videogames na América do Norte</td></tr><tr><td>1992</td><td>fim da produção, com cerca de 30 milhões vendidos</td></tr></tbody></table></div>
+<h2>E no Órbita?</h2>
+<p>O <a href="https://play.google.com/store/apps/details?id=com.eduardo.orbita">Órbita</a> segue, de propósito, uma regra parecida com a dos jogos de Atari: <strong>nada de imagens prontas</strong>. O planeta, o foguete, o céu e a interface são desenhados por código, e os sons são sintetizados amostra por amostra. Mas a escala é outra. O arquivo de instalação do Órbita tem 28,7 milhões de bytes, o mesmo que <strong>7.002 cartuchos de 4 KB</strong>. Quase tudo isso é o motor Godot e as bibliotecas do Android: o código do jogo em si tem uns 300 mil bytes. E um celular atual guarda a tela inteira na memória sem esforço: no Órbita, o desenho é refeito de uma vez a cada quadro, e não linha por linha.</p>
+<p>Contamos como escolher um motor de jogo hoje em <a href="https://iluminarapps.com/artigos/unity-unreal-ou-godot-qual-motor-usar-para-fazer-jogos/">Unity, Unreal ou Godot: qual motor usar para fazer jogos?</a>. A Atari ficou famosa antes do console, com um jogo que nem processador tinha, como contamos em <a href="https://iluminarapps.com/artigos/pong-1972-a-fisica-do-quique-e-a-regra-que-a-quebrou/">Pong, 1972: a física do quique e a regra que a quebrou</a>. E para outro computador que fez muito com pouco, leia <a href="https://iluminarapps.com/artigos/o-computador-da-apollo-11-e-o-alarme-que-quase-cancelou-o-pouso/">O computador da Apollo 11 e o alarme que quase cancelou o pouso</a>: a memória de trabalho dele, de 4 KB, era 32 vezes a do Atari.</p>
+<h2>O que dá para aprender com isso</h2>
+<p>Limite não é só obstáculo: ele também obriga a ter boas ideias. Sem memória para a tela, os programadores do Atari aprenderam a desenhar no ritmo do feixe, contando ciclos. Sem espaço para um mapa, David Crane usou um único byte e uma conta de ou exclusivo para criar uma selva inteira. A mesma ideia de gerar conteúdo com uma regra, em vez de guardar tudo, continua viva em muitos jogos de hoje.</p>
+<p>Se quiser jogar com física de verdade, desenhada em código, o Órbita é <a href="https://play.google.com/store/apps/details?id=com.eduardo.orbita">grátis na Google Play</a>.</p>
+<h2>Fontes</h2>
+<ul><li>Wikipedia. "Atari 2600": nome VCS e troca de nome em 1982, lançamento em 1977, chegada ao Brasil em 1983, processador 6507 a 1,19 MHz, 128 bytes de memória, cartuchos de 2 KB e troca de bancos, <em>Combat</em>, <em>Adventure</em>, <em>E.T.</em> e a crise de 1983, fim da produção em 1992 e cerca de 30 milhões vendidos.</li><li>Wikipedia. "Television Interface Adaptor": Jay Miner, ausência de memória de tela, 192 linhas visíveis e 262 por quadro, fundo de 20 bits espelhado para 40, 2 jogadores, 2 mísseis e 1 bola, 128 cores, 160 pontos por linha.</li><li>Wikipedia. "Pitfall!": David Crane, Activision, setembro de 1982, 255 cenas, 32 tesouros, 20 minutos, cartucho de 4 KB, salas geradas por um contador de 8 bits em menos de 50 bytes.</li><li>Wikipedia. "Racing the Beam": livro de Nick Montfort e Ian Bogost (MIT Press, 2009).</li><li>evoniuk. "How Pitfall Builds its World" (evoniuk.github.io/posts/pitfall.html): a fórmula do LFSR nos dois sentidos, a sala inicial C4 e o significado de cada bit; também cita Warren Robinett como autor de <em>Adventure</em>.</li><li>Tempos das instruções do processador 6502 (família do 6507): de 2 a 7 ciclos.</li><li>Contas próprias: memória de uma tela, ciclos por linha, o LFSR refeito (período, inversa, tipos de chão e tesouros) e o tamanho do Órbita em cartuchos (APK e código GDScript medidos para o artigo da Apollo 11), num script curto guardado com os arquivos do artigo.</li><li>Foto: Atari 2600 por Evan Amos (domínio público), via Wikimedia Commons. Gráficos: nossos.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Órbita">
+      <img src="../../img/orbita-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Órbita</h2>
+        <p>Pilote um foguete com a física de verdade e descubra, voando, como as órbitas funcionam.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.orbita"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../orbita/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../lunar-lander-1969-rodamos-o-codigo-original/">Lunar Lander, 1969: rodamos o código original e achamos o pouso perfeito</a><span>1 de janeiro de 2027</span></li><li><a href="../por-que-a-lua-mostra-sempre-a-mesma-face/">Por que a Lua mostra sempre a mesma face</a><span>31 de dezembro de 2026</span></li><li><a href="../o-litio-da-bateria-do-seu-celular-por-que-ele-e-nao-outro-metal/">O lítio da bateria do seu celular: por que ele, e não outro metal</a><span>30 de dezembro de 2026</span></li><li><a href="../por-que-a-luz-do-laser-e-tao-diferente-da-luz-de-uma-lampada/">Por que a luz do laser é tão diferente da luz de uma lâmpada</a><span>29 de dezembro de 2026</span></li><li><a href="../o-computador-da-apollo-11-e-o-alarme-que-quase-cancelou-o-pouso/">O computador da Apollo 11 e o alarme que quase cancelou o pouso na Lua</a><span>28 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+<nav class="barra" aria-label="Seções"><a href="../../#jogos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4z"/><path d="M7 11.5v3M5.5 13h3"/><circle cx="16" cy="12.5" r=".6"/><circle cx="17.8" cy="14.3" r=".6"/></svg></span><span>Jogos</span></a><a href="../../#school"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span>School</span></a><a href="../../artigos/" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/></svg></span><span>Artigos</span></a><a href="../../sobre/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span>Sobre</span></a><a href="../../#apoie"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.2C1.6 7.4 4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3 0 5.4 2.9 4.2 6.3C19.5 15.4 12 20 12 20z"/></svg></span><span>Apoie</span></a></nav>
+</body>
+</html>

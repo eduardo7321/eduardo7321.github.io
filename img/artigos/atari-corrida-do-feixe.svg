@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="17">
+<title id="t">Correr atrás do feixe: como o Atari 2600 desenhava a tela</title>
+<desc id="d">À esquerda, uma tela de televisão com o caminho do feixe de elétrons, que desenha uma linha de cada vez, de cima para baixo: 262 linhas por quadro, 192 delas visíveis, 60 quadros por segundo. Cada linha dura o tempo de 76 ciclos do processador. À direita, dois quadrados: um pequenino com os 128 bytes de memória do console e um grande com os 30.720 bytes que seriam precisos para guardar uma tela inteira, 240 vezes mais.</desc>
+<rect width="1000" height="560" fill="#0b1020"/>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">Sem memória para guardar a tela, o programa desenha linha por linha</text>
+<rect x="46" y="76" width="468" height="358" rx="26" fill="#2a2f45"/>
+<rect x="60" y="90" width="440" height="330" rx="16" fill="#101830"/>
+<line x1="84" y1="110" x2="476" y2="110" stroke="#3a4a7a" stroke-width="2"/>
+<line x1="476" y1="110" x2="84" y2="129" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="129" x2="476" y2="129" stroke="#3a4a7a" stroke-width="2"/>
+<line x1="476" y1="129" x2="84" y2="149" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="149" x2="476" y2="149" stroke="#3a4a7a" stroke-width="2"/>
+<line x1="476" y1="149" x2="84" y2="168" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="168" x2="476" y2="168" stroke="#3a4a7a" stroke-width="2"/>
+<line x1="476" y1="168" x2="84" y2="187" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="187" x2="476" y2="187" stroke="#3a4a7a" stroke-width="2"/>
+<line x1="476" y1="187" x2="84" y2="207" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="207" x2="476" y2="207" stroke="#3a4a7a" stroke-width="2"/>
+<line x1="476" y1="207" x2="84" y2="226" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="226" x2="476" y2="226" stroke="#3a4a7a" stroke-width="2"/>
+<line x1="84" y1="226" x2="360" y2="226" stroke="#ff6b6b" stroke-width="4"/>
+<line x1="476" y1="226" x2="84" y2="245" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="245" x2="476" y2="245" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="245" x2="84" y2="265" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="265" x2="476" y2="265" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="265" x2="84" y2="284" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="284" x2="476" y2="284" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="284" x2="84" y2="303" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="303" x2="476" y2="303" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="303" x2="84" y2="323" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="323" x2="476" y2="323" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="323" x2="84" y2="342" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="342" x2="476" y2="342" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="342" x2="84" y2="361" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="361" x2="476" y2="361" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="361" x2="84" y2="381" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="381" x2="476" y2="381" stroke="#1e2848" stroke-width="2"/>
+<line x1="476" y1="381" x2="84" y2="400" stroke="#26315a" stroke-width="1" stroke-dasharray="4 5"/>
+<line x1="84" y1="400" x2="476" y2="400" stroke="#1e2848" stroke-width="2"/>
+<circle cx="360" cy="226" r="9" fill="#ffe08a"/>
+<text x="280.0" y="468" fill="#e8eeff" text-anchor="middle">262 linhas por quadro, 192 visíveis, 60 quadros por segundo</text>
+<text x="280.0" y="496" fill="#ff9b9b" text-anchor="middle">cada linha: 76 ciclos do processador, 63,7 microssegundos</text>
+<text x="280.0" y="524" fill="#9fb1d9" text-anchor="middle" font-size="15">o programa precisa preparar a próxima linha antes de o feixe chegar lá</text>
+<rect x="600" y="120" width="310" height="310" fill="none" stroke="#5aa0ff" stroke-width="3"/>
+<rect x="600" y="410.0" width="20.0" height="20.0" fill="#ffb347"/>
+<text x="612" y="370" fill="#ffb347" font-weight="700">128 bytes:</text>
+<text x="612" y="394" fill="#ffb347" font-weight="700">toda a memória do Atari</text>
+<text x="755.0" y="160" fill="#5aa0ff" text-anchor="middle" font-weight="700">30.720 bytes</text>
+<text x="755.0" y="186" fill="#9fb1d9" text-anchor="middle" font-size="15">para guardar uma tela de 160 × 192</text>
+<text x="755.0" y="210" fill="#9fb1d9" text-anchor="middle" font-size="15">pontos, 1 byte por ponto: 240 vezes mais</text>
+<text x="755.0" y="470" fill="#9fb1d9" text-anchor="middle" font-size="15">áreas na mesma escala</text>
+</svg>
