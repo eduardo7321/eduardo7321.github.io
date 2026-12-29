@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunar Lander, 1969: rodamos o código original e achamos o pouso perfeito | Iluminar Apps</title>
+<meta name="description" content="Um jogo de texto de 1969 que já tinha a equação do foguete. Refizemos o programa, conferimos a física e buscamos o pouso perfeito: sobram 117 libras.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="Lunar Lander, 1969: rodamos o código original e achamos o pouso perfeito | Iluminar Apps">
+<meta property="og:description" content="Um jogo de texto de 1969 que já tinha a equação do foguete. Refizemos o programa, conferimos a física e buscamos o pouso perfeito: sobram 117 libras.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/lunar-lander-1969-rodamos-o-codigo-original/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/lunar-lander-1969-rodamos-o-codigo-original/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-pt-16x9.jpg">
+<meta property="article:published_time" content="2027-01-01">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Lunar Lander, 1969: rodamos o código original e achamos o pouso perfeito",
+   "description": "Um jogo de texto de 1969 que já tinha a equação do foguete. Refizemos o programa, conferimos a física e buscamos o pouso perfeito: sobram 117 libras.",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/lunar-lander-1969-rodamos-o-codigo-original/",
+   "image": "https://iluminarapps.com/video/poster-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Lunar Lander, 1969: rodamos o código original e achamos o pouso perfeito",
+     "item": "https://iluminarapps.com/artigos/lunar-lander-1969-rodamos-o-codigo-original/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #120f2e; --fg: #ece9ff; --soft: #b3acd9; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+<style>
+  .barra { display: none; }
+  @media (max-width: 560px) {
+    .barra { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+             z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
+             padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
+  }
+  @media (max-width: 560px) {
+    .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
+               text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    .barra .ic { display: grid; place-items: center; width: 48px; height: 30px; border-radius: 999px; }
+    .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                 stroke-linecap: round; stroke-linejoin: round; }
+    .barra a[aria-current="page"] { color: #14213d; }
+    .barra a[aria-current="page"] .ic { background: #ffcf5a; }
+    .barra a:focus-visible { outline: 3px solid #ffcf5a; outline-offset: -3px; border-radius: 12px; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .top nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Órbita</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">História dos games</p>
+    <h1>Lunar Lander, 1969: rodamos o código original e achamos o pouso perfeito</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2027-01-01">1 de janeiro de 2027</time>.</p>
+    <div class="texto">
+<p>No outono de 1969, poucos meses depois de a Apollo 11 pousar na Lua, um estudante da escola de ensino médio de Lexington, nos Estados Unidos, escreveu um jogo sobre isso. Jim Storer usou o computador da escola, um PDP-8, e a linguagem FOCAL. O jogo não tinha tela nem gráfico: tudo saía impresso em papel, num teletipo, uma linha a cada 10 segundos de descida.</p>
+<p>Esse programa curto é o avô de todo jogo de pousar na Lua que veio depois, inclusive o fliperama da Atari de 1979. E ele escondia uma física surpreendentemente séria. Refizemos o código linha por linha em Python, conferimos o resultado com uma impressão original da época e usamos o computador para responder à pergunta que todo jogador fazia: <strong>dá para pousar perfeitamente, e com quanto combustível sobrando?</strong></p>
+<figure><img src="../../img/artigos/lunar-eagle-apollo11.jpg" alt="Módulo lunar Eagle da Apollo 11 em voo, fotografado de cima, com a Lua ao fundo" loading="lazy"><figcaption>O módulo Eagle da Apollo 11 em julho de 1969, o pouso que inspirou o jogo. Foto: NASA, domínio público, via Wikimedia Commons.</figcaption></figure>
+<h2>Um jogo jogado em papel</h2>
+<p>O PDP-8 era um minicomputador do tamanho de um armário, com memória de 4.096 palavras de 12 bits, dividida entre os alunos. A conversa com ele era por teletipo: uma máquina de escrever ligada ao computador, que imprimia as respostas num rolo de papel.</p>
+<figure><img src="../../img/artigos/lunar-pdp8i.jpg" alt="Um PDP-8/I em exposição: um armário alto com painéis de luzes e chaves e, à frente, um gabinete menor com o painel de controle" loading="lazy"><figcaption>Um PDP-8/I, da mesma família do computador em que o jogo foi escrito. Foto: Ray Swi-hymn, licença CC BY-SA 2.0, via Wikimedia Commons.</figcaption></figure>
+<p>O jogo começa com o módulo a <strong>120 milhas</strong> de altura (193 km), caindo a <strong>3.600 milhas por hora</strong> (5.794 km/h). A cada rodada, o jogador digita quanto combustível queimar por segundo, de 8 a 200 libras, ou zero. O computador calcula os 10 segundos seguintes e imprime uma nova linha: tempo, altitude, velocidade e combustível que sobrou. Uma partida inteira cabe numa folha.</p>
+<figure><img src="../../img/artigos/lunar-teletipo-asr33.jpg" alt="Um teletipo ASR-33 em exposição: uma máquina bege com teclado, rolo de papel em cima e uma leitora de fita perfurada ao lado" loading="lazy"><figcaption>Um teletipo ASR-33, o tipo de terminal usado com computadores como o PDP-8. Foto: Arnold Reinhold, licença CC BY-SA 3.0, via Wikimedia Commons.</figcaption></figure>
+<h2>A física que estava escondida no código</h2>
+<p>Abrindo o programa, os números são de verdade, só que em milhas e libras:</p>
+<div class="tabela"><table><thead><tr><th scope="col">No código</th><th scope="col">Valor</th><th scope="col">Em unidades do dia a dia</th></tr></thead><tbody><tr><td>altitude inicial</td><td>120 milhas</td><td>193 km</td></tr><tr><td>velocidade inicial</td><td>1 milha por segundo</td><td>5.794 km/h</td></tr><tr><td>massa total</td><td>32.500 libras</td><td>14,7 toneladas</td></tr><tr><td>combustível</td><td>16.000 libras</td><td>7,3 toneladas</td></tr><tr><td>gravidade da Lua</td><td>0,001 milha/s²</td><td>1,609 m/s² (a real é 1,62)</td></tr><tr><td>velocidade de saída dos gases</td><td>1,8 milha/s</td><td>2.897 m/s</td></tr></tbody></table></div>
+<p>A parte mais bonita é que o jogo leva em conta que <strong>o módulo fica mais leve</strong> conforme queima combustível. Com o mesmo motor, um foguete mais leve acelera mais: na queima máxima, a aceleração começa em 17,8 m/s² e chega a 35,1 m/s² com o tanque vazio. Isso é a <strong>equação do foguete</strong>, de Tsiolkovsky:</p>
+<div class="formula">Δ<var>v</var> = <var>v</var><sub>e</sub> · ln(<var>m</var><sub>0</sub> / <var>m</var><sub>1</sub>)</div>
+<p><em>Δv</em> é quanto a velocidade muda; <em>v</em>ₑ é a velocidade com que os gases saem do motor; <em>m</em>₀ é a massa antes da queima; <em>m</em>₁ é a massa depois; e <em>ln</em> é o logaritmo natural.</p>
+<p>Calcular um logaritmo num computador de 1969 era trabalhoso, e o FOCAL não precisava disso. Storer usou um atalho de matemática: a <strong>série de Taylor</strong>, que troca o logaritmo por uma soma de potências:</p>
+<div class="formula">−ln(1 − <var>Q</var>) ≈ <var>Q</var> + <var>Q</var><sup>2</sup>/2 + <var>Q</var><sup>3</sup>/3 + <var>Q</var><sup>4</sup>/4 + <var>Q</var><sup>5</sup>/5</div>
+<p><em>Q</em> é a fração da massa queimada naquele trecho. Medimos o erro desse atalho. Numa rodada de queima máxima, a fração chega a 0,12 e o erro relativo fica em <strong>4 milionésimos</strong>. Em trechos menores, ele cai a 15 casas decimais. Para um jogo impresso com duas casas depois da vírgula, a aproximação é perfeita.</p>
+<h2>Refazendo o programa</h2>
+<p>Para medir qualquer coisa, primeiro refizemos o jogo em Python, linha por linha do FOCAL, sem "melhorar" nada. Um detalhe pegou de surpresa: o FOCAL calcula <strong>divisão antes de multiplicação</strong>, e não da esquerda para a direita como a matemática da escola. Uma expressão como <code>M*G/Z*K</code> vira, no FOCAL, M·G dividido por (Z·K). Com essa regra, a nossa versão reproduz número por número uma impressão original de uma partida da época.</p>
+<h2>Três jeitos de jogar</h2>
+<p>Jogamos três partidas no código original e registramos a velocidade a cada rodada:</p>
+<figure><img src="../../img/artigos/lunar-velocidade-tres-partidas.svg" alt="Gráfico da velocidade de descida em três partidas. A verde cai devagar no começo, despenca depois de 60 segundos e chega a zero perto de 208 s. A laranja desce em linha quase reta, quase para e volta a acelerar quando o combustível acaba. A vermelha despenca entre 70 e 140 s e termina batendo a uns 500 mph" loading="lazy"><figcaption>Velocidades calculadas pelo código de 1969, refeito por nós. Os pontos marcam o fim de cada partida.</figcaption></figure>
+
+<div class="tabela"><table><thead><tr><th scope="col">Estratégia</th><th scope="col">Resultado</th><th scope="col">Velocidade no chão</th><th scope="col">Sobra</th></tr></thead><tbody><tr><td>queimar 76 lb/s do começo ao fim</td><td>o combustível acaba a 273 s, e o módulo cai</td><td>190 mph</td><td>0</td></tr><tr><td>esperar 70 s, frear no máximo por 70 s e parar</td><td>cratera de 143 pés de profundidade</td><td>516 mph</td><td>2.000 lb</td></tr><tr><td>esperar 60 s e frear forte até o fim, com ajustes</td><td><strong>PERFECT LANDING !-(LUCKY)</strong></td><td>0,99 mph</td><td>117 lb</td></tr></tbody></table></div>
+<p>Frear um pouco o tempo todo parece a estratégia cautelosa, mas não funciona: o combustível acaba antes do chão. E frear forte cedo demais também não serve, porque o módulo ainda está alto quando o jogador para. O motivo está na próxima conta.</p>
+<h2>O orçamento do pouso perfeito</h2>
+<p>Pela equação do foguete, o combustível do jogo consegue mudar a velocidade em 4.393 milhas por hora. Parece sobrar muito, porque o módulo começa a "só" 3.600 mph. Mas enquanto o motor trabalha, a gravidade da Lua continua puxando, e ela cobra por segundo: cada segundo de descida custa 3,6 mph de freada.</p>
+<figure><img src="../../img/artigos/lunar-orcamento-do-pouso.svg" alt="Barra horizontal dividida em três: 3.600 mph em azul para desfazer a velocidade inicial, 748 mph em laranja para vencer a gravidade durante 208 segundos e uma fatia fina verde de 46 mph que sobra" loading="lazy"><figcaption>Contas nossas para o pouso perfeito que achamos. As três partes somam os 4.393 mph do tanque.</figcaption></figure>
+<p>No pouso perfeito, a descida durou 208 segundos, e a gravidade cobrou 748 mph. Somando os 3.600 iniciais, sobram 46 mph, que é exatamente o que as 117 libras que restaram no tanque ainda poderiam fazer. A conta fecha.</p>
+<p>Quanto mais longa a descida, maior a fatia da gravidade. Por isso o melhor é <strong>cair livre no começo e frear forte o mais tarde possível</strong>. Os pilotos chamam esse tipo de freada, deixada para o último momento, de <em>suicide burn</em>.</p>
+<h2>A busca pelo pouso perfeito</h2>
+<p>Para achar a sequência de queimas, deixamos o computador tentar. Usamos uma busca chamada <strong>recozimento simulado</strong>: o programa parte de uma sequência qualquer, muda uma queima de cada vez, fica com as mudanças que melhoram o pouso e, de vez em quando, aceita uma pior para não ficar preso. Primeiro ele procura uma velocidade no chão abaixo de 1 mph, que é o limite do "pouso perfeito" no código. Depois tenta guardar o máximo de combustível. Esta é a melhor partida que ele achou, impressa como o teletipo imprimiria:</p>
+<figure><img src="../../img/artigos/lunar-impressao-pouso-perfeito.jpg" alt="Impressão de teletipo em papel amarelado com 21 linhas de tempo, altitude, velocidade e combustível; as queimas aparecem em vermelho, e no fim está escrito PERFECT LANDING !-(LUCKY)" loading="lazy"><figcaption>Partida achada pela nossa busca e jogada no código original refeito: pouso a 0,99 mph aos 207,79 segundos, com 116,57 libras de combustível sobrando.</figcaption></figure>
+<p>Repare como a margem é apertada: das 16.000 libras do tanque, sobram 117, menos de 1%. A busca achou muitos pousos bons, entre 2 e 10 mph, mas pouquíssimos abaixo de 1 mph. A própria mensagem do jogo sabia disso: "pouso perfeito (sorte)".</p>
+<p>As mensagens do final dependem só da velocidade no chão:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Velocidade</th><th scope="col">Mensagem do jogo</th></tr></thead><tbody><tr><td>até 1 mph</td><td>PERFECT LANDING !-(LUCKY)</td></tr><tr><td>até 10 mph</td><td>GOOD LANDING-(COULD BE BETTER)</td></tr><tr><td>até 22 mph</td><td>CONGRATULATIONS ON A POOR LANDING</td></tr><tr><td>até 40 mph</td><td>CRAFT DAMAGE. GOOD LUCK</td></tr><tr><td>até 60 mph</td><td>CRASH LANDING-YOU'VE 5 HRS OXYGEN</td></tr><tr><td>acima disso</td><td>não há sobreviventes, e o jogo calcula a profundidade da cratera</td></tr></tbody></table></div>
+<h2>Como o jogo se espalhou</h2>
+<p>Depois das férias de fim de ano, Storer deixou o programa na biblioteca do sistema com o nome <em>Rocket</em>. O professor dele mandou o jogo para o boletim dos usuários da DEC, a fabricante do PDP-8, e em 1970 ele entrou num livro de programas da empresa. David Ahl, que trabalhava na DEC, passou o jogo de FOCAL para BASIC, e ele apareceu no livro <em>101 BASIC Computer Games</em> (1973) e depois no <em>BASIC Computer Games</em> (1978). Ahl o chamou de "de longe o jogo de computador mais popular" daquela época.</p>
+<div class="tabela"><table><thead><tr><th scope="col">Ano</th><th scope="col">Passo</th></tr></thead><tbody><tr><td>1969</td><td>Jim Storer escreve o jogo em FOCAL, num PDP-8</td></tr><tr><td>1970</td><td>a DEC publica o jogo num livro de programas FOCAL</td></tr><tr><td>1973</td><td>ele entra no livro <em>101 BASIC Computer Games</em>, de David Ahl</td></tr><tr><td>1973</td><td><em>Moonlander</em>, de Jack Burness, leva a ideia para uma tela gráfica</td></tr><tr><td>1979</td><td>a Atari lança o fliperama <em>Lunar Lander</em>, com gráficos vetoriais</td></tr></tbody></table></div>
+<h2>E no Órbita?</h2>
+<p>O <a href="https://play.google.com/store/apps/details?id=com.eduardo.orbita">Órbita</a> é parente direto desse jogo: também é um foguete com a gravidade de verdade, e também tem a Lua como destino, no encontro (2.8), na ida e volta (3.3) e na órbita rasante (3.6). Mas há uma diferença que este artigo deixa clara. O jogo de 1969 faz o módulo ficar mais leve e acelerar mais conforme queima combustível. No Órbita, a aceleração do motor é <strong>constante</strong>, 25 m/s² do começo ao fim. É uma <strong>simplificação</strong> de jogo, anotada no próprio código: assim, segurar o botão por um segundo tem sempre o mesmo efeito, e o jogador consegue prever o resultado.</p>
+<p>O jeito de calcular também mudou. Storer resolvia cada rodada de 10 segundos de uma vez, com fórmulas e a série de Taylor. O Órbita avança a física em passos pequenos, com um método chamado Velocity Verlet, como contamos em <a href="https://iluminarapps.com/artigos/como-o-orbita-calcula-a-trajetoria-do-foguete/">Como o Órbita calcula a trajetória do foguete</a>. A ideia de que frear no momento certo economiza combustível aparece no jogo em <a href="https://iluminarapps.com/artigos/o-estagio-em-que-ninguem-conseguia-frear/">O estágio em que ninguém conseguia frear</a>.</p>
+<p>Para saber como era o computador que pousou a Apollo 11 de verdade, leia <a href="https://iluminarapps.com/artigos/o-computador-da-apollo-11-e-o-alarme-que-quase-cancelou-o-pouso/">O computador da Apollo 11 e o alarme que quase cancelou o pouso</a>. E para o jogo que, sete anos antes, já tinha gravidade numa tela, leia <a href="https://iluminarapps.com/artigos/spacewar-1962-o-primeiro-grande-jogo-de-computador-ja-tinha-gravidade/">Spacewar!, 1962: o primeiro grande jogo de computador já tinha gravidade</a>.</p>
+<h2>O que dá para aprender com isso</h2>
+<p>Um jogo de texto, escrito por um estudante do ensino médio, já tinha a equação do foguete, um atalho matemático preciso até a sexta casa e uma lição que vale para a NASA: a gravidade cobra por segundo, então quem demora gasta mais. Mais de 55 anos depois, o mesmo código roda igualzinho, e ainda dá para pousar com 117 libras de sobra, se você tiver sorte.</p>
+<p>Se quiser pilotar um foguete com a gravidade de verdade, o Órbita é <a href="https://play.google.com/store/apps/details?id=com.eduardo.orbita">grátis na Google Play</a>.</p>
+<h2>Fontes</h2>
+<ul><li>Wikipedia. "Lunar Lander (video game genre)": Jim Storer, Lexington High School, outono de 1969, FOCAL no PDP-8, rodadas de 10 segundos, <em>Rocket</em>, o boletim da DEC, o livro de 1970, David Ahl e os livros de BASIC, <em>Moonlander</em> de 1973 e o fliperama da Atari de 1979.</li><li>Wikipedia. "PDP-8": memória básica de 4.096 palavras de 12 bits.</li><li>Código FOCAL original de Jim Storer (1969) e uma impressão de partida da época, usados para conferir a nossa versão.</li><li>Medições próprias: o jogo refeito em Python, o erro da série de Taylor, as três partidas, o orçamento de velocidade e a busca pelo pouso perfeito (recozimento simulado), em scripts curtos guardados com os arquivos do artigo.</li><li>Dados do jogo: <code>SimConfig.gd</code> do Órbita (aceleração constante de 25 m/s², anotada como simplificação).</li><li>Fotos: módulo Eagle, NASA (domínio público); PDP-8/I por Ray Swi-hymn (CC BY-SA 2.0); teletipo ASR-33 por Arnold Reinhold (CC BY-SA 3.0); todas via Wikimedia Commons. Gráficos e impressão: nossos.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Órbita">
+      <img src="../../img/orbita-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Órbita</h2>
+        <p>Pilote um foguete com a física de verdade e descubra, voando, como as órbitas funcionam.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.orbita"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../orbita/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../por-que-a-lua-mostra-sempre-a-mesma-face/">Por que a Lua mostra sempre a mesma face</a><span>31 de dezembro de 2026</span></li><li><a href="../o-litio-da-bateria-do-seu-celular-por-que-ele-e-nao-outro-metal/">O lítio da bateria do seu celular: por que ele, e não outro metal</a><span>30 de dezembro de 2026</span></li><li><a href="../por-que-a-luz-do-laser-e-tao-diferente-da-luz-de-uma-lampada/">Por que a luz do laser é tão diferente da luz de uma lâmpada</a><span>29 de dezembro de 2026</span></li><li><a href="../o-computador-da-apollo-11-e-o-alarme-que-quase-cancelou-o-pouso/">O computador da Apollo 11 e o alarme que quase cancelou o pouso na Lua</a><span>28 de dezembro de 2026</span></li><li><a href="../por-que-plutao-deixou-de-ser-planeta/">Por que Plutão deixou de ser planeta</a><span>26 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+<nav class="barra" aria-label="Seções"><a href="../../#jogos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4z"/><path d="M7 11.5v3M5.5 13h3"/><circle cx="16" cy="12.5" r=".6"/><circle cx="17.8" cy="14.3" r=".6"/></svg></span><span>Jogos</span></a><a href="../../#school"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span>School</span></a><a href="../../artigos/" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/></svg></span><span>Artigos</span></a><a href="../../sobre/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span>Sobre</span></a><a href="../../#apoie"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.2C1.6 7.4 4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3 0 5.4 2.9 4.2 6.3C19.5 15.4 12 20 12 20z"/></svg></span><span>Apoie</span></a></nav>
+</body>
+</html>

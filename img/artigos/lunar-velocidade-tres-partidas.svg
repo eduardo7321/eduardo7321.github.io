@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="16">
+<title id="t">Velocidade do módulo em três partidas do jogo de 1969</title>
+<desc id="d">Três partidas jogadas no código original. Verde: espera 60 segundos caindo, depois freia quase no máximo e termina pousando a 0.99 milha por hora. Laranja: queima 76 libras por segundo o tempo todo, o combustível acaba a 273 segundos e o módulo cai a 190 milhas por hora. Vermelho: freia de 70 a 140 segundos e para, batendo a 516 milhas por hora.</desc>
+<rect width="1000" height="540" fill="#0b1020"/>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">Velocidade de descida em três partidas do código de 1969</text>
+<line x1="100" y1="440" x2="950" y2="440" stroke="#202a4d"/>
+<text x="88" y="445" fill="#9fb1d9" text-anchor="end" font-size="14">0</text>
+<line x1="100" y1="357" x2="950" y2="357" stroke="#202a4d"/>
+<text x="88" y="362" fill="#9fb1d9" text-anchor="end" font-size="14">1.000</text>
+<line x1="100" y1="273" x2="950" y2="273" stroke="#202a4d"/>
+<text x="88" y="278" fill="#9fb1d9" text-anchor="end" font-size="14">2.000</text>
+<line x1="100" y1="190" x2="950" y2="190" stroke="#202a4d"/>
+<text x="88" y="195" fill="#9fb1d9" text-anchor="end" font-size="14">3.000</text>
+<line x1="100" y1="107" x2="950" y2="107" stroke="#202a4d"/>
+<text x="88" y="112" fill="#9fb1d9" text-anchor="end" font-size="14">4.000</text>
+<text x="100" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">0</text>
+<text x="221" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">40</text>
+<text x="343" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">80</text>
+<text x="464" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">120</text>
+<text x="586" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">160</text>
+<text x="707" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">200</text>
+<text x="829" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">240</text>
+<text x="950" y="466" fill="#9fb1d9" text-anchor="middle" font-size="14">280</text>
+<text x="525" y="492" fill="#cfd8ff" text-anchor="middle">segundos de jogo (cada linha da impressão são 10 s)</text>
+<text x="30" y="265" fill="#cfd8ff" text-anchor="middle" transform="rotate(-90 30 265)">milhas por hora</text>
+<polyline points="100.0,140.0 130.4,137.0 160.7,134.0 191.1,131.0 221.4,128.0 251.8,125.0 282.1,122.0 312.5,153.3 342.9,185.8 373.2,218.5 403.6,257.5 433.9,254.5 464.3,295.4 494.6,339.1 525.0,358.0 555.4,380.1 585.7,404.5 616.1,426.1 646.4,423.1 676.8,439.6 707.1,439.2 730.8,439.9" fill="none" stroke="#7ee0a1" stroke-width="4"/>
+<circle cx="730.8" cy="439.9" r="7" fill="#7ee0a1"/>
+<line x1="470" y1="108" x2="500" y2="108" stroke="#7ee0a1" stroke-width="4"/>
+<text x="510" y="113" fill="#e8eeff" font-size="15">esperar 60 s e frear forte: pouso perfeito</text>
+<polyline points="100.0,140.0 130.4,149.8 160.7,159.9 191.1,170.3 221.4,181.0 251.8,192.1 282.1,203.6 312.5,215.5 342.9,227.8 373.2,240.6 403.6,253.8 433.9,267.6 464.3,281.9 494.6,296.7 525.0,312.2 555.4,328.3 585.7,345.1 616.1,362.6 646.4,381.0 676.8,400.3 707.1,420.5 737.5,441.7 929.0,424.1" fill="none" stroke="#ffb347" stroke-width="4"/>
+<circle cx="929.0" cy="424.1" r="7" fill="#ffb347"/>
+<line x1="470" y1="136" x2="500" y2="136" stroke="#ffb347" stroke-width="4"/>
+<text x="510" y="141" fill="#e8eeff" font-size="15">queimar 76 lb/s do começo ao fim: acaba o combustível</text>
+<polyline points="100.0,140.0 130.4,137.0 160.7,134.0 191.1,131.0 221.4,128.0 251.8,125.0 282.1,122.0 312.5,119.0 342.9,150.3 373.2,183.9 403.6,220.2 433.9,259.6 464.3,302.6 494.6,349.8 525.0,402.3 555.4,399.3 578.7,397.0" fill="none" stroke="#ff6b6b" stroke-width="4"/>
+<circle cx="578.7" cy="397.0" r="7" fill="#ff6b6b"/>
+<line x1="470" y1="164" x2="500" y2="164" stroke="#ff6b6b" stroke-width="4"/>
+<text x="510" y="169" fill="#e8eeff" font-size="15">frear cedo demais e parar de frear: cratera</text>
+</svg>
