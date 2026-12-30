@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="17">
+<title id="t">O que acontece dentro da bateria quando o celular está ligado</title>
+<desc id="d">À esquerda, camadas de grafite com íons de lítio guardados entre elas; à direita, camadas de óxido de cobalto. Ao usar o celular, cada átomo de lítio deixa um elétron no grafite e atravessa o líquido do meio como íon, até o óxido de cobalto. O elétron não pode atravessar o líquido: ele faz a volta por fora, pelo circuito do celular, e é essa corrente que alimenta o aparelho. Para carregar, o carregador força o caminho inverso.</desc>
+<rect width="1000" height="520" fill="#0b1020"/>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">Bateria de íons de lítio descarregando (usando o celular)</text>
+<path d="M 220 140 L 220 96 L 780 96 L 780 140" fill="none" stroke="#7ee2a8" stroke-width="5"/>
+<rect x="430" y="72" width="140" height="48" rx="10" fill="#1d2a4f" stroke="#7ee2a8" stroke-width="3"/>
+<text x="500" y="102" fill="#e8eeff" text-anchor="middle" font-weight="700">celular</text>
+<path d="M 300 86 L 318 96 L 300 106 Z" fill="#7ee2a8"/>
+<path d="M 640 86 L 658 96 L 640 106 Z" fill="#7ee2a8"/>
+<text x="360" y="88" fill="#7ee2a8" text-anchor="middle" font-size="15">elétrons</text>
+<rect x="120" y="140" width="200" height="300" rx="8" fill="#20242e" stroke="#6b7280" stroke-width="2"/>
+<rect x="680" y="140" width="200" height="300" rx="8" fill="#2a1f3a" stroke="#8b6bb0" stroke-width="2"/>
+<rect x="320" y="140" width="360" height="300" fill="#13203a"/>
+<line x1="500" y1="140" x2="500" y2="362" stroke="#5f6f99" stroke-dasharray="8 7" stroke-width="3"/>
+<rect x="135" y="165" width="170" height="10" fill="#4b5563"/>
+<rect x="695" y="165" width="170" height="10" fill="#7c5ea8"/>
+<rect x="135" y="213" width="170" height="10" fill="#4b5563"/>
+<rect x="695" y="213" width="170" height="10" fill="#7c5ea8"/>
+<rect x="135" y="261" width="170" height="10" fill="#4b5563"/>
+<rect x="695" y="261" width="170" height="10" fill="#7c5ea8"/>
+<rect x="135" y="309" width="170" height="10" fill="#4b5563"/>
+<rect x="695" y="309" width="170" height="10" fill="#7c5ea8"/>
+<rect x="135" y="357" width="170" height="10" fill="#4b5563"/>
+<rect x="695" y="357" width="170" height="10" fill="#7c5ea8"/>
+<rect x="135" y="405" width="170" height="10" fill="#4b5563"/>
+<rect x="695" y="405" width="170" height="10" fill="#7c5ea8"/>
+<circle cx="160" cy="190" r="9" fill="#ffb347"/>
+<circle cx="230" cy="238" r="9" fill="#ffb347"/>
+<circle cx="190" cy="286" r="9" fill="#ffb347"/>
+<circle cx="270" cy="334" r="9" fill="#ffb347"/>
+<circle cx="150" cy="382" r="9" fill="#ffb347"/>
+<circle cx="740" cy="190" r="9" fill="#ffb347"/>
+<circle cx="810" cy="286" r="9" fill="#ffb347"/>
+<circle cx="380" cy="250" r="9" fill="#ffb347"/><text x="392" y="242" fill="#ffb347" font-size="14">+</text>
+<circle cx="470" cy="300" r="9" fill="#ffb347"/><text x="482" y="292" fill="#ffb347" font-size="14">+</text>
+<circle cx="590" cy="230" r="9" fill="#ffb347"/><text x="602" y="222" fill="#ffb347" font-size="14">+</text>
+<path d="M 350 380 L 640 380" stroke="#ffb347" stroke-width="4"/><path d="M 640 370 L 660 380 L 640 390 Z" fill="#ffb347"/>
+<text x="500" y="410" fill="#ffb347" text-anchor="middle" font-size="15">íons de lítio atravessam o líquido</text>
+<text x="220" y="470" fill="#cfd8ff" text-anchor="middle" font-weight="700">grafite (−)</text>
+<text x="500" y="470" fill="#cfd8ff" text-anchor="middle" font-weight="700">eletrólito e separador</text>
+<text x="780" y="470" fill="#cfd8ff" text-anchor="middle" font-weight="700">óxido de cobalto (+)</text>
+<text x="500" y="502" fill="#9fb1d9" text-anchor="middle" font-size="15">Desenho nosso, simplificado. Os círculos laranja são lítio. Para carregar, o carregador força tudo no sentido contrário.</text>
+</svg>
