@@ -269,7 +269,7 @@ def pagina(lang):
         {"@type": "WebPage", "url": url(lang), "name": t["title"], "inLanguage": t["html_lang"],
          "about": {"@id": URL + "#org"}},
         {"@type": "Organization", "@id": URL + "#org", "name": "Iluminar Apps", "url": URL, "email": EMAIL,
-         "logo": URL + "img/marca-simbolo.png", "sameAs": ["https://www.instagram.com/iluminarapps/"]},
+         "logo": URL + "img/marca-simbolo.png"},
     ]}
     faz = "".join(f"<li><h3>{_e(n)}</h3><p>{_e(d)}</p></li>" for n, d in t["faz"])
     port = ""
@@ -339,7 +339,7 @@ def pagina(lang):
 <footer>
   <div class="wrap">
     <p>{_e(t["rodape"])}</p>
-    <p><a href="{inicio}">{_e(t["voltar"])}</a> · <a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+    <p><a href="{inicio}">{_e(t["voltar"])}</a> · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
   </div>
 </footer>
 </body>
