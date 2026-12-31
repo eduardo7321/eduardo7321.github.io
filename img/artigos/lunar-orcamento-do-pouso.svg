@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="16">
+<title id="t">Para onde vai a velocidade que o tanque pode tirar</title>
+<desc id="d">O combustível do jogo pode mudar a velocidade em 4.393 milhas por hora. No pouso perfeito. 3.600 servem para desfazer a velocidade inicial. 748 para vencer a gravidade durante 208 segundos e 46 ficam no tanque.</desc>
+<rect width="1000" height="330" fill="#0b1020"/>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">O orçamento do pouso perfeito: 4.393 mph de freada no tanque</text>
+<rect x="60.0" y="110" width="721.2" height="80" fill="#5aa0ff"/>
+<text x="420.6" y="158" fill="#0b1020" font-size="22" font-weight="700" text-anchor="middle">3.600 mph</text>
+<text x="420.6" y="225" fill="#cfd8ff" text-anchor="middle">a velocidade com que o jogo começa</text>
+<rect x="781.2" y="110" width="149.9" height="80" fill="#ffb347"/>
+<text x="856.1" y="158" fill="#0b1020" font-size="22" font-weight="700" text-anchor="middle">748 mph</text>
+<text x="856.1" y="225" fill="#cfd8ff" text-anchor="middle">a gravidade puxando por 208 s</text>
+<rect x="931.1" y="110" width="9.1" height="80" fill="#7ee0a1"/>
+<line x1="935.6" y1="106" x2="935.6" y2="84" stroke="#7ee0a1" stroke-width="2"/>
+<text x="941.6" y="80" fill="#7ee0a1" text-anchor="end" font-weight="700">sobra: 46 mph</text>
+<text x="500.0" y="300" fill="#9fb1d9" text-anchor="middle" font-size="15">Quanto mais tempo a descida leva, maior a fatia da gravidade. Por isso vale esperar e frear forte no fim.</text>
+</svg>
