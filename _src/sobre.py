@@ -190,8 +190,7 @@ def pagina(lang):
         {"@type": "AboutPage", "url": url(lang), "name": t["title"], "inLanguage": t["html_lang"],
          "about": {"@id": URL + "#org"}},
         {"@type": "Organization", "@id": URL + "#org", "name": "Iluminar Apps", "url": URL,
-         "logo": URL + "img/marca-simbolo.png", "founder": {"@id": URL + "#eduardo"},
-         "sameAs": ["https://www.instagram.com/iluminarapps/"]},
+         "logo": URL + "img/marca-simbolo.png", "founder": {"@id": URL + "#eduardo"}},
         {"@type": "Person", "@id": URL + "#eduardo", "name": "Eduardo Silva",
          "jobTitle": "Engenheiro de software" if lang == "pt" else "Software engineer",
          "sameAs": [LINKEDIN, LATTES]},
@@ -257,7 +256,7 @@ def pagina(lang):
 <footer>
   <div class="wrap">
     <p>{_e(t["rodape"])}</p>
-    <p><a href="{inicio}">{_e(t["voltar"])}</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+    <p><a href="{inicio}">{_e(t["voltar"])}</a></p>
   </div>
 </footer>
 </body>

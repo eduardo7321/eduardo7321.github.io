@@ -55,8 +55,7 @@ APPS = [
 
 def _dados_estruturados(lang):
     org = {"@type": "Organization", "@id": URL + "#org", "name": "Iluminar Apps", "url": URL,
-           "logo": URL + "img/marca-simbolo.png", "founder": {"@type": "Person", "name": "Eduardo Silva"},
-           "sameAs": ["https://www.instagram.com/iluminarapps/"]}
+           "logo": URL + "img/marca-simbolo.png", "founder": {"@type": "Person", "name": "Eduardo Silva"}}
     site = {"@type": "WebSite", "@id": URL + "#site", "name": "Iluminar Apps", "url": URL,
             "inLanguage": "pt-BR" if lang == "pt" else "en", "publisher": {"@id": URL + "#org"}}
     apps = [{"@type": "MobileApplication", "name": nome[lang], "operatingSystem": "Android",
