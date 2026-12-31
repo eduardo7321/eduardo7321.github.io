@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="tg dg" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="17">
+<title id="tg">Lua sem girar e Lua girando uma vez por volta</title>
+<desc id="dg">Dois desenhos da Lua em quatro pontos da órbita, com uma marca laranja numa das faces. À esquerda, a Lua não gira: a marca aponta sempre para a direita da página, e a Terra vê faces diferentes ao longo do mês. À direita, a Lua gira uma vez a cada volta: a marca aponta sempre para a Terra, que vê sempre a mesma face.</desc>
+<rect width="1000" height="520" fill="#0b1020"/>
+<text x="250" y="52" fill="#ffe08a" font-size="20" font-weight="700" text-anchor="middle">Se a Lua não girasse</text>
+<circle cx="250" cy="280" r="150" fill="none" stroke="#2a3866" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="250" cy="280" r="34" fill="#2f6fd0"/><text x="250" y="286" fill="#e8eeff" text-anchor="middle" font-size="14">Terra</text>
+<circle cx="400" cy="280" r="26" fill="#b8bcc8"/>
+<circle cx="420" cy="280" r="8" fill="#ffb347"/>
+<circle cx="250" cy="130" r="26" fill="#b8bcc8"/>
+<circle cx="270" cy="130" r="8" fill="#ffb347"/>
+<circle cx="100" cy="280" r="26" fill="#b8bcc8"/>
+<circle cx="120" cy="280" r="8" fill="#ffb347"/>
+<circle cx="250" cy="430" r="26" fill="#b8bcc8"/>
+<circle cx="270" cy="430" r="8" fill="#ffb347"/>
+<text x="250" y="480" fill="#cfd8ff" text-anchor="middle">a Terra veria faces diferentes</text>
+<text x="750" y="52" fill="#ffe08a" font-size="20" font-weight="700" text-anchor="middle">A Lua de verdade: uma volta por órbita</text>
+<circle cx="750" cy="280" r="150" fill="none" stroke="#2a3866" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="750" cy="280" r="34" fill="#2f6fd0"/><text x="750" y="286" fill="#e8eeff" text-anchor="middle" font-size="14">Terra</text>
+<circle cx="900" cy="280" r="26" fill="#b8bcc8"/>
+<circle cx="880" cy="280" r="8" fill="#ffb347"/>
+<circle cx="750" cy="130" r="26" fill="#b8bcc8"/>
+<circle cx="750" cy="150" r="8" fill="#ffb347"/>
+<circle cx="600" cy="280" r="26" fill="#b8bcc8"/>
+<circle cx="620" cy="280" r="8" fill="#ffb347"/>
+<circle cx="750" cy="430" r="26" fill="#b8bcc8"/>
+<circle cx="750" cy="410" r="8" fill="#ffb347"/>
+<text x="750" y="480" fill="#cfd8ff" text-anchor="middle">a marca aponta sempre para a Terra</text>
+</svg>
