@@ -155,10 +155,13 @@ class Site(unittest.TestCase):
             rodape = html[html.index("<footer"):html.index("</footer>")]
             self.assertNotIn("youtube.com", rodape, lang)
 
-    def test_rodape_tem_o_instagram(self):
-        for lang, html in (("pt", self.pt), ("en", self.en)):
-            rodape = html[html.index("<footer"):html.index("</footer>")]
-            self.assertIn('href="https://www.instagram.com/iluminarapps/"', rodape, lang)
+    def test_nenhuma_pagina_cita_o_instagram(self):
+        # a conta @iluminarapps foi desabilitada pelo Instagram em 30/12/2026: link quebrado nao fica no site
+        raiz = pathlib.Path(__file__).resolve().parent.parent
+        for f in raiz.rglob("*.html"):
+            if ".git" in f.parts or "_src" in f.parts:
+                continue
+            self.assertNotIn("instagram.com", f.read_text(encoding="utf-8").lower(), str(f))
 
     def test_iluminar_school(self):
         for lang, html in (("pt", self.pt), ("en", self.en)):
@@ -278,7 +281,7 @@ class Busca(unittest.TestCase):
                 self.assertEqual(a["offers"]["price"], "0")
                 self.assertNotIn("aggregateRating", a)   # nota inventada e proibida
             org = [n for n in ld["@graph"] if n["@type"] == "Organization"][0]
-            self.assertIn("https://www.instagram.com/iluminarapps/", org["sameAs"])
+            self.assertNotIn("sameAs", org)
 
     def test_descricao_cita_harpa_e_school(self):
         for html, curso in ((self.pt, "cursos"), (self.en, "courses")):

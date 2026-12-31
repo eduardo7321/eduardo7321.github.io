@@ -589,7 +589,7 @@ def pagina(lang, slug, rotulo_video, artigos=()):
 <footer>
   <div class="wrap">
     <p>{ui["rodape"]}</p>
-    <p><a href="{inicio}">{ui["voltar"]}</a> · <a href="{inicio}#fale">{ui["contato"]}</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+    <p><a href="{inicio}">{ui["voltar"]}</a> · <a href="{inicio}#fale">{ui["contato"]}</a></p>
   </div>
 </footer>
 </body>

@@ -1,5 +1,5 @@
 titulo: O lítio da bateria do seu celular: por que ele, e não outro metal
-descricao: Um grama de lítio guarda mais carga que qualquer outro metal e empurra os elétrons com mais força. As contas, a bateria por dentro e o que vem depois.
+descricao: O lítio junta muita carga por grama com a maior força para empurrar elétrons entre os metais. As contas, a bateria por dentro e o que vem depois.
 data: 2026-12-30
 app: laboratorio-periodico
 serie: Ciência dos jogos
@@ -41,6 +41,8 @@ Fizemos as duas contas para sete metais candidatos:
 ![Gráfico de pontos com a carga por grama no eixo horizontal e o potencial no vertical: o lítio fica sozinho no canto de cima à direita; o alumínio guarda muita carga mas com pouca tensão; potássio, cálcio e sódio têm tensão alta mas pouca carga; o zinco fica embaixo à esquerda](img/artigos/periodico-metais-da-bateria.svg "Contas nossas, com os valores da tabela. São números teóricos do metal puro, um jeito de comparar os candidatos, e não o desempenho de uma bateria pronta.")
 
 O gráfico mostra o porquê. O alumínio guarda bastante carga, porque cede três elétrons por átomo, mas empurra com pouca força. O potássio empurra quase tão forte quanto o lítio, mas é pesado. Só o lítio fica sozinho no canto de cima à direita: **muita carga por grama e muita força**.
+
+Uma ressalva honesta: o lítio não é o campeão de carga por grama em todos os metais. O **berílio**, o elemento 4, cede dois elétrons por átomo e chega a **5.948 mAh/g**. Mas ele empurra os elétrons com bem menos força (−1,85 V), é raro e é tóxico: respirar o pó de berílio causa uma doença grave nos pulmões. Por isso ele nem entra na lista de candidatos.
 
 ## A bateria por dentro
 
@@ -117,6 +119,7 @@ Se quiser conhecer os elementos jogando, o Laboratório Periódico é [grátis n
 - Wikipedia. "Lithium-ion battery": história (Whittingham, Goodenough, Yoshino, Sony em 1991, Nobel de 2019), tensão de 3,6 a 3,7 V, grafite e LiC₆ com 372 mAh/g, energia de 160 a 300 Wh/kg, eletrólito inflamável.
 - Wikipedia. "Sodium-ion battery": motivos para usar sódio, íon maior e mais lento, energia de 75 a 200 Wh/kg.
 - Potenciais padrão de redução: tabela do *CRC Handbook of Chemistry and Physics*, via Wikipedia, "Standard electrode potential (data page)".
+- Wikipedia. "Beryllium" e "Berylliosis": massa atômica 9,01, dois elétrons por átomo, toxicidade do pó.
 - The Nobel Prize. "The Nobel Prize in Chemistry 2019".
 - Dados do jogo: tabela periódica do Laboratório Periódico (lítio no grupo 1, massa 7,0, metal alcalino) e lista de heróis iniciais.
 - Contas próprias: carga por grama dos sete metais, energia da bateria de 5.000 mAh, lítio e grafite numa carga completa, num script curto guardado com os arquivos do artigo.

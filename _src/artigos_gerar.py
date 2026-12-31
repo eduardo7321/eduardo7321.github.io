@@ -200,7 +200,7 @@ def _rodape(raiz):
     return f"""<footer>
   <div class="wrap">
     <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
-    <p><a href="{raiz}">Todos os jogos e apps</a> · <a href="{raiz}artigos/">Artigos</a> · <a href="{raiz}#fale">Fale com a gente</a> · <a href="https://www.instagram.com/iluminarapps/" target="_blank" rel="noopener">Instagram</a></p>
+    <p><a href="{raiz}">Todos os jogos e apps</a> · <a href="{raiz}artigos/">Artigos</a> · <a href="{raiz}#fale">Fale com a gente</a></p>
   </div>
 </footer>"""
 
