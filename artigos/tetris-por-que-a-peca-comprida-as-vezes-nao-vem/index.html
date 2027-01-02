@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tetris: por que a peça comprida às vezes não vem | Iluminar Apps</title>
+<meta name="description" content="O Tetris tem 7 peças, e não 5 nem 18. E a peça comprida podia sumir por 20 jogadas até o sorteio mudar. Contamos as peças e medimos três sorteios.">
+<meta property="og:site_name" content="Iluminar Apps">
+<meta property="og:title" content="Tetris: por que a peça comprida às vezes não vem | Iluminar Apps">
+<meta property="og:description" content="O Tetris tem 7 peças, e não 5 nem 18. E a peça comprida podia sumir por 20 jogadas até o sorteio mudar. Contamos as peças e medimos três sorteios.">
+<meta property="og:url" content="https://iluminarapps.com/artigos/tetris-por-que-a-peca-comprida-as-vezes-nao-vem/">
+<link rel="canonical" href="https://iluminarapps.com/artigos/tetris-por-que-a-peca-comprida-as-vezes-nao-vem/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://iluminarapps.com/video/poster-periodico-pt-16x9.jpg">
+<meta property="article:published_time" content="2027-01-03">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Tetris: por que a peça comprida às vezes não vem",
+   "description": "O Tetris tem 7 peças, e não 5 nem 18. E a peça comprida podia sumir por 20 jogadas até o sorteio mudar. Contamos as peças e medimos três sorteios.",
+   "datePublished": "2027-01-03",
+   "dateModified": "2027-01-03",
+   "inLanguage": "pt-BR",
+   "mainEntityOfPage": "https://iluminarapps.com/artigos/tetris-por-que-a-peca-comprida-as-vezes-nao-vem/",
+   "image": "https://iluminarapps.com/video/poster-periodico-pt-16x9.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Eduardo Silva",
+    "url": "https://iluminarapps.com/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://iluminarapps.com/#org",
+    "name": "Iluminar Apps",
+    "url": "https://iluminarapps.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://iluminarapps.com/img/marca-simbolo.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Iluminar Apps",
+     "item": "https://iluminarapps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artigos",
+     "item": "https://iluminarapps.com/artigos/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Tetris: por que a peça comprida às vezes não vem",
+     "item": "https://iluminarapps.com/artigos/tetris-por-que-a-peca-comprida-as-vezes-nao-vem/"
+    }
+   ]
+  }
+ ]
+}</script>
+<link rel="icon" href="../../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f6f8fc; --ink: #14213d; --ink-soft: #4a5875; --line: #d9e0ec; --gold: #ffcf5a;
+          --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--body); }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+  .brand img { width: 40px; height: 40px; border-radius: 50%; }
+  .lang { display: flex; gap: 4px; font-size: 0.95rem; font-weight: 700; }
+  .lang a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--ink-soft); }
+  .lang a[aria-current] { background: var(--ink); color: #fff; }
+  .trilha { font-size: 0.95rem; color: var(--ink-soft); padding-bottom: 14px; }
+  .trilha a { color: var(--ink-soft); }
+  .hero { background: var(--bg); color: var(--fg); padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-icone { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); font-weight: 800; letter-spacing: -0.015em; }
+  .hero .tag { font-size: 1.2rem; margin: 16px 0 0; }
+  .hero .intro p { color: var(--soft); margin: 14px 0 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-gold { background: var(--gold); color: #1d1500; }
+  .btn-gold:hover { background: #ffd977; }
+  .btn-line { border: 2px solid currentColor; padding: 12px 20px; }
+  video { display: block; width: 100%; height: auto; background: #000; border-radius: 18px; }
+  .corpo { max-width: 780px; padding-top: 56px; padding-bottom: 40px; }
+  .corpo h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; margin: 44px 0 12px; }
+  .corpo h2:first-child { margin-top: 0; }
+  .corpo p { color: var(--ink-soft); }
+  .lista { margin: 0; padding: 0; list-style: none; }
+  .lista li { padding: 10px 0 10px 30px; position: relative; border-top: 1px solid var(--line); color: var(--ink-soft); }
+  .lista li::before { content: ""; position: absolute; left: 4px; top: 21px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+  .telas { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 0; }
+  .telas img { flex: 0 0 auto; scroll-snap-align: start; border-radius: 14px; border: 1px solid var(--line); }
+  .telas.retrato img { width: 200px; }
+  .telas.paisagem img { width: 340px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; color: var(--ink-soft); }
+  .outros { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 0; list-style: none; }
+  .outros a { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: #fff; text-decoration: none; font-weight: 700; height: 100%; }
+  .outros a:hover { border-color: var(--ink); }
+  .outros img { width: 48px; height: 48px; border-radius: 12px; }
+  footer { background: var(--ink); color: #cfd7e6; padding: 40px 0; margin-top: 64px; font-size: 0.98rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; justify-content: space-between; }
+  footer a { color: #fff; }
+  footer p { margin: 0; }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .outros { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .hero { padding: 36px 0 44px; }
+    .telas.retrato img { width: 160px; }
+    .telas.paisagem img { width: 270px; }
+    dl { grid-template-columns: 1fr; gap: 2px; }
+    dd { margin-bottom: 10px; }
+  }
+
+  .artigo { max-width: 720px; padding-top: 40px; }
+  .serie { font-weight: 700; color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+  .artigo h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); font-weight: 800; letter-spacing: -0.015em; }
+  .assinatura { color: var(--ink-soft); margin: 16px 0 0; font-size: 0.98rem; }
+  .texto { margin-top: 28px; }
+  .texto p, .texto li { color: #2b3856; }
+  .texto h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); font-weight: 800; margin: 44px 0 6px; }
+  .texto ul { padding-left: 22px; }
+  .texto li { margin: 6px 0; }
+  .texto strong { color: var(--ink); }
+  .texto code { font-size: 0.88em; background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; }
+  .tabela { overflow-x: auto; margin: 22px 0; }
+  .texto figure { margin: 28px 0; }
+  .texto figure img { margin: 0 auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  .texto figcaption { margin-top: 10px; font-size: 0.95rem; color: var(--ink-soft); line-height: 1.5; }
+  .formula { margin: 18px 0; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--bg); border-radius: 10px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.4rem; overflow-x: auto; white-space: nowrap; color: var(--ink); }
+  .formula var { font-style: italic; }
+  .formula sub, .formula sup { font-size: 0.7em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.98rem; background: #fff; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-family: var(--display); font-weight: 600; background: var(--ink); color: #fff; }
+  td:not(:first-child), th:not(:first-child) { font-variant-numeric: tabular-nums; }
+  .chamada { display: grid; grid-template-columns: 72px 1fr; gap: 18px; align-items: center; margin: 48px 0 0; padding: 24px; border-radius: 18px; background: var(--bg); color: var(--fg); }
+  .chamada img { width: 72px; height: 72px; border-radius: 16px; }
+  .chamada h2 { font-size: 1.35rem; font-weight: 800; }
+  .chamada p { margin: 4px 0 14px; color: var(--soft); }
+  .chamada .links { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+  .mais-artigos { list-style: none; padding: 0; margin: 0; }
+  .mais-artigos li { border-top: 1px solid var(--line); padding: 14px 0; }
+  .mais-artigos a { font-weight: 700; text-decoration: none; }
+  .mais-artigos a:hover { text-decoration: underline; }
+  .mais-artigos span { display: block; color: var(--ink-soft); font-size: 0.95rem; }
+  .indice { max-width: 760px; padding-top: 40px; }
+  .indice h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 800; }
+  .indice > p { color: var(--ink-soft); font-size: 1.1rem; max-width: 56ch; }
+  .lista-artigos { list-style: none; padding: 0; margin: 32px 0 0; }
+  .lista-artigos li { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .lista-artigos img { width: 56px; height: 56px; border-radius: 14px; }
+  .lista-artigos h2 { font-size: 1.3rem; font-weight: 800; }
+  .lista-artigos h2 a { text-decoration: none; }
+  .lista-artigos h2 a:hover { text-decoration: underline; }
+  .lista-artigos p { margin: 6px 0 0; color: var(--ink-soft); }
+  .lista-artigos .quando { font-size: 0.92rem; margin: 0 0 4px; }
+  @media (max-width: 560px) { .chamada { grid-template-columns: 1fr; } .lista-artigos li { grid-template-columns: 1fr; gap: 8px; } }
+  :root { --bg: #0e2a28; --fg: #e6f6f2; --soft: #9cc7bd; }
+  .mais-h { font-size: 1.4rem; font-weight: 800; margin: 56px 0 10px; }
+</style>
+<style>
+  .barra { display: none; }
+  @media (max-width: 560px) {
+    .barra { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0;
+             z-index: 50; background: #ffffff; border-top: 1px solid #d9e0ec;
+             padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 18px rgba(20, 33, 61, 0.08); }
+  }
+  @media (max-width: 560px) {
+    .barra a { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; justify-content: center;
+               text-decoration: none; color: #4a5875; font: 700 12px/1.2 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    .barra .ic { display: grid; place-items: center; width: 48px; height: 30px; border-radius: 999px; }
+    .barra svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8;
+                 stroke-linecap: round; stroke-linejoin: round; }
+    .barra a[aria-current="page"] { color: #14213d; }
+    .barra a[aria-current="page"] .ic { background: #ffcf5a; }
+    .barra a:focus-visible { outline: 3px solid #ffcf5a; outline-offset: -3px; border-radius: 12px; }
+    body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+    .top nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="../../"><img src="../../img/marca-simbolo.png" alt="">Iluminar Apps</a>
+  </div>
+  <nav class="wrap trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Artigos</a> › Laboratório Periódico</nav>
+</header>
+<main>
+  <article class="wrap artigo">
+    <p class="serie">História dos games</p>
+    <h1>Tetris: por que a peça comprida às vezes não vem</h1>
+    <p class="assinatura">Por Eduardo Silva, criador dos jogos da Iluminar Apps. <time datetime="2027-01-03">3 de janeiro de 2027</time>.</p>
+    <div class="texto">
+<p>Todo mundo que já jogou Tetris conhece a cena: o buraco fundo e estreito está pronto, esperando a peça comprida, e ela não vem. Vem um quadrado, depois um S, depois outro quadrado. Parece perseguição, mas é só o sorteio. E o sorteio mudou ao longo da história do jogo justamente por causa dessa peça.</p>
+<p>Neste artigo contamos por que o Tetris tem exatamente <strong>7 peças</strong>, simulamos <strong>três jeitos de sortear</strong> a próxima peça (2 milhões de peças em cada um) e medimos quanto tempo a peça comprida pode demorar em cada jeito.</p>
+<h2>Um jogo feito com colchetes</h2>
+<p>O Tetris foi criado por <strong>Alexey Pajitnov</strong>, um engenheiro de software soviético, nas horas vagas do trabalho no <strong>Centro de Computação Dorodnitsyn</strong>, da Academia de Ciências, em Moscou, em meados dos anos 1980. Segundo a Wikipedia, a primeira versão ficou pronta em cerca de <strong>três semanas</strong>.</p>
+<p>O computador era um <strong>Elektronika 60</strong>, uma cópia soviética do PDP-11 americano, programado na linguagem Pascal. Ele não tinha tela gráfica: só mostrava letras e símbolos. Por isso Pajitnov desenhou as peças com <strong>colchetes e espaços</strong>, cada quadradinho feito de um par de caracteres como <code>[]</code>.</p>
+<figure><img src="../../img/artigos/tetris-elektronika-60.jpg" alt="Um computador bege e preto, do tamanho de uma maleta deitada, com o nome Электроника 60М escrito em vermelho na frente" loading="lazy"><figcaption>Um Elektronika 60M, versão do computador em que o Tetris nasceu. Foto: Sergei Frolov, coleção Soviet Calculators, licença CC BY-SA 3.0, via Wikimedia Commons.</figcaption></figure>
+<p>A ideia veio de um brinquedo. Pajitnov tinha comprado um quebra-cabeça de <strong>pentaminós</strong>, peças formadas por cinco quadrados, e brincava com ele no escritório. Achou as 12 formas complicadas demais para um jogo rápido e reduziu a ideia para peças de quatro quadrados. O nome junta <strong>"tetra"</strong>, que quer dizer quatro em grego, com <strong>tênis</strong>, o esporte preferido dele.</p>
+<figure><img src="../../img/artigos/tetris-pajitnov.jpg" alt="Alexey Pajitnov, de cabelo e barba grisalhos, sorrindo" loading="lazy"><figcaption>Alexey Pajitnov na Game Developers Conference de 2024. Foto: Official GDC, licença CC BY 2.0, via Wikimedia Commons.</figcaption></figure>
+<h2>Por que são 7 peças</h2>
+<p>Uma peça de Tetris é um <strong>tetraminó</strong>: quatro quadrados iguais, colados lado com lado. Quantos existem? Depende do que se conta como "a mesma peça".</p>
+<ul><li>Se girar e virar do avesso (como espelho) valem, só existem <strong>5 formas</strong>.</li><li>Se só girar vale, as formas espelhadas passam a ser peças diferentes: o S e o Z são espelho um do outro, e o J e o L também. Aí são <strong>7</strong>.</li></ul>
+<p>No Tetris a peça gira, mas nunca vira do avesso. Por isso o jogo tem 7 peças: I, O, T, S, Z, J e L.</p>
+<figure><img src="../../img/artigos/tetris-as-7-pecas.svg" alt="As sete peças do Tetris em cores: I azul-claro, O amarela, T roxa, S verde, Z vermelha, J azul e L laranja" loading="lazy"><figcaption>Desenho e contagem nossos.</figcaption></figure>
+<p>Para ter certeza, escrevemos um programa que monta todas as peças possíveis, quadrado por quadrado, e descarta as repetidas. Ele confirma a conta:</p>
+<div class="tabela"><table><thead><tr><th scope="col">Quadrados por peça</th><th scope="col">Sem contar giro nem espelho</th><th scope="col">Girar vale, espelho não (como no Tetris)</th><th scope="col">Girar e espelhar valem</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>2</td><td>1</td><td>1</td></tr><tr><td>3</td><td>6</td><td>2</td><td>2</td></tr><tr><td>4</td><td>19</td><td><strong>7</strong></td><td>5</td></tr><tr><td>5</td><td>63</td><td>18</td><td><strong>12</strong></td></tr></tbody></table></div>
+<p>Os <strong>12 pentaminós</strong> do quebra-cabeça de Pajitnov estão na última linha. Se o jogo tivesse usado cinco quadrados, como no brinquedo, seriam <strong>18 peças</strong> diferentes caindo, muitas delas difíceis de encaixar. Com quatro, são só sete.</p>
+<h2>Sorteio 1: totalmente ao acaso</h2>
+<p>O jeito mais simples de escolher a próxima peça é sortear uma das sete, sempre com a mesma chance, <strong>1 em 7</strong>, como num dado de sete faces. Era mais ou menos o que faziam as primeiras versões.</p>
+<p>O problema é que o acaso de verdade não tem memória. A chance de a próxima peça não ser a comprida é 6 em 7. A chance de <strong>n</strong> peças seguidas sem nenhuma comprida é essa fração multiplicada por ela mesma <strong>n</strong> vezes:</p>
+<div class="formula"><var>P</var>(<var>n</var> peças sem a I) = (6/7)<sup>n</sup></div>
+<p>Para 20 peças, a conta dá <strong>4,6%</strong>. Numa partida longa, com centenas de peças, uma seca de 20 jogadas sem a peça comprida não é azar raro: acontece. A nossa simulação, com 2 milhões de peças, chegou a uma seca de <strong>80 peças</strong>. O mesmo acaso também repete a peça anterior em 1 de cada 7 vezes, e às vezes três ou quatro iguais seguidas.</p>
+<h2>Sorteio 2: o Tetris do NES, de 1989</h2>
+<p>A versão da Nintendo para o NES, de 1989, tentou amenizar as repetições. Segundo a descrição do código no site tetris.wiki, o jogo sorteia um número de 0 a 7. Os números de 0 a 6 são as peças, e o 7 é um número "falso". Se sair o 7, ou a mesma peça da vez anterior, o jogo sorteia <strong>de novo</strong>, agora de 0 a 6, e aceita o que vier.</p>
+<p>Com essa regra, as chances mudam:</p>
+<div class="formula">repetir a anterior: 2/8 × 1/7 = 1/28 ≈ 3,6%</div>
+
+<div class="formula">cada uma das outras: 1/8 + 1/28 = 9/56 ≈ 16,1%</div>
+<p>A repetição caiu de 14,3% para 3,6%, e a nossa simulação confirma: <strong>3,58%</strong>. Mas a seca da peça comprida quase não melhorou. O segundo sorteio não tem memória nenhuma, e a peça I continua podendo sumir: <strong>3,5%</strong> das esperas chegaram a 20 peças, e a maior passou de <strong>79</strong>.</p>
+<h2>Sorteio 3: o saco de 7</h2>
+<p>Os Tetris modernos usam outra ideia, chamada de <strong>saco de 7</strong> (em inglês, <em>7-bag</em>). Segundo o tetris.wiki, ela foi criada para o jogo <em>The New Tetris</em>, do Nintendo 64, e depois virou regra nos jogos oficiais da marca.</p>
+<p>Funciona como tirar peças de um saco. Coloque as 7 peças dentro, embaralhe e tire uma por uma. Quando o saco esvaziar, encha de novo com as 7 e embaralhe outra vez. Assim, a cada 7 peças, cada uma aparece exatamente uma vez.</p>
+<p>Com o saco, a pior seca possível é fácil de calcular: a peça I sai <strong>primeiro</strong> num saco e <strong>por último</strong> no saco seguinte. Entre as duas ficam as outras 6 de um saco e as outras 6 do outro: <strong>12 peças</strong>, nunca mais que isso. A simulação bate: nos 2 milhões de peças, a maior espera foi exatamente <strong>12</strong>. A repetição também ficou rara, cerca de <strong>2%</strong>: só acontece quando a última peça de um saco é a primeira do próximo.</p>
+<figure><img src="../../img/artigos/tetris-espera-da-peca-i.svg" alt="Gráfico de linhas: a porcentagem de esperas pela peça I que chegam a cada tamanho; as curvas do acaso e do NES descem devagar e passam de 20 peças, e a do saco de 7 chega a zero em 13" loading="lazy"><figcaption>Simulação nossa, com 2 milhões de peças em cada sorteio.</figcaption></figure>
+<p>O gráfico resume a diferença. Nos três sorteios a espera <strong>média</strong> é a mesma, 6 peças entre uma I e a próxima. O que muda é o pior caso. O acaso e o NES deixam a curva escorrer para a direita, e o saco de 7 corta a curva em 12.</p>
+<div class="tabela"><table><thead><tr><th scope="col">Sorteio</th><th scope="col">Repete a peça anterior</th><th scope="col">Esperas de 20 peças ou mais</th><th scope="col">Maior espera medida</th></tr></thead><tbody><tr><td>Ao acaso</td><td>14,3%</td><td>4,6%</td><td>80 peças</td></tr><tr><td>Tetris do NES (1989)</td><td>3,6%</td><td>3,5%</td><td>79 peças</td></tr><tr><td>Saco de 7</td><td>2,0%</td><td>nenhuma</td><td>12 peças</td></tr></tbody></table></div>
+<p>O saco não é perfeito para todo mundo. Como ele garante que todas as peças apareçam, o jogador experiente consegue prever parte do que vem e planejar. Para quem joga competição, isso é uma vantagem. Para quem gostava da surpresa, é uma perda.</p>
+<h2>O Tetris no bolso</h2>
+<p>O Tetris saiu da União Soviética e se espalhou por vários computadores e consoles. A versão que mais o popularizou foi a do <strong>Game Boy</strong>, lançada em 1989 no Japão e nos Estados Unidos. Segundo a Wikipedia, ela passou de <strong>35 milhões de cópias</strong> vendidas.</p>
+<figure><img src="../../img/artigos/tetris-game-boy.jpg" alt="A parte de cima de um Game Boy original, cinza, com a tela verde e o nome Nintendo GAME BOY" loading="lazy"><figcaption>A parte de cima do Game Boy original, de 1989. Foto: Evan Amos, domínio público, via Wikimedia Commons.</figcaption></figure>
+<p>O Tetris pertence à mesma linhagem de jogos pequenos, feitos com pouquíssima memória, que contamos em <a href="https://iluminarapps.com/artigos/atari-2600-um-console-com-128-bytes-de-memoria/">Atari 2600: um console com 128 bytes de memória</a> e em <a href="https://iluminarapps.com/artigos/lunar-lander-1969-rodamos-o-codigo-original/">Lunar Lander, 1969: rodamos o código original</a>.</p>
+<h2>No Laboratório Periódico</h2>
+<p>O saco de 7 é um caso de um problema clássico da programação: <strong>embaralhar uma lista</strong> de modo que todas as ordens tenham a mesma chance. O método mais usado tem nome, <strong>Fisher-Yates</strong>: anda da última posição para a primeira e troca cada item com outro, sorteado entre os que ainda não foram fixados.</p>
+<p>O <a href="https://play.google.com/store/apps/details?id=com.eduardo.laboratorioperiodico">Laboratório Periódico</a> usa exatamente esse método no <strong>Duelo de Cartas</strong>. No começo de cada partida, o jogo embaralha as <strong>118 cartas</strong> da tabela periódica com Fisher-Yates e dá 10 para você e 10 para o computador. É o mesmo algoritmo, aplicado a um saco de 118 elementos químicos em vez de 7 peças. As cartas vêm da mesma tabela de dados com fontes que o jogo usa para tudo, como contamos em <a href="https://iluminarapps.com/artigos/a-tabela-periodica-virou-a-tela-de-escolha-do-time/">A tabela periódica virou a tela de escolha do time</a>.</p>
+<h2>O que dá para aprender com isso</h2>
+<p>"Aleatório" não quer dizer "justo". O acaso de verdade produz secas longas e repetições, e as pessoas sentem isso como injustiça. Os criadores de jogos aprenderam a escolher <strong>que tipo</strong> de aleatório querem: o do NES reduz as repetições, e o saco de 7 limita o pior caso, sem mudar a média. As três regras cabem em poucas linhas de código, e a diferença entre elas só aparece quando se mede.</p>
+<p>Se quiser ver o Fisher-Yates embaralhando elementos químicos, o Laboratório Periódico é <a href="https://play.google.com/store/apps/details?id=com.eduardo.laboratorioperiodico">grátis na Google Play</a>.</p>
+<h2>Fontes</h2>
+<ul><li>Wikipedia. "Tetris": Alexey Pajitnov, Centro de Computação Dorodnitsyn, Elektronika 60 (cópia do PDP-11), Pascal, peças desenhadas com colchetes e espaços, primeira versão em cerca de três semanas, inspiração nos pentaminós, origem do nome.</li><li>Wikipedia. "Tetris (Game Boy video game)": lançamento em 1989 e mais de 35 milhões de cópias vendidas.</li><li>Tetris Wiki. "Tetris (NES, Nintendo)": a regra de sorteio com o segundo lance.</li><li>Tetris Wiki. "Random Generator": o saco de 7, criado para <em>The New Tetris</em>, e o limite de 12 peças entre duas peças I.</li><li>Código do jogo: Duelo de Cartas do Laboratório Periódico (embaralhamento Fisher-Yates das 118 cartas, 10 para cada lado).</li><li>Contas próprias: contagem dos poliominós de 1 a 5 quadrados e simulação dos três sorteios com 2 milhões de peças cada, num script curto guardado com os arquivos do artigo.</li><li>Fotos: Elektronika 60M por Sergei Frolov (CC BY-SA 3.0); Alexey Pajitnov por Official GDC (CC BY 2.0); Game Boy por Evan Amos (domínio público); todas via Wikimedia Commons. Gráficos: nossos.</li></ul>
+    </div>
+    <aside class="chamada" aria-label="Jogue o Laboratório Periódico">
+      <img src="../../img/periodico-icone.png" alt="" width="192" height="192">
+      <div>
+        <h2>Laboratório Periódico</h2>
+        <p>Um RPG de química em que os heróis são elementos da tabela periódica.</p>
+        <div class="links">
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.eduardo.laboratorioperiodico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>Baixar grátis na Google Play</a>
+          <a href="../../laboratorio-periodico/">Conheça o jogo</a>
+        </div>
+      </div>
+    </aside>
+    <h2 class="mais-h">Mais artigos</h2><ul class="mais-artigos"><li><a href="../atari-2600-um-console-com-128-bytes-de-memoria/">Atari 2600: um console com 128 bytes de memória</a><span>2 de janeiro de 2027</span></li><li><a href="../lunar-lander-1969-rodamos-o-codigo-original/">Lunar Lander, 1969: rodamos o código original e achamos o pouso perfeito</a><span>1 de janeiro de 2027</span></li><li><a href="../por-que-a-lua-mostra-sempre-a-mesma-face/">Por que a Lua mostra sempre a mesma face</a><span>31 de dezembro de 2026</span></li><li><a href="../o-litio-da-bateria-do-seu-celular-por-que-ele-e-nao-outro-metal/">O lítio da bateria do seu celular: por que ele, e não outro metal</a><span>30 de dezembro de 2026</span></li><li><a href="../por-que-a-luz-do-laser-e-tao-diferente-da-luz-de-uma-lampada/">Por que a luz do laser é tão diferente da luz de uma lâmpada</a><span>29 de dezembro de 2026</span></li></ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Jogos para aprender, feitos no Brasil por Eduardo Silva.</p>
+    <p><a href="../../">Todos os jogos e apps</a> · <a href="../../artigos/">Artigos</a> · <a href="../../#fale">Fale com a gente</a></p>
+  </div>
+</footer>
+<nav class="barra" aria-label="Seções"><a href="../../#jogos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-1a4 4 0 0 1 4-4z"/><path d="M7 11.5v3M5.5 13h3"/><circle cx="16" cy="12.5" r=".6"/><circle cx="17.8" cy="14.3" r=".6"/></svg></span><span>Jogos</span></a><a href="../../#school"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span>School</span></a><a href="../../artigos/" aria-current="page"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 12h7M9 15.5h7M9 9h3"/></svg></span><span>Artigos</span></a><a href="../../sobre/"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg></span><span>Sobre</span></a><a href="../../#apoie"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.2C1.6 7.4 4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3 0 5.4 2.9 4.2 6.3C19.5 15.4 12 20 12 20z"/></svg></span><span>Apoie</span></a></nav>
+</body>
+</html>
