@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="17">
+<title id="t">Para onde vai a luz que sai das gotas</title>
+<desc id="d">Histograma de um milhão de raios de luz verde que atravessam gotas de chuva. Eixo horizontal: o ângulo de saída, contado do ponto oposto ao Sol, de 0 a 60 graus. Os raios com uma reflexão se espalham de 0 a 42 graus, com um pico alto logo antes de 42: é o arco-íris primário. Os raios com duas reflexões só aparecem a partir de 51 graus, com pico ali: o arco secundário. Entre 42 e 51 graus não sai nenhum raio: é a faixa escura de Alexandre.</desc>
+<rect width="1000" height="560" fill="#0b1020"/>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">Um milhão de raios: a luz se amontoa em 42° e em 51°</text>
+<rect x="693" y="100" width="126" height="360" fill="#05070f"/>
+<rect x="91.0" y="459.3" width="12.3" height="0.7" fill="#5fd38a"/>
+<rect x="105.3" y="458.1" width="12.3" height="1.9" fill="#5fd38a"/>
+<rect x="119.7" y="456.5" width="12.3" height="3.5" fill="#5fd38a"/>
+<rect x="134.0" y="455.3" width="12.3" height="4.7" fill="#5fd38a"/>
+<rect x="148.3" y="454.1" width="12.3" height="5.9" fill="#5fd38a"/>
+<rect x="162.7" y="452.7" width="12.3" height="7.3" fill="#5fd38a"/>
+<rect x="177.0" y="451.3" width="12.3" height="8.7" fill="#5fd38a"/>
+<rect x="191.3" y="450.1" width="12.3" height="9.9" fill="#5fd38a"/>
+<rect x="205.7" y="448.7" width="12.3" height="11.3" fill="#5fd38a"/>
+<rect x="220.0" y="447.4" width="12.3" height="12.6" fill="#5fd38a"/>
+<rect x="234.3" y="445.7" width="12.3" height="14.3" fill="#5fd38a"/>
+<rect x="248.7" y="444.6" width="12.3" height="15.4" fill="#5fd38a"/>
+<rect x="263.0" y="442.9" width="12.3" height="17.1" fill="#5fd38a"/>
+<rect x="277.3" y="441.9" width="12.3" height="18.1" fill="#5fd38a"/>
+<rect x="291.7" y="440.5" width="12.3" height="19.5" fill="#5fd38a"/>
+<rect x="306.0" y="438.6" width="12.3" height="21.4" fill="#5fd38a"/>
+<rect x="320.3" y="436.8" width="12.3" height="23.2" fill="#5fd38a"/>
+<rect x="334.7" y="434.5" width="12.3" height="25.5" fill="#5fd38a"/>
+<rect x="349.0" y="433.3" width="12.3" height="26.7" fill="#5fd38a"/>
+<rect x="363.3" y="431.0" width="12.3" height="29.0" fill="#5fd38a"/>
+<rect x="377.7" y="429.0" width="12.3" height="31.0" fill="#5fd38a"/>
+<rect x="392.0" y="427.5" width="12.3" height="32.5" fill="#5fd38a"/>
+<rect x="406.3" y="424.8" width="12.3" height="35.2" fill="#5fd38a"/>
+<rect x="420.7" y="422.5" width="12.3" height="37.5" fill="#5fd38a"/>
+<rect x="435.0" y="420.4" width="12.3" height="39.6" fill="#5fd38a"/>
+<rect x="449.3" y="417.3" width="12.3" height="42.7" fill="#5fd38a"/>
+<rect x="463.7" y="415.3" width="12.3" height="44.7" fill="#5fd38a"/>
+<rect x="478.0" y="412.8" width="12.3" height="47.2" fill="#5fd38a"/>
+<rect x="492.3" y="409.7" width="12.3" height="50.3" fill="#5fd38a"/>
+<rect x="506.7" y="406.6" width="12.3" height="53.4" fill="#5fd38a"/>
+<rect x="521.0" y="402.6" width="12.3" height="57.4" fill="#5fd38a"/>
+<rect x="535.3" y="399.3" width="12.3" height="60.7" fill="#5fd38a"/>
+<rect x="549.7" y="395.2" width="12.3" height="64.8" fill="#5fd38a"/>
+<rect x="564.0" y="390.6" width="12.3" height="69.4" fill="#5fd38a"/>
+<rect x="578.3" y="384.2" width="12.3" height="75.8" fill="#5fd38a"/>
+<rect x="592.7" y="377.6" width="12.3" height="82.4" fill="#5fd38a"/>
+<rect x="607.0" y="369.2" width="12.3" height="90.8" fill="#5fd38a"/>
+<rect x="621.3" y="358.4" width="12.3" height="101.6" fill="#5fd38a"/>
+<rect x="635.7" y="343.8" width="12.3" height="116.2" fill="#5fd38a"/>
+<rect x="650.0" y="321.0" width="12.3" height="139.0" fill="#5fd38a"/>
+<rect x="664.3" y="279.7" width="12.3" height="180.3" fill="#5fd38a"/>
+<rect x="678.7" y="120.0" width="12.3" height="340.0" fill="#5fd38a"/>
+<rect x="693.0" y="334.3" width="12.3" height="125.7" fill="#5fd38a"/>
+<rect x="807.7" y="391.0" width="12.3" height="69.0" fill="#b48cff"/>
+<rect x="822.0" y="308.9" width="12.3" height="151.1" fill="#b48cff"/>
+<rect x="836.3" y="376.6" width="12.3" height="83.4" fill="#b48cff"/>
+<rect x="850.7" y="394.5" width="12.3" height="65.5" fill="#b48cff"/>
+<rect x="865.0" y="404.1" width="12.3" height="55.9" fill="#b48cff"/>
+<rect x="879.3" y="411.1" width="12.3" height="48.9" fill="#b48cff"/>
+<rect x="893.7" y="415.9" width="12.3" height="44.1" fill="#b48cff"/>
+<rect x="908.0" y="418.8" width="12.3" height="41.2" fill="#b48cff"/>
+<rect x="922.3" y="422.1" width="12.3" height="37.9" fill="#b48cff"/>
+<rect x="936.7" y="423.6" width="12.3" height="36.4" fill="#b48cff"/>
+<rect x="951.0" y="426.3" width="12.3" height="33.7" fill="#b48cff"/>
+<line x1="90" y1="460" x2="950" y2="460" stroke="#5b6785" stroke-width="2"/>
+<text x="90" y="486" fill="#9fb1d9" text-anchor="middle" font-size="15">0°</text>
+<text x="233" y="486" fill="#9fb1d9" text-anchor="middle" font-size="15">10°</text>
+<text x="377" y="486" fill="#9fb1d9" text-anchor="middle" font-size="15">20°</text>
+<text x="520" y="486" fill="#9fb1d9" text-anchor="middle" font-size="15">30°</text>
+<text x="663" y="486" fill="#9fb1d9" text-anchor="middle" font-size="15">40°</text>
+<text x="807" y="486" fill="#9fb1d9" text-anchor="middle" font-size="15">50°</text>
+<text x="950" y="486" fill="#9fb1d9" text-anchor="middle" font-size="15">60°</text>
+<text x="520.0" y="518" fill="#cfd8ff" text-anchor="middle">ângulo de saída, contado a partir do ponto oposto ao Sol</text>
+<text x="377" y="160" fill="#5fd38a" text-anchor="middle">uma reflexão: arco primário</text>
+<text x="893" y="160" fill="#b48cff" text-anchor="middle">duas reflexões:</text>
+<text x="893" y="182" fill="#b48cff" text-anchor="middle">secundário</text>
+<text x="756" y="400" fill="#9fb1d9" text-anchor="middle" font-size="15">faixa</text>
+<text x="756" y="420" fill="#9fb1d9" text-anchor="middle" font-size="15">escura</text>
+<text x="90" y="546" fill="#9fb1d9" font-size="14">Simulação nossa, luz verde (índice 1,333). Conta só a geometria, não a fração de luz refletida.</text>
+</svg>
