@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-labelledby="t d" font-family="Atkinson Hyperlegible, system-ui, sans-serif" font-size="17">
+<title id="t">As 7 peças do Tetris</title>
+<desc id="d">As sete peças de quatro quadrados: I, O, T, S, Z, J e L. Embaixo, a explicação: sem contar o espelho, existem só cinco formas, porque S e Z são espelho uma da outra, assim como J e L. Como no Tetris a peça gira mas não vira do avesso, o espelho conta como peça diferente, e são sete. Com cinco quadrados seriam 18 peças.</desc>
+<rect width="1000" height="470" fill="#0b1020"/>
+<text x="40" y="44" fill="#ffe08a" font-size="21" font-weight="700">Quatro quadrados colados pelos lados: só existem 7 peças</text>
+<rect x="50" y="110" width="31" height="31" rx="4" fill="#4fd1ff"/>
+<rect x="84" y="110" width="31" height="31" rx="4" fill="#4fd1ff"/>
+<rect x="118" y="110" width="31" height="31" rx="4" fill="#4fd1ff"/>
+<rect x="152" y="110" width="31" height="31" rx="4" fill="#4fd1ff"/>
+<text x="118.0" y="212" fill="#e8eeff" text-anchor="middle" font-weight="700" font-size="20">I</text>
+<rect x="214" y="110" width="31" height="31" rx="4" fill="#ffe14f"/>
+<rect x="248" y="110" width="31" height="31" rx="4" fill="#ffe14f"/>
+<rect x="214" y="144" width="31" height="31" rx="4" fill="#ffe14f"/>
+<rect x="248" y="144" width="31" height="31" rx="4" fill="#ffe14f"/>
+<text x="248.0" y="212" fill="#e8eeff" text-anchor="middle" font-weight="700" font-size="20">O</text>
+<rect x="344" y="110" width="31" height="31" rx="4" fill="#c77dff"/>
+<rect x="310" y="144" width="31" height="31" rx="4" fill="#c77dff"/>
+<rect x="344" y="144" width="31" height="31" rx="4" fill="#c77dff"/>
+<rect x="378" y="144" width="31" height="31" rx="4" fill="#c77dff"/>
+<text x="361.0" y="212" fill="#e8eeff" text-anchor="middle" font-weight="700" font-size="20">T</text>
+<rect x="474" y="110" width="31" height="31" rx="4" fill="#5fe08a"/>
+<rect x="508" y="110" width="31" height="31" rx="4" fill="#5fe08a"/>
+<rect x="440" y="144" width="31" height="31" rx="4" fill="#5fe08a"/>
+<rect x="474" y="144" width="31" height="31" rx="4" fill="#5fe08a"/>
+<text x="491.0" y="212" fill="#e8eeff" text-anchor="middle" font-weight="700" font-size="20">S</text>
+<rect x="570" y="110" width="31" height="31" rx="4" fill="#ff5f6d"/>
+<rect x="604" y="110" width="31" height="31" rx="4" fill="#ff5f6d"/>
+<rect x="604" y="144" width="31" height="31" rx="4" fill="#ff5f6d"/>
+<rect x="638" y="144" width="31" height="31" rx="4" fill="#ff5f6d"/>
+<text x="621.0" y="212" fill="#e8eeff" text-anchor="middle" font-weight="700" font-size="20">Z</text>
+<rect x="700" y="110" width="31" height="31" rx="4" fill="#5a7dff"/>
+<rect x="700" y="144" width="31" height="31" rx="4" fill="#5a7dff"/>
+<rect x="734" y="144" width="31" height="31" rx="4" fill="#5a7dff"/>
+<rect x="768" y="144" width="31" height="31" rx="4" fill="#5a7dff"/>
+<text x="751.0" y="212" fill="#e8eeff" text-anchor="middle" font-weight="700" font-size="20">J</text>
+<rect x="898" y="110" width="31" height="31" rx="4" fill="#ffa24f"/>
+<rect x="830" y="144" width="31" height="31" rx="4" fill="#ffa24f"/>
+<rect x="864" y="144" width="31" height="31" rx="4" fill="#ffa24f"/>
+<rect x="898" y="144" width="31" height="31" rx="4" fill="#ffa24f"/>
+<text x="881.0" y="212" fill="#e8eeff" text-anchor="middle" font-weight="700" font-size="20">L</text>
+<text x="40" y="290" fill="#e8eeff">S e Z são espelho uma da outra, assim como J e L.</text>
+<text x="40" y="320" fill="#e8eeff">Contando o espelho como a mesma peça, seriam só 5 formas.</text>
+<text x="40" y="350" fill="#e8eeff">No Tetris a peça gira, mas não vira do avesso: por isso são 7.</text>
+<text x="40" y="404" fill="#9fb1d9" font-size="15">Contagem nossa, por computador: com 5 quadrados seriam 18 peças (12 sem o espelho),</text>
+<text x="40" y="428" fill="#9fb1d9" font-size="15">como no quebra-cabeça de pentaminós que inspirou o jogo.</text>
+</svg>
